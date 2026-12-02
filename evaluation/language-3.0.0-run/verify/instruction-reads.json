@@ -1,0 +1,30 @@
+[
+  {
+    "path": "discoverable-goals/twill-verify-result/SKILL.md",
+    "sha256": "692bf0af9c116037f3b4a67d70a4957aa9b63a27169ea7406c232d92f25057ef"
+  },
+  {
+    "path": "discoverable-goals/twill-verify-result/binding.en.md",
+    "sha256": "8b4a122279cb27a66c8d92cbf44da87c293cb5a451cfa9a854a31c0ab4c73d9a"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "2e62aa4f2f5bfbbf903f394cf3a3b64fb795edc2a9e37b7d0084e172d322ed5c"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "7cff60d03e9c318752ec7f3d7b152956ad402f567a4e00d7db230caaae7fb7a1"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "439a0719a576dd9a442c0b975ad9f2c09f684d17add56e0cc2fe93b3e2c9c867"
+  },
+  {
+    "path": "internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  {
+    "path": "internal/skills/twill-external-assessment/SKILL.md",
+    "sha256": "9cfbbbe5334b70be60e32663dcc8249f8a32defddf669665ead342a0bfd988a5"
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "id": "A03",
+  "name_ru": "Планирование исполнения требований — проект решения",
+  "name_en": "Solution planning",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A03-PDOR1",
+        "A03-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A03-PDOD1",
+        "A03-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A03-EDOR1",
+        "A03-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A03-EDOD1",
+        "A03-EDOD2",
+        "A03-EDOD3",
+        "A03-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A03-R1",
+    "A03-R2",
+    "A03-R3",
+    "A03-R4"
+  ],
+  "method_obligations": [
+    "A03-M1",
+    "A03-M2",
+    "A03-M3"
+  ],
+  "questions": [
+    "A03-Q1",
+    "A03-Q2",
+    "A03-Q3",
+    "A03-Q4",
+    "A03-Q5"
+  ],
+  "work_steps": [
+    "A03-W1",
+    "A03-W2",
+    "A03-W3",
+    "A03-W4",
+    "A03-W5",
+    "A03-W6"
+  ],
+  "verification_methods": [
+    "A03-V1",
+    "A03-V2",
+    "A03-V3",
+    "A03-V4"
+  ],
+  "output_id": "A03-O1",
+  "unchanged_branch_permitted": false,
+  "skill": "twill-solution-planning",
+  "version": "1.1.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A03",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "52e007b19c248b6242af19d1ea0159d5d8737c92b23d10267b10ca22f42c0c11"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "5991d53968e31beda8a50105a7f4197b241c1485104d52b9f7fda3db6b6eab4a"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/03-solution-planning.en.md",
+  "source_template_sha256": "53960811bbe5218d9cb2194667dbbfedbe133cd050023969d55926636623cec6",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

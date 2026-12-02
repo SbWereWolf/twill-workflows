@@ -1,0 +1,21 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-15T03:24:40.409380+00:00",
+  "duration_seconds": 0.024506104000010964,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/familiarize/subject/calc.py",
+    "sub",
+    "7",
+    "2"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "5\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

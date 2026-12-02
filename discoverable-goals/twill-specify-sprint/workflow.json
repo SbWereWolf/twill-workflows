@@ -1,0 +1,95 @@
+{
+  "id": "sprint_planning",
+  "name": "twill-specify-sprint",
+  "name_ru": "Постановка и публикация спринта",
+  "goal": "Publish a coherent Sprint of focused Task Contracts and a valid same-Sprint dependency graph.",
+  "result": "Published Sprint/children with accepted contracts, coverage, alias mapping, membership and DAG readback.",
+  "initial_inputs": {
+    "assignment": "Initial Sprint goal, material Customer clarifications and constraints",
+    "task_catalogue": "Actual Task goal types and rules",
+    "publication_authority": "Real Sprint/child owner, schema and creation permission"
+  },
+  "steps": [
+    {
+      "id": "author",
+      "subject": "twill-sprint-composition",
+      "activity_goal": "Create the complete Sprint specification",
+      "requires": [
+        "assignment",
+        "task_catalogue"
+      ],
+      "provides": [
+        "sprint_spec"
+      ],
+      "segment": "author",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-sprint-composition/SKILL.md",
+      "subject_sha256": "e313f5912e4596a08b8697eb17c279871cdc6249b241fb75bf8588785b538236",
+      "activity_template_ref": "bindings/author.json"
+    },
+    {
+      "id": "publish",
+      "subject": "twill-sprint-composition",
+      "activity_goal": "Publish accepted Sprint and children then read back",
+      "requires": [
+        "sprint_spec",
+        "publication_authority"
+      ],
+      "provides": [
+        "published_sprint"
+      ],
+      "segment": "publish",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-sprint-composition/SKILL.md",
+      "subject_sha256": "e313f5912e4596a08b8697eb17c279871cdc6249b241fb75bf8588785b538236",
+      "activity_template_ref": "bindings/publish.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "children_cohesive",
+    "source_coverage_complete",
+    "same_sprint_dag_valid",
+    "publication_membership_readback",
+    "no_implicit_child_start",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "No fictional TO-BE Activity or ten-step code workflow; no execution of planned children.",
+  "source_ids": [
+    "POISE:sprint_planning"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "sprint_spec",
+      "published_sprint"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

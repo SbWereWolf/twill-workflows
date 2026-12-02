@@ -1,0 +1,17 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-14T05:52:57.792898+00:00",
+  "duration_seconds": 0.0018153060000258847,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "--version"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "Python 3.13.5\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

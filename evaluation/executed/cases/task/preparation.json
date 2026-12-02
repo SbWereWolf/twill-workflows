@@ -1,0 +1,33 @@
+{
+  "recorded_at": "2026-11-14T04:22:41.984964+00:00",
+  "phase": "Preparation",
+  "role": "Executor / single-assistant study",
+  "goal": "Один проверяемый контракт будущей задачи",
+  "DoR": [
+    "scenario assignment and identity exist",
+    "permitted sources and output destination available"
+  ],
+  "DoD": [
+    "concrete immediate work and checks identified",
+    "S/M/A/R supported; no mandatory time bound"
+  ],
+  "execution_DoR": [
+    "identified fixture source exists",
+    "material factual conflicts require scripted clarification before dependent work"
+  ],
+  "execution_DoD": [
+    "уточнены факты",
+    "одна цель",
+    "DoR/DoD",
+    "публикация/readback",
+    "не запущена"
+  ],
+  "work_steps": [
+    "проверить факты",
+    "уточнить",
+    "создать контракт",
+    "записать единственный объект"
+  ],
+  "delivery": "Place the real result in customer-target, read back, notify through the sandbox inbox",
+  "review_status": "self-inspected by same assistant, not an independent Reviewer decision"
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "twill-green-implementation",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "a3a671fe800cc7e567ca1b6044544a8253c1360c5cc9fc06f937e6dacae97ff6"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "c4d3693b5540222849e3625e60f940d245aad16679ab9f7406c429f0888a0c7c"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "8b319218e20af66cb2e94b6abbbc6bd842537868e53f8ba901f19bc1a5a048ab"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

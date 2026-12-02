@@ -1,0 +1,302 @@
+{
+  "id": "twill-subject/twill-environment-change",
+  "version": "1.1.0",
+  "name": "twill-environment-change",
+  "name_ru": "Изменение состояния среды",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "Apply only authorized environment/tool configuration changes and prove the required state, without treating rollback or a recorded action as success.",
+  "result": "Observed before/after environment state, exact changes, effect receipts and current desired-state/no-regression evidence.",
+  "inputs": [
+    "Explicit desired-state predicates and preservation constraints",
+    "Identified authorized target, current state and applicable action owner",
+    "Actual application/check/recovery methods and permissions"
+  ],
+  "result_obligations": [
+    {
+      "id": "N09-R1",
+      "text": "Current target identity and readiness are established before effects, including partial prior work."
+    },
+    {
+      "id": "N09-R2",
+      "text": "Only authorized actions are applied to the stated target; effects and interruption status are recorded."
+    },
+    {
+      "id": "N09-R3",
+      "text": "Desired-state predicates and required preservation checks hold on the actual changed state."
+    },
+    {
+      "id": "N09-R4",
+      "text": "Rollback/recovery and unknown effects are distinguished from successful achievement; no blind repeated application."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N09-M1",
+      "text": "Generic writable paths or credentials do not authorize destructive action; derive action scope from actual assignment."
+    },
+    {
+      "id": "N09-M2",
+      "text": "Inspect current state before every supported retry; do not use unknown partial state as permission to replay."
+    },
+    {
+      "id": "N09-M3",
+      "text": "Use existing change/recovery owners; preserve unrelated work and perform only contracted backup/restore steps, without inventing an extra platform."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N09-Q1",
+      "text": "Which observed state will prove the Goal?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "target predicates",
+      "record_as": "desired-state checks",
+      "unknown_action": "No success from a process exit alone."
+    },
+    {
+      "id": "N09-Q2",
+      "text": "What has already changed and which action is authorized now?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "current observations, receipts",
+      "record_as": "effect ledger",
+      "unknown_action": "Unknown effect needs observation before repeat."
+    },
+    {
+      "id": "N09-Q3",
+      "text": "Which preservation/recovery conditions apply?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "Contract and existing runbook",
+      "record_as": "guard/recovery plan",
+      "unknown_action": "No guessed guaranteed rollback."
+    },
+    {
+      "id": "N09-Q4",
+      "text": "Does restored baseline satisfy the new desired state?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "baseline and target predicates",
+      "record_as": "final disposition",
+      "unknown_action": "Usually not; report unsuccessful change honestly."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N09-W1",
+      "name": "Capture actual baseline",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "target references and read-only methods",
+      "method": "Identify current config/runtime/data and existing partial actions; capture readiness and preservation facts.",
+      "result": "baseline state dossier",
+      "verification": "Readback binds observations to actual target.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Baseline-only mode returns for Acceptance.",
+      "serves": [
+        "N09-R1",
+        "N09-R2",
+        "N09-R3",
+        "N09-R4",
+        "N09-M1",
+        "N09-M2",
+        "N09-M3"
+      ]
+    },
+    {
+      "id": "N09-W2",
+      "name": "Resolve change and recovery actions",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted baseline and exact authorized plan",
+      "method": "Resolve actual method, preconditions, replay rules, safe interruption and contracted restoration checks; reject missing authority.",
+      "result": "effect-ready plan references",
+      "verification": "No fabricated commands or blanket destructive permission.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Apply only if required conditions hold.",
+      "serves": [
+        "N09-R1",
+        "N09-R2",
+        "N09-R3",
+        "N09-R4",
+        "N09-M1",
+        "N09-M2",
+        "N09-M3"
+      ]
+    },
+    {
+      "id": "N09-W3",
+      "name": "Apply minimal authorized change",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "current state and plan",
+      "method": "Check action preconditions again; invoke the real owner and retain complete responses/partial effects.",
+      "result": "actual change records",
+      "verification": "Target readback, not assertion, establishes effect.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "On uncertainty observe; no blind retry.",
+      "serves": [
+        "N09-R1",
+        "N09-R2",
+        "N09-R3",
+        "N09-R4",
+        "N09-M1",
+        "N09-M2",
+        "N09-M3"
+      ]
+    },
+    {
+      "id": "N09-W4",
+      "name": "Verify current state",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "effect records and agreed methods",
+      "method": "Run desired-state and no-regression observations on the actual target; distinguish predicate failure from capture failure.",
+      "result": "state verification evidence",
+      "verification": "Current identity and complete results.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Only supported results proceed; recovery follows original authorized triggers.",
+      "serves": [
+        "N09-R1",
+        "N09-R2",
+        "N09-R3",
+        "N09-R4",
+        "N09-M1",
+        "N09-M2",
+        "N09-M3"
+      ]
+    },
+    {
+      "id": "N09-W5",
+      "name": "Account for failure or restoration",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "failed/uncertain result if any",
+      "method": "Execute only permitted recovery when triggered; observe restored or residual state. Never label restored old state as achieved new Goal.",
+      "result": "recovery/disposition record",
+      "verification": "Actual restoration or explicit unresolved effect.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No unlimited recovery route is introduced.",
+      "serves": [
+        "N09-R1",
+        "N09-R2",
+        "N09-R3",
+        "N09-R4",
+        "N09-M1",
+        "N09-M2",
+        "N09-M3"
+      ]
+    },
+    {
+      "id": "N09-W6",
+      "name": "Deliver state proof",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "actual target and evidence",
+      "method": "State what is changed, preserved, restored or unresolved; include remaining obligations.",
+      "result": "environment Result",
+      "verification": "Acceptance depends on original target predicates.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Return to Twill; recommendations do not start new work.",
+      "serves": [
+        "N09-R1",
+        "N09-R2",
+        "N09-R3",
+        "N09-R4",
+        "N09-M1",
+        "N09-M2",
+        "N09-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N09-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Explicit desired-state predicates and preservation constraints; Identified authorized target, current state and applicable action owner; Actual application/check/recovery methods and permissions.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N09-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N09-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N09-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N09-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N09-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N09-EDOD1",
+        "condition": "Current target identity and readiness are established before effects, including partial prior work.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N09-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N09-EDOD2",
+        "condition": "Only authorized actions are applied to the stated target; effects and interruption status are recorded.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N09-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N09-EDOD3",
+        "condition": "Desired-state predicates and required preservation checks hold on the actual changed state.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N09-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N09-EDOD4",
+        "condition": "Rollback/recovery and unknown effects are distinguished from successful achievement; no blind repeated application.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N09-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "Changing an environment is not the same as deploying a published release, nor as code-level Twill Remediation. Goal compositions select the exact state and ownership.",
+  "source_ids": [
+    "POISE:environment_remediation",
+    "ISO20000"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "a50ce8b23879cb99bc65ea85d2fe31b363a6712911a3c4f833a6938323c7069b"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "67e848f2594736f63d21731d303f877a3f910e0e62bd728430be42a5448d1dbc"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

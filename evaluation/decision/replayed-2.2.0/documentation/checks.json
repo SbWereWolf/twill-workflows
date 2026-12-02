@@ -1,0 +1,52 @@
+[
+  {
+    "name": "documented example sub 7 2",
+    "passed": true,
+    "evidence_refs": [
+      "C003"
+    ]
+  },
+  {
+    "name": "documented example add 0.1 0.2",
+    "passed": true,
+    "evidence_refs": [
+      "C004"
+    ]
+  },
+  {
+    "name": "documented example concat 2 3",
+    "passed": true,
+    "evidence_refs": [
+      "C005"
+    ]
+  },
+  {
+    "name": "documented diagnostic channel",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "documentation-only source unchanged",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "report exists at designated target and matches",
+    "passed": true,
+    "evidence_refs": [
+      "C007"
+    ]
+  },
+  {
+    "name": "delivered bytes customer-target/RESULT.ru.md",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "addressed notification reached configured sandbox inbox",
+    "passed": true,
+    "evidence_refs": [
+      "C008"
+    ]
+  }
+]

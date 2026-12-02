@@ -1,0 +1,22 @@
+{
+  "skill": "twill-retire-software",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "62e94ec12057babaa16c76687d1d142f50d27ca4708b7da068e65e49478be3ee"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "b64c89342e392560f4faf184842b1f98ddf51ae223edd5fe2b4a4c8dd8d13f2f"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "b42c5c8e8f10b8f9b51e140ab2e02ec5263eba1157563c6e96d2f9916752e18e"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

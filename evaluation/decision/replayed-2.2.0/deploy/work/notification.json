@@ -1,0 +1,24 @@
+{
+  "to": "Scenario Customer (test double)",
+  "task": "SCENARIO-deploy",
+  "result": [
+    {
+      "kind": "service_report",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "44b9b54180aca0644863b5bccdf9a6b8cd9f6be89e9400df8bdcf53c6420af17",
+      "actual_observation_ref": "evidence/C007.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "runtime/calc.pyz",
+      "sha256": "a31af9c34cb45c4e095468c254b26f1a4c7d40f7bec3dab52d0a661c18ca84a0",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "goal_observed_met": true,
+  "notice": "Delivered for inspection. This is not a claim of human acknowledgement."
+}

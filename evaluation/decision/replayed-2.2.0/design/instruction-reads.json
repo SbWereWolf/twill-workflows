@@ -1,0 +1,30 @@
+[
+  {
+    "path": "discoverable-goals/cal-design-solution/SKILL.md",
+    "sha256": "a321de727a2b1e46e43a0316239d01b463a83ae359a1f9176ff6ee451cfbdd0c"
+  },
+  {
+    "path": "discoverable-goals/cal-design-solution/binding.en.md",
+    "sha256": "deacd91d4ba18c2f1b368d87a2109d0b96c13817b6068f2590ea52843f2e57ad"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "e7dcc3fb5bf521abb718e9fd987d7645f790ef7cdebadf0b6f2abfa0c99a2917"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "04410bfdb19ea8a54d09fdce49238c7beb6c19197d4cb95ac0a0fb707eed3d78"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "f686c5162238cc8e4f888c2730191be9d1b636a78c63bd7fd580e282771c4f38"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "e68b406f7dca55d4eda8169a6cd5be04b5eec410ed8b9a3f7789ddd397bb08bb"
+  },
+  {
+    "path": "internal/skills/cal-solution-planning/SKILL.md",
+    "sha256": "65c356cc99d4e98dddb8d218159240140ea5cf446279d49c70a697f0b497cac8"
+  }
+]

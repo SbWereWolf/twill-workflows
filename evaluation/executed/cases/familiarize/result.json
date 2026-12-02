@@ -1,0 +1,15 @@
+{
+  "id": "familiarize",
+  "goal_skill": "cal-understand-software",
+  "started_at": "2026-11-14T04:22:39.526890+00:00",
+  "finished_at": "2026-11-14T04:22:39.564455+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "c28d281e22a00a40ccde890ce481df28ab482d8c441a7f8022fd1dc3a7aea11d",
+  "commands": 5,
+  "checks": 5,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 1,
+  "notes": []
+}

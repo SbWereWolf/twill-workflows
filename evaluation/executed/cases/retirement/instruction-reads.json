@@ -1,0 +1,30 @@
+[
+  {
+    "path": "discoverable-goals/cal-retire-software/SKILL.md",
+    "sha256": "14fb46dd681398cd038daa0bce59bdfe55c67f9decadf43d5e6494d66942c801"
+  },
+  {
+    "path": "discoverable-goals/cal-retire-software/binding.en.md",
+    "sha256": "14d969241d1e2d4eb036d4740e31fd469703c17027c1d0fc766c95dd11e38567"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "d14769ac6fb7fdc072d169962bd42717a2963052fad83afefefbbd690638db97"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "0adfdacc4c4576f91eddefe54aa43a9cc576abae03f33a44998d93d3fb20f2e8"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "3a5f8958e0007fe72a96a86cf070e4bb1e903fdd7cd61132b6dbb526bcc1487b"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "23a1d81e43c2fc566ef46a3257e778ebbc6cf1b62efa54b8b1936942d721365b"
+  },
+  {
+    "path": "internal/skills/cal-software-retirement/SKILL.md",
+    "sha256": "376136196f3eced730205dd57db96fa4aef1320fd00616f3e81aab6fbe87bfb9"
+  }
+]

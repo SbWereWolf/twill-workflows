@@ -1,0 +1,17 @@
+{
+  "id": "C010",
+  "started_at": "2026-11-14T05:52:59.260480+00:00",
+  "duration_seconds": 0.0020342859997981577,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/retirement/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-retirement\",\n  \"result\": [\n    {\n      \"kind\": \"service_report\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"9c7ea3a41a2c04b20c4a544cd39b119f4883104edab5a954de60531ed9c1ac0a\",\n      \"actual_observation_ref\": \"evidence/C009.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"file\",\n      \"target\": \"schedule.conf\",\n      \"sha256\": \"159d02c1a2d0ec31c4d9bff15214d2cfd35107d6892c15baaf74b459fd241532\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

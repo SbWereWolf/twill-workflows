@@ -1,0 +1,22 @@
+{
+  "skill": "twill-service-restoration",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "78e2bb1f9e0125cc0b150095d015ef59e86492295615a34217013a4cf6c64c4c"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "a1552a9fcf9563a53e3c92cde3eefb4715399f64239c27c18e504d2e7f329d4b"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "a0f4945e0b7c37a15ef8be2ba1a0c0b93f690980ec56c18bc240d2d658cd6140"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

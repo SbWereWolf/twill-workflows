@@ -1,0 +1,17 @@
+{
+  "id": "C008",
+  "started_at": "2026-11-15T03:24:41.754356+00:00",
+  "duration_seconds": 0.002458377000039036,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/deploy/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-deploy\",\n  \"result\": [\n    {\n      \"kind\": \"service_report\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"86d981452808b10d65b87affec42354e5abde13f7cbdee50bd930a6213d3e507\",\n      \"actual_observation_ref\": \"evidence/C007.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"file\",\n      \"target\": \"runtime/calc.pyz\",\n      \"sha256\": \"a31af9c34cb45c4e095468c254b26f1a4c7d40f7bec3dab52d0a661c18ca84a0\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

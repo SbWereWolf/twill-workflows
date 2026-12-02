@@ -1,0 +1,17 @@
+{
+  "id": "C002",
+  "started_at": "2026-11-15T03:24:41.103174+00:00",
+  "duration_seconds": 0.002561857000046075,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/diagnose/subject/service.log"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "storage: read/write probe ok\nclient: connection refused endpoint 127.0.0.1:1\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

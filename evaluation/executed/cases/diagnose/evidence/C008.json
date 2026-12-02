@@ -1,0 +1,17 @@
+{
+  "id": "C008",
+  "started_at": "2026-11-14T04:22:40.766548+00:00",
+  "duration_seconds": 0.002588872999922387,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/diagnose/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-diagnose\",\n  \"result\": [\n    {\n      \"kind\": \"service_report\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"65a0a243d55e845fde10fce5abe886b5f22d51ddfc2efa3a63d42d607b04064b\",\n      \"actual_observation_ref\": \"evidence/C007.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

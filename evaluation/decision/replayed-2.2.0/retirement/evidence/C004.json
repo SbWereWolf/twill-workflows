@@ -1,0 +1,19 @@
+{
+  "id": "C004",
+  "started_at": "2026-11-14T05:52:59.242763+00:00",
+  "duration_seconds": 0.0015856360000725545,
+  "argv": [
+    "sed",
+    "-i",
+    "s/^enabled R /disabled R /",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/retirement/schedule.conf"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

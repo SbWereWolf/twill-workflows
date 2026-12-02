@@ -1,0 +1,22 @@
+{
+  "skill": "twill-evaluate-technology",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "bd003f7691614b8be891dcbe4405ddbeba017555712033b69c1c7ee19cbe5011"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "dedf32c8ba2b84eef88fcc6e6a76dcd73e20182b1081f5212e4eaca03a1ff3a4"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "8da210b3f6627cdc7734ea37715a22834ad681283eb101a8a00bc1a07dacd969"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

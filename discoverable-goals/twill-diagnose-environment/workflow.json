@@ -1,0 +1,113 @@
+{
+  "id": "environment_diagnostics",
+  "name": "twill-diagnose-environment",
+  "name_ru": "Диагностика сбоя среды",
+  "goal": "Establish a supported cause of an environment/tooling failure without permanent repair.",
+  "result": "Causal diagnosis with reproduction, distinguishing experiments and warranted uncertainty.",
+  "initial_inputs": {
+    "symptoms": "Reported symptoms and intake facts",
+    "target": "Current environment and permitted observation methods"
+  },
+  "steps": [
+    {
+      "id": "reproduction",
+      "subject": "twill-failure-diagnostics",
+      "activity_goal": "Reproduce or qualify the symptom",
+      "requires": [
+        "symptoms",
+        "target"
+      ],
+      "provides": [
+        "reproduction"
+      ],
+      "segment": "reproduction",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-failure-diagnostics/SKILL.md",
+      "subject_sha256": "60ea32df8c35a702dcd2c01e9b141dc8f7b5c4da4ff5db03915e8334b8cb1b52",
+      "activity_template_ref": "bindings/reproduction.json"
+    },
+    {
+      "id": "experiments",
+      "subject": "twill-failure-diagnostics",
+      "activity_goal": "Discriminate actual causal alternatives",
+      "requires": [
+        "symptoms",
+        "reproduction"
+      ],
+      "provides": [
+        "experiments"
+      ],
+      "segment": "experiments",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-failure-diagnostics/SKILL.md",
+      "subject_sha256": "60ea32df8c35a702dcd2c01e9b141dc8f7b5c4da4ff5db03915e8334b8cb1b52",
+      "activity_template_ref": "bindings/experiments.json"
+    },
+    {
+      "id": "causal_report",
+      "subject": "twill-failure-diagnostics",
+      "activity_goal": "Analyze, confirm and reconcile the diagnosis",
+      "requires": [
+        "symptoms",
+        "reproduction",
+        "experiments"
+      ],
+      "provides": [
+        "diagnosis"
+      ],
+      "segment": "analysis",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-failure-diagnostics/SKILL.md",
+      "subject_sha256": "60ea32df8c35a702dcd2c01e9b141dc8f7b5c4da4ff5db03915e8334b8cb1b52",
+      "activity_template_ref": "bindings/causal_report.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "symptoms_distinguished",
+    "causal_evidence_complete",
+    "confirmation_reconciled",
+    "uncertainty_permitted_or_cause_supported",
+    "target_unchanged",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "No automatic repair or restoration; correlation alone is not root cause.",
+  "source_ids": [
+    "POISE:environment_diagnostics"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "reproduction",
+      "experiments",
+      "diagnosis"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

@@ -1,0 +1,164 @@
+---
+name: cal-refactoring
+description: "Assess and perform the single authorized behavior-preserving improvement attempt, or produce justified unchanged/restored GREEN output. Use for an assigned refactoring Activity with cal-activity."
+compatibility: "Requires the sibling cal-activity 1.2.0 skill, current assignment and task inputs. Keep the bundle layout or resolve its links explicitly. Does not require a separate CAL service."
+metadata:
+  version: "1.1.0"
+  layer: "subject"
+  source-template: "A06"
+disable-model-invocation: true
+---
+
+# Behavior-preserving improvement
+
+**Skill:** `cal-refactoring`. **Source clause namespace:** `A06` (traceability labels, not a required route slot or an additional CAL concept).
+
+This skill supplies **what Result each subject WorkStep must produce and how to obtain/verify it**. It does not define how an Activity is processed, assign Roles, open FindingsWindow, approve itself, or select the next Activity. That behavior belongs to [cal-activity](../cal-activity/SKILL.md); the sequence belongs to the calling task-composition skill.
+
+Read the [subject Contract clauses](references/contract.en.md) for applicable inputs, obligations, four gates, output fields and verification before doing subject Work. Bind them through [subject binding](../../references/subject-binding.en.md). During Preparation use its subject preparation requirements to concretize only the imminent execution; during Work use the selected steps below. If assigned Inspection or CorrectionReview, use the same subject criteria only within cal-activity's assigned operation.
+
+A direct invocation can perform this subject Activity when the required inputs and assignment exist; it never silently starts the full code-development route. The ActivityTemplate descriptor is [subject.json](subject.json). Preserve its references in the existing `activity_template_ref` field.
+
+## Goal and subject boundary
+
+**Goal:** Establish a justified improvement of a green implementation in one improvement attempt while preserving required behavior; otherwise return the unchanged green baseline through the authorized skip route.
+
+**Included Scope:** One justified improvement hypothesis on the accepted implementation, qualitative and/or quantitative evaluation and unchanged-baseline fallback.
+
+**Excluded:** No new required behavior, multiple alternative experiments, metric shopping, repeated measurement until significance appears, whole-project cleanup or using Remediation as another improvement attempt.
+
+**Subject Result:** `A06-O1` — Effective-solution selection. All IDs in this document are catalogue-local packaging identifiers, not additional CAL terms.
+
+## Questions that produce subject decisions
+
+These questions are work instruments, not new obligations or a recurring interview. Resolve them from named sources. Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement. Record short factual answers and decisions in the subject output, not private deliberation.
+
+| ID / question | Applicability | Sources | Record the answer as | If unknown or contradicted | Serves |
+|---|---|---|---|---|---|
+| <a id="A06-Q1"></a>**A06-Q1** — What concrete duplication, reuse limitation or resource cost can one bounded change improve? | At opportunity selection | Accepted implementation and actual observations | One hypothesis or no-opportunity grounds | Do not generate work merely to populate this Activity. | A06-R1, A06-M1 |
+| <a id="A06-Q2"></a>**A06-Q2** — What exact claim will be judged, and what would show failure? | Before touching the baseline | Task constraints and comparison capability | Predeclared criterion and result branches | Do not change criteria after seeing results. | A06-R2, A06-M3 |
+| <a id="A06-Q3"></a>**A06-Q3** — For a quantitative claim, how are workload, environment, uncertainty and the observed difference controlled? | Only for quantitative or combined claim | Actual measurement facilities and selected protocol | Metric/unit, repeats, estimator, confidence/uncertainty convention, collection completion and comparison rule | If 3% cannot be established, no quantitative benefit is proved; do not repeat indefinitely. | A06-R2, A06-M2 |
+| <a id="A06-Q4"></a>**A06-Q4** — Which result proceeds downstream if no useful improvement exists or the attempt fails? | All branches | the identified GREEN implementation revision and restoration means | Effective-source selection and reviewed disposition | Do not hand on a failed candidate or lose the baseline reference. | A06-R4, A06-M1 |
+| <a id="A06-Q5"></a>**A06-Q5** — Do original checks and required behavior remain unchanged? | After any candidate and at submission | the accepted RED verification bundle expectations, candidate, green baseline | Preservation Evidence | If behavior is not preserved, the candidate is not a successful improvement. | A06-R3, A06-M3 |
+
+## Subject WorkSteps: required results and methods
+
+<a id="A06-W1"></a>
+
+### A06-W1 — Assess one improvement opportunity
+
+**Entry:** Execution admitted.
+
+**Inputs:** Green baseline, actual history and accepted plan.
+
+**Action:** Confirm the chosen hypothesis against concrete code/measurement facts. If no justified opportunity exists, prepare the permitted unchanged result; do not manufacture a candidate.
+
+**Output:** Opportunity assessment.
+
+**Verification:** V1 grounds and branch applicability.
+
+**Step completion:** A justified attempt or grounded unchanged branch is identified.
+
+**Continuation:** W2 for attempt; W5 for no-opportunity branch.
+
+**Serves:** A06-R1, A06-M1.
+
+<a id="A06-W2"></a>
+
+### A06-W2 — Record baseline and claim protocol
+
+**Entry:** Attempt branch.
+
+**Inputs:** Baseline and planned comparison.
+
+**Action:** Bind baseline identity, original checks, comparison method and what constitutes benefit. For quantitative work use the already planned protocol, not a universal invented number of repeats.
+
+**Output:** Before-state and comparison specification.
+
+**Verification:** V2 baseline applicability and protocol completeness.
+
+**Step completion:** Benefit claim is fixed before candidate comparison.
+
+**Continuation:** W3.
+
+**Serves:** A06-R2, A06-R3, A06-M2, A06-M3.
+
+<a id="A06-W3"></a>
+
+### A06-W3 — Perform the single improvement attempt
+
+**Entry:** W2 complete.
+
+**Inputs:** One hypothesis and admitted change Scope.
+
+**Action:** Apply the intended change. Do not launch an alternative hypothesis or a second experiment if the idea fails.
+
+**Output:** Candidate revision and attempt record.
+
+**Verification:** Diff limited to the hypothesis.
+
+**Step completion:** One candidate attempt is identifiable.
+
+**Continuation:** W4.
+
+**Serves:** A06-R2, A06-M1, A06-M3.
+
+<a id="A06-W4"></a>
+
+### A06-W4 — Evaluate benefit and preserved behavior
+
+**Entry:** W3 complete.
+
+**Inputs:** Candidate, baseline, frozen checks and protocol.
+
+**Action:** Run original task checks and planned comparison. Report unsupported uncertainty honestly. A qualitative claim uses concrete structure/reuse evidence, not a speed claim.
+
+**Output:** Comparison and preservation observations.
+
+**Verification:** V2/V3; quantitative benefit must exceed uncertainty under the predeclared rule.
+
+**Step completion:** Benefit is supported, or it is explicitly not established.
+
+**Continuation:** W5 with supported candidate; otherwise restore baseline then W5.
+
+**Serves:** A06-R2, A06-R3, A06-M2, A06-M3.
+
+<a id="A06-W5"></a>
+
+### A06-W5 — Select the effective downstream source
+
+**Entry:** W1 no-opportunity or W4 decision.
+
+**Inputs:** Candidate/baseline identities and actual observations.
+
+**Action:** Choose the demonstrated successful candidate or the unchanged/restored green baseline. Record actual restoration/diff evidence and DeferredProposals for unachieved ideas.
+
+**Output:** A06-O1 draft effective-source record.
+
+**Verification:** V3/V4 identity and branch proof.
+
+**Step completion:** Downstream has one usable selected implementation in every accepted branch.
+
+**Continuation:** W6.
+
+**Serves:** A06-R3, A06-R4, A06-M1.
+
+<a id="A06-W6"></a>
+
+### A06-W6 — Identify the complete subject Result
+
+**Entry:** W5 complete.
+
+**Inputs:** Selected source and Evidence.
+
+**Action:** Assemble the selected effective-source revision, disposition, opportunity/attempt history, benefit assessment and preservation Evidence. This output requests the applicable decision; it is not self-approval of an unchanged branch.
+
+**Output:** A06-O1.
+
+**Verification:** V1–V4 with inapplicability grounds where required.
+
+**Step completion:** No failed candidate or unsupported performance claim is presented as an improvement.
+
+**Continuation:** Subject output assembled. Return to cal-activity for the assigned operation boundary; the calling composition selects subsequent Activities.
+
+**Serves:** A06-R1, A06-R2, A06-R3, A06-R4.

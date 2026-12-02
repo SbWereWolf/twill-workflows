@@ -1,0 +1,27 @@
+{
+  "to": "Scenario Customer (test double)",
+  "task": "SCENARIO-development",
+  "result": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "2e83101f606bf9d9f0b7b06c643747f16d3fe4d839bb76ee11a4df7ded8ae429",
+      "actual_observation_ref": "evidence/C026.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "versioned_file",
+      "target": "customer-repository/main:greet.py",
+      "delivered_file_ref": "customer-repository/greet.py",
+      "repository_bundle_ref": "target-history.bundle",
+      "revision": "f54c20151b793a463521f9b8649be15d516e58f6",
+      "sha256": "bde10e94bf0aaffbf9f6339c1b903d7bc78cafdd86f3c07b4a3137810ffdad27",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "goal_observed_met": true,
+  "notice": "Delivered for inspection. This is not a claim of human acknowledgement."
+}

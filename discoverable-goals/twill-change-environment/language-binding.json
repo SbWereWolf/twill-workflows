@@ -1,0 +1,22 @@
+{
+  "skill": "twill-change-environment",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "e3848e8b0a7c48a6886540ac4fed9df86d7ce74216c5514e47520374d4ceeab9"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "d41a929851d0a284d1312ee592e644bfa84a9633dfed756148bd165954f2bea5"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "bf88cc553107698c208386eaf83dbfd6697749b0c7a671e19aab63438085e5e3"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

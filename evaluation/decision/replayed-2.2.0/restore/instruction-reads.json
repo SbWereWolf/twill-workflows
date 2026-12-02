@@ -1,0 +1,30 @@
+[
+  {
+    "path": "discoverable-goals/cal-restore-service/SKILL.md",
+    "sha256": "6a796939576c30c7d1450ab1ca14a23d2b05ca9517fd484560f1e0289ab4b091"
+  },
+  {
+    "path": "discoverable-goals/cal-restore-service/binding.en.md",
+    "sha256": "d70b71068f2bee71e5a98a0a3da2cebd10b9e58d2d24f1e2c2698f138bc31517"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "e7dcc3fb5bf521abb718e9fd987d7645f790ef7cdebadf0b6f2abfa0c99a2917"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "04410bfdb19ea8a54d09fdce49238c7beb6c19197d4cb95ac0a0fb707eed3d78"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "f686c5162238cc8e4f888c2730191be9d1b636a78c63bd7fd580e282771c4f38"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "e68b406f7dca55d4eda8169a6cd5be04b5eec410ed8b9a3f7789ddd397bb08bb"
+  },
+  {
+    "path": "internal/skills/cal-service-restoration/SKILL.md",
+    "sha256": "acf85d6c219f8388b452a6bd505cbc03efd43d5216417def6f1a49a16548a443"
+  }
+]

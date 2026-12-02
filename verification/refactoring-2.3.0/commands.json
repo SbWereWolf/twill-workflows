@@ -1,0 +1,127 @@
+[
+  {
+    "name": "structure",
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-B",
+      "-S",
+      "tools/package_check.py",
+      "--output",
+      "/mnt/data/twill-workflows-2.3.0/verification/refactoring-2.3.0/structure.json"
+    ],
+    "cwd": "/mnt/data/twill-workflows-2.3.0",
+    "exit_code": 0,
+    "duration_seconds": 0.139171,
+    "log": "structure.log"
+  },
+  {
+    "name": "decision-audit",
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-B",
+      "-S",
+      "tools/decision_audit.py",
+      "--output",
+      "/mnt/data/twill-workflows-2.3.0/verification/refactoring-2.3.0/decision-audit.json"
+    ],
+    "cwd": "/mnt/data/twill-workflows-2.3.0",
+    "exit_code": 0,
+    "duration_seconds": 0.043751,
+    "log": "decision-audit.log"
+  },
+  {
+    "name": "decision-cases",
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-B",
+      "-S",
+      "tools/check_decision_cases.py",
+      "--output",
+      "/mnt/data/twill-workflows-2.3.0/verification/refactoring-2.3.0/decision-cases.json"
+    ],
+    "cwd": "/mnt/data/twill-workflows-2.3.0",
+    "exit_code": 0,
+    "duration_seconds": 0.165639,
+    "log": "decision-cases.log"
+  },
+  {
+    "name": "legacy-cases",
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-B",
+      "-S",
+      "tools/evaluate_cases.py",
+      "--root",
+      "/mnt/data/twill-workflows-2.3.0"
+    ],
+    "cwd": "/mnt/data/twill-workflows-2.3.0",
+    "exit_code": 0,
+    "duration_seconds": 0.038029,
+    "log": "legacy-cases.log"
+  },
+  {
+    "name": "unit",
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-B",
+      "-S",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "verification",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "cwd": "/mnt/data/twill-workflows-2.3.0",
+    "exit_code": 0,
+    "duration_seconds": 4.391327,
+    "log": "unit.log"
+  },
+  {
+    "name": "cases",
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-B",
+      "-S",
+      "tools/run_refactoring_cases.py",
+      "--output",
+      "/mnt/data/twill-workflows-2.3.0/evaluation/refactoring/executed"
+    ],
+    "cwd": "/mnt/data/twill-workflows-2.3.0",
+    "exit_code": 0,
+    "duration_seconds": 8.012467,
+    "log": "cases.log"
+  },
+  {
+    "name": "compare",
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-B",
+      "-S",
+      "tools/compare_refactoring_policy.py",
+      "--output",
+      "/mnt/data/twill-workflows-2.3.0/evaluation/refactoring/executed/policy-comparison.json"
+    ],
+    "cwd": "/mnt/data/twill-workflows-2.3.0",
+    "exit_code": 0,
+    "duration_seconds": 0.039783,
+    "log": "compare.log"
+  },
+  {
+    "name": "mutations",
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-B",
+      "-S",
+      "tools/mutate_refactoring_guards.py",
+      "--output",
+      "/mnt/data/twill-workflows-2.3.0/evaluation/refactoring/executed/mutations.json"
+    ],
+    "cwd": "/mnt/data/twill-workflows-2.3.0",
+    "exit_code": 0,
+    "duration_seconds": 0.760451,
+    "log": "mutations.log"
+  }
+]

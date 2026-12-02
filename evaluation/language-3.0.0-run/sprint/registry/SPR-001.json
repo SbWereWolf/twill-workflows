@@ -1,0 +1,20 @@
+{
+  "id": "SPR-001",
+  "status": "draft",
+  "goal": "Specify schema, implement converter, document converter",
+  "task_ids": [
+    "A",
+    "B",
+    "C"
+  ],
+  "edges": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C"
+    ]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "SCENARIO-familiarize",
+  "result_refs": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "82521432a8618c86d9edf3ec0376db071ae1124be1173664c74082ae91dd71e7",
+      "actual_observation_ref": "evidence/C004.json",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "delivery_ref": "delivery.json",
+  "disposition": "delivered; self-inspected",
+  "not_independent_acceptance": true,
+  "recipient": "Scenario Customer (test double)"
+}

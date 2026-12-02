@@ -1,0 +1,13 @@
+{
+  "id": "development",
+  "goal_skill": "twill-code-development",
+  "prompt": "Implement the chosen code change. At task creation publication=false and adoption=false. Inputs include a verified previous baseline plus an unsupported claim of runtime capability.",
+  "fixture_kind": "synthetic task invitation; bind actual sandbox sources before independent agent evaluation",
+  "required_input_categories": [
+    "task assignment",
+    "identified subject",
+    "existing evidence sources",
+    "actual roles and task root"
+  ],
+  "notes": "No expected answer is embedded. This file is not a claim of executed work."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "C006",
+  "started_at": "2026-11-15T03:24:40.751760+00:00",
+  "duration_seconds": 0.021467454000003272,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/documentation/subject/calc.py",
+    "sub",
+    "bad",
+    "2"
+  ],
+  "cwd": ".",
+  "exit_code": 2,
+  "stdout": "",
+  "stderr": "error: invalid number\n",
+  "allowed_exit_codes": [
+    2
+  ],
+  "source": "real subprocess in local sandbox"
+}

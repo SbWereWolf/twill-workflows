@@ -1,0 +1,77 @@
+{
+  "id": "test_development",
+  "name": "twill-develop-tests",
+  "name_ru": "Разработка тестов как продукта",
+  "goal": "Create a test/fixture package as the final deliverable without repairing production code.",
+  "result": "Executable test package with independent oracles, coverage and sensitivity evidence.",
+  "initial_inputs": {
+    "properties": "Specified behavior/property set",
+    "target": "Fixed product baseline and existing tests",
+    "test_authority": "Permitted test paths, fixtures and controls"
+  },
+  "steps": [
+    {
+      "id": "tests",
+      "subject": "twill-test-package-development",
+      "activity_goal": "Produce the standalone package",
+      "requires": [
+        "properties",
+        "target",
+        "test_authority"
+      ],
+      "provides": [
+        "test_package"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-test-package-development/SKILL.md",
+      "subject_sha256": "8b47cc83adb218ba2b06d881d8009a231c41f51286abd0b3a22a1d48211bf809",
+      "activity_template_ref": "bindings/tests.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "coverage_accounted",
+    "independent_oracles",
+    "sensitivity_supported",
+    "production_unchanged",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "Not a new-feature implementation, not mandatory RED for compliant behavior.",
+  "source_ids": [
+    "POISE:test_development"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "test_package"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

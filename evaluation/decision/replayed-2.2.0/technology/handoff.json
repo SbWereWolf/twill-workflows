@@ -1,0 +1,18 @@
+{
+  "task_id": "SCENARIO-technology",
+  "result_refs": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "093662fb2dd8dc099ef67defcf65d05aa336d76bd3dda5abcd03ea70e679a2ba",
+      "actual_observation_ref": "evidence/C005.json",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "delivery_ref": "delivery.json",
+  "disposition": "delivered; self-inspected",
+  "not_independent_acceptance": true,
+  "recipient": "Scenario Customer (test double)"
+}

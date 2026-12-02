@@ -1,0 +1,4023 @@
+{
+  "schema": "twill-decision-coverage-1",
+  "version": "3.0.0",
+  "source": "Actual 3.0.0 skill documents, subject descriptors and Goal workflows, not previous discussion",
+  "universal_skill": "internal/skills/twill-activity/SKILL.md",
+  "universal_operation_classes": {
+    "Preparation.Work": [
+      "DC01",
+      "DC02",
+      "DC03",
+      "DC04",
+      "DC05",
+      "DC10",
+      "DC11"
+    ],
+    "Execution.Work": [
+      "DC03",
+      "DC05",
+      "DC06",
+      "DC07",
+      "DC08",
+      "DC09",
+      "DC10",
+      "DC11",
+      "DC16",
+      "DC20"
+    ],
+    "Primary.Inspection": [
+      "DC06",
+      "DC07",
+      "DC08",
+      "DC09",
+      "DC10",
+      "DC12",
+      "DC13",
+      "DC16",
+      "DC18"
+    ],
+    "Remediation.Work": [
+      "DC05",
+      "DC07",
+      "DC08",
+      "DC10",
+      "DC11",
+      "DC14",
+      "DC15"
+    ],
+    "CorrectionReview": [
+      "DC07",
+      "DC08",
+      "DC10",
+      "DC14",
+      "DC15"
+    ],
+    "DoD.Validation": [
+      "DC10",
+      "DC17"
+    ],
+    "Customer.Decision": [
+      "DC19"
+    ],
+    "Task.Delivery": [
+      "DC20",
+      "DC21",
+      "DC22",
+      "DC23",
+      "DC24"
+    ]
+  },
+  "subject_skills": {
+    "twill-adoption": {
+      "skill": "internal/skills/twill-adoption/SKILL.md",
+      "contract": "internal/skills/twill-adoption/references/contract.en.md",
+      "descriptor": "internal/skills/twill-adoption/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A10-W1": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ],
+        "A10-W2": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ],
+        "A10-W3": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ],
+        "A10-W4": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ],
+        "A10-W5": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ],
+        "A10-W6": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ]
+      },
+      "material_questions": {
+        "A10-Q1": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ],
+        "A10-Q2": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ],
+        "A10-Q3": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ],
+        "A10-Q4": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ],
+        "A10-Q5": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC24"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC20",
+        "DC22",
+        "DC24"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-as-is": {
+      "skill": "internal/skills/twill-as-is/SKILL.md",
+      "contract": "internal/skills/twill-as-is/references/contract.en.md",
+      "descriptor": "internal/skills/twill-as-is/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A02-W1": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ],
+        "A02-W2": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ],
+        "A02-W3": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ],
+        "A02-W4": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ],
+        "A02-W5": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ],
+        "A02-W6": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ]
+      },
+      "material_questions": {
+        "A02-Q1": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ],
+        "A02-Q2": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ],
+        "A02-Q3": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ],
+        "A02-Q4": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ],
+        "A02-Q5": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC08"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC01",
+        "DC02",
+        "DC08"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-codebase-familiarization": {
+      "skill": "internal/skills/twill-codebase-familiarization/SKILL.md",
+      "contract": "internal/skills/twill-codebase-familiarization/references/contract.en.md",
+      "descriptor": "internal/skills/twill-codebase-familiarization/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N01-W1": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC05"
+        ],
+        "N01-W2": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC05"
+        ],
+        "N01-W3": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC05"
+        ],
+        "N01-W4": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC05"
+        ],
+        "N01-W5": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC05"
+        ]
+      },
+      "material_questions": {
+        "N01-Q1": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC05"
+        ],
+        "N01-Q2": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC05"
+        ],
+        "N01-Q3": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC05"
+        ],
+        "N01-Q4": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC05"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC01",
+        "DC02",
+        "DC05"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-data-migration": {
+      "skill": "internal/skills/twill-data-migration/SKILL.md",
+      "contract": "internal/skills/twill-data-migration/references/contract.en.md",
+      "descriptor": "internal/skills/twill-data-migration/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N11-W1": [
+          "DC05",
+          "DC20",
+          "DC32"
+        ],
+        "N11-W2": [
+          "DC05",
+          "DC20",
+          "DC32"
+        ],
+        "N11-W3": [
+          "DC05",
+          "DC20",
+          "DC32"
+        ],
+        "N11-W4": [
+          "DC05",
+          "DC20",
+          "DC32"
+        ],
+        "N11-W5": [
+          "DC05",
+          "DC20",
+          "DC32"
+        ],
+        "N11-W6": [
+          "DC05",
+          "DC20",
+          "DC32"
+        ]
+      },
+      "material_questions": {
+        "N11-Q1": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC32"
+        ],
+        "N11-Q2": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC32"
+        ],
+        "N11-Q3": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC32"
+        ],
+        "N11-Q4": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC32"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC20",
+        "DC32"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-documentation": {
+      "skill": "internal/skills/twill-documentation/SKILL.md",
+      "contract": "internal/skills/twill-documentation/references/contract.en.md",
+      "descriptor": "internal/skills/twill-documentation/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A07-W1": [
+          "DC05",
+          "DC08",
+          "DC36"
+        ],
+        "A07-W2": [
+          "DC05",
+          "DC08",
+          "DC36"
+        ],
+        "A07-W3": [
+          "DC05",
+          "DC08",
+          "DC36"
+        ],
+        "A07-W4": [
+          "DC05",
+          "DC08",
+          "DC36"
+        ],
+        "A07-W5": [
+          "DC05",
+          "DC08",
+          "DC36"
+        ],
+        "A07-W6": [
+          "DC05",
+          "DC08",
+          "DC36"
+        ]
+      },
+      "material_questions": {
+        "A07-Q1": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC36"
+        ],
+        "A07-Q2": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC36"
+        ],
+        "A07-Q3": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC36"
+        ],
+        "A07-Q4": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC36"
+        ],
+        "A07-Q5": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC36"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC08",
+        "DC36"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-environment-change": {
+      "skill": "internal/skills/twill-environment-change/SKILL.md",
+      "contract": "internal/skills/twill-environment-change/references/contract.en.md",
+      "descriptor": "internal/skills/twill-environment-change/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N09-W1": [
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ],
+        "N09-W2": [
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ],
+        "N09-W3": [
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ],
+        "N09-W4": [
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ],
+        "N09-W5": [
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ],
+        "N09-W6": [
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ]
+      },
+      "material_questions": {
+        "N09-Q1": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ],
+        "N09-Q2": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ],
+        "N09-Q3": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ],
+        "N09-Q4": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC20",
+          "DC22"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC08",
+        "DC20",
+        "DC22"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-evidence-analysis": {
+      "skill": "internal/skills/twill-evidence-analysis/SKILL.md",
+      "contract": "internal/skills/twill-evidence-analysis/references/contract.en.md",
+      "descriptor": "internal/skills/twill-evidence-analysis/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N02-W1": [
+          "DC05",
+          "DC01",
+          "DC25"
+        ],
+        "N02-W2": [
+          "DC05",
+          "DC01",
+          "DC25"
+        ],
+        "N02-W3": [
+          "DC05",
+          "DC01",
+          "DC25"
+        ],
+        "N02-W4": [
+          "DC05",
+          "DC01",
+          "DC25"
+        ],
+        "N02-W5": [
+          "DC05",
+          "DC01",
+          "DC25"
+        ],
+        "N02-W6": [
+          "DC05",
+          "DC01",
+          "DC25"
+        ]
+      },
+      "material_questions": {
+        "N02-Q1": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC25"
+        ],
+        "N02-Q2": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC25"
+        ],
+        "N02-Q3": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC25"
+        ],
+        "N02-Q4": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC25"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC01",
+        "DC25"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-external-assessment": {
+      "skill": "internal/skills/twill-external-assessment/SKILL.md",
+      "contract": "internal/skills/twill-external-assessment/references/contract.en.md",
+      "descriptor": "internal/skills/twill-external-assessment/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N03-W1": [
+          "DC05",
+          "DC12",
+          "DC25"
+        ],
+        "N03-W2": [
+          "DC05",
+          "DC12",
+          "DC25"
+        ],
+        "N03-W3": [
+          "DC05",
+          "DC12",
+          "DC25"
+        ],
+        "N03-W4": [
+          "DC05",
+          "DC12",
+          "DC25"
+        ],
+        "N03-W5": [
+          "DC05",
+          "DC12",
+          "DC25"
+        ]
+      },
+      "material_questions": {
+        "N03-Q1": [
+          "DC01",
+          "DC05",
+          "DC12",
+          "DC25"
+        ],
+        "N03-Q2": [
+          "DC01",
+          "DC05",
+          "DC12",
+          "DC25"
+        ],
+        "N03-Q3": [
+          "DC01",
+          "DC05",
+          "DC12",
+          "DC25"
+        ],
+        "N03-Q4": [
+          "DC01",
+          "DC05",
+          "DC12",
+          "DC25"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC12",
+        "DC25"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-failure-diagnostics": {
+      "skill": "internal/skills/twill-failure-diagnostics/SKILL.md",
+      "contract": "internal/skills/twill-failure-diagnostics/references/contract.en.md",
+      "descriptor": "internal/skills/twill-failure-diagnostics/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N04-W1": [
+          "DC05",
+          "DC01",
+          "DC26"
+        ],
+        "N04-W2": [
+          "DC05",
+          "DC01",
+          "DC26"
+        ],
+        "N04-W3": [
+          "DC05",
+          "DC01",
+          "DC26"
+        ],
+        "N04-W4": [
+          "DC05",
+          "DC01",
+          "DC26"
+        ],
+        "N04-W5": [
+          "DC05",
+          "DC01",
+          "DC26"
+        ],
+        "N04-W6": [
+          "DC05",
+          "DC01",
+          "DC26"
+        ]
+      },
+      "material_questions": {
+        "N04-Q1": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC26"
+        ],
+        "N04-Q2": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC26"
+        ],
+        "N04-Q3": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC26"
+        ],
+        "N04-Q4": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC26"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC01",
+        "DC26"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-green-implementation": {
+      "skill": "internal/skills/twill-green-implementation/SKILL.md",
+      "contract": "internal/skills/twill-green-implementation/references/contract.en.md",
+      "descriptor": "internal/skills/twill-green-implementation/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A05-W1": [
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ],
+        "A05-W2": [
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ],
+        "A05-W3": [
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ],
+        "A05-W4": [
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ],
+        "A05-W5": [
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ],
+        "A05-W6": [
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ]
+      },
+      "material_questions": {
+        "A05-Q1": [
+          "DC01",
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ],
+        "A05-Q2": [
+          "DC01",
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ],
+        "A05-Q3": [
+          "DC01",
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ],
+        "A05-Q4": [
+          "DC01",
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ],
+        "A05-Q5": [
+          "DC01",
+          "DC05",
+          "DC07",
+          "DC08",
+          "DC09",
+          "DC10",
+          "DC11"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC07",
+        "DC08",
+        "DC09",
+        "DC10",
+        "DC11"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-integration": {
+      "skill": "internal/skills/twill-integration/SKILL.md",
+      "contract": "internal/skills/twill-integration/references/contract.en.md",
+      "descriptor": "internal/skills/twill-integration/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A08-W1": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A08-W2": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A08-W3": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A08-W4": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A08-W5": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A08-W6": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ]
+      },
+      "material_questions": {
+        "A08-Q1": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A08-Q2": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A08-Q3": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A08-Q4": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A08-Q5": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC20",
+        "DC22",
+        "DC30"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-profiling": {
+      "skill": "internal/skills/twill-profiling/SKILL.md",
+      "contract": "internal/skills/twill-profiling/references/contract.en.md",
+      "descriptor": "internal/skills/twill-profiling/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N08-W1": [
+          "DC05",
+          "DC06",
+          "DC27"
+        ],
+        "N08-W2": [
+          "DC05",
+          "DC06",
+          "DC27"
+        ],
+        "N08-W3": [
+          "DC05",
+          "DC06",
+          "DC27"
+        ],
+        "N08-W4": [
+          "DC05",
+          "DC06",
+          "DC27"
+        ],
+        "N08-W5": [
+          "DC05",
+          "DC06",
+          "DC27"
+        ],
+        "N08-W6": [
+          "DC05",
+          "DC06",
+          "DC27"
+        ]
+      },
+      "material_questions": {
+        "N08-Q1": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC27"
+        ],
+        "N08-Q2": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC27"
+        ],
+        "N08-Q3": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC27"
+        ],
+        "N08-Q4": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC27"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC06",
+        "DC27"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-publication": {
+      "skill": "internal/skills/twill-publication/SKILL.md",
+      "contract": "internal/skills/twill-publication/references/contract.en.md",
+      "descriptor": "internal/skills/twill-publication/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A09-W1": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A09-W2": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A09-W3": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A09-W4": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A09-W5": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A09-W6": [
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ]
+      },
+      "material_questions": {
+        "A09-Q1": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A09-Q2": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A09-Q3": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A09-Q4": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ],
+        "A09-Q5": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC22",
+          "DC30"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC20",
+        "DC22",
+        "DC30"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-red-tests": {
+      "skill": "internal/skills/twill-red-tests/SKILL.md",
+      "contract": "internal/skills/twill-red-tests/references/contract.en.md",
+      "descriptor": "internal/skills/twill-red-tests/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A04-W1": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "A04-W2": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "A04-W3": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "A04-W4": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "A04-W5": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "A04-W6": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ]
+      },
+      "material_questions": {
+        "A04-Q1": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "A04-Q2": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "A04-Q3": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "A04-Q4": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "A04-Q5": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC28"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC06",
+        "DC28"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-refactoring": {
+      "skill": "internal/skills/twill-refactoring/SKILL.md",
+      "contract": "internal/skills/twill-refactoring/references/contract.en.md",
+      "descriptor": "internal/skills/twill-refactoring/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A06-W1": [
+          "DC05",
+          "DC08",
+          "DC29"
+        ],
+        "A06-W2": [
+          "DC05",
+          "DC08",
+          "DC29"
+        ],
+        "A06-W3": [
+          "DC05",
+          "DC08",
+          "DC29"
+        ],
+        "A06-W4": [
+          "DC05",
+          "DC08",
+          "DC29"
+        ],
+        "A06-W5": [
+          "DC05",
+          "DC08",
+          "DC29"
+        ],
+        "A06-W6": [
+          "DC05",
+          "DC08",
+          "DC29"
+        ]
+      },
+      "material_questions": {
+        "A06-Q1": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC29"
+        ],
+        "A06-Q2": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC29"
+        ],
+        "A06-Q3": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC29"
+        ],
+        "A06-Q4": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC29"
+        ],
+        "A06-Q5": [
+          "DC01",
+          "DC05",
+          "DC08",
+          "DC29"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC08",
+        "DC29"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-service-restoration": {
+      "skill": "internal/skills/twill-service-restoration/SKILL.md",
+      "contract": "internal/skills/twill-service-restoration/references/contract.en.md",
+      "descriptor": "internal/skills/twill-service-restoration/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N10-W1": [
+          "DC05",
+          "DC20",
+          "DC31"
+        ],
+        "N10-W2": [
+          "DC05",
+          "DC20",
+          "DC31"
+        ],
+        "N10-W3": [
+          "DC05",
+          "DC20",
+          "DC31"
+        ],
+        "N10-W4": [
+          "DC05",
+          "DC20",
+          "DC31"
+        ],
+        "N10-W5": [
+          "DC05",
+          "DC20",
+          "DC31"
+        ]
+      },
+      "material_questions": {
+        "N10-Q1": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC31"
+        ],
+        "N10-Q2": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC31"
+        ],
+        "N10-Q3": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC31"
+        ],
+        "N10-Q4": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC31"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC20",
+        "DC31"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-software-retirement": {
+      "skill": "internal/skills/twill-software-retirement/SKILL.md",
+      "contract": "internal/skills/twill-software-retirement/references/contract.en.md",
+      "descriptor": "internal/skills/twill-software-retirement/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N12-W1": [
+          "DC05",
+          "DC20",
+          "DC33"
+        ],
+        "N12-W2": [
+          "DC05",
+          "DC20",
+          "DC33"
+        ],
+        "N12-W3": [
+          "DC05",
+          "DC20",
+          "DC33"
+        ],
+        "N12-W4": [
+          "DC05",
+          "DC20",
+          "DC33"
+        ],
+        "N12-W5": [
+          "DC05",
+          "DC20",
+          "DC33"
+        ]
+      },
+      "material_questions": {
+        "N12-Q1": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC33"
+        ],
+        "N12-Q2": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC33"
+        ],
+        "N12-Q3": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC33"
+        ],
+        "N12-Q4": [
+          "DC01",
+          "DC05",
+          "DC20",
+          "DC33"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC20",
+        "DC33"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-solution-planning": {
+      "skill": "internal/skills/twill-solution-planning/SKILL.md",
+      "contract": "internal/skills/twill-solution-planning/references/contract.en.md",
+      "descriptor": "internal/skills/twill-solution-planning/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A03-W1": [
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ],
+        "A03-W2": [
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ],
+        "A03-W3": [
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ],
+        "A03-W4": [
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ],
+        "A03-W5": [
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ],
+        "A03-W6": [
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ]
+      },
+      "material_questions": {
+        "A03-Q1": [
+          "DC01",
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ],
+        "A03-Q2": [
+          "DC01",
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ],
+        "A03-Q3": [
+          "DC01",
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ],
+        "A03-Q4": [
+          "DC01",
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ],
+        "A03-Q5": [
+          "DC01",
+          "DC05",
+          "DC04",
+          "DC07",
+          "DC09"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC04",
+        "DC07",
+        "DC09"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-sprint-composition": {
+      "skill": "internal/skills/twill-sprint-composition/SKILL.md",
+      "contract": "internal/skills/twill-sprint-composition/references/contract.en.md",
+      "descriptor": "internal/skills/twill-sprint-composition/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N06-W1": [
+          "DC05",
+          "DC34",
+          "DC35"
+        ],
+        "N06-W2": [
+          "DC05",
+          "DC34",
+          "DC35"
+        ],
+        "N06-W3": [
+          "DC05",
+          "DC34",
+          "DC35"
+        ],
+        "N06-W4": [
+          "DC05",
+          "DC34",
+          "DC35"
+        ],
+        "N06-W5": [
+          "DC05",
+          "DC34",
+          "DC35"
+        ],
+        "N06-W6": [
+          "DC05",
+          "DC34",
+          "DC35"
+        ]
+      },
+      "material_questions": {
+        "N06-Q1": [
+          "DC01",
+          "DC05",
+          "DC34",
+          "DC35"
+        ],
+        "N06-Q2": [
+          "DC01",
+          "DC05",
+          "DC34",
+          "DC35"
+        ],
+        "N06-Q3": [
+          "DC01",
+          "DC05",
+          "DC34",
+          "DC35"
+        ],
+        "N06-Q4": [
+          "DC01",
+          "DC05",
+          "DC34",
+          "DC35"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC34",
+        "DC35"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-task-contract-authoring": {
+      "skill": "internal/skills/twill-task-contract-authoring/SKILL.md",
+      "contract": "internal/skills/twill-task-contract-authoring/references/contract.en.md",
+      "descriptor": "internal/skills/twill-task-contract-authoring/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N05-W1": [
+          "DC05",
+          "DC01",
+          "DC34"
+        ],
+        "N05-W2": [
+          "DC05",
+          "DC01",
+          "DC34"
+        ],
+        "N05-W3": [
+          "DC05",
+          "DC01",
+          "DC34"
+        ],
+        "N05-W4": [
+          "DC05",
+          "DC01",
+          "DC34"
+        ],
+        "N05-W5": [
+          "DC05",
+          "DC01",
+          "DC34"
+        ],
+        "N05-W6": [
+          "DC05",
+          "DC01",
+          "DC34"
+        ]
+      },
+      "material_questions": {
+        "N05-Q1": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC34"
+        ],
+        "N05-Q2": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC34"
+        ],
+        "N05-Q3": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC34"
+        ],
+        "N05-Q4": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC34"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC01",
+        "DC34"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-test-package-development": {
+      "skill": "internal/skills/twill-test-package-development/SKILL.md",
+      "contract": "internal/skills/twill-test-package-development/references/contract.en.md",
+      "descriptor": "internal/skills/twill-test-package-development/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "N07-W1": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "N07-W2": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "N07-W3": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "N07-W4": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "N07-W5": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "N07-W6": [
+          "DC05",
+          "DC06",
+          "DC28"
+        ]
+      },
+      "material_questions": {
+        "N07-Q1": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "N07-Q2": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "N07-Q3": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC28"
+        ],
+        "N07-Q4": [
+          "DC01",
+          "DC05",
+          "DC06",
+          "DC28"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC06",
+        "DC28"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    },
+    "twill-to-be": {
+      "skill": "internal/skills/twill-to-be/SKILL.md",
+      "contract": "internal/skills/twill-to-be/references/contract.en.md",
+      "descriptor": "internal/skills/twill-to-be/subject.json",
+      "activity_contract_gates": {
+        "Preparation.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Preparation.DoD": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoR": [
+          "DC03",
+          "DC17"
+        ],
+        "Execution.DoD": [
+          "DC03",
+          "DC17"
+        ]
+      },
+      "material_worksteps": {
+        "A01-W1": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ],
+        "A01-W2": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ],
+        "A01-W3": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ],
+        "A01-W4": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ],
+        "A01-W5": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ],
+        "A01-W6": [
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ]
+      },
+      "material_questions": {
+        "A01-Q1": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ],
+        "A01-Q2": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ],
+        "A01-Q3": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ],
+        "A01-Q4": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ],
+        "A01-Q5": [
+          "DC01",
+          "DC05",
+          "DC01",
+          "DC02",
+          "DC34"
+        ]
+      },
+      "subject_conclusion_classes": [
+        "DC01",
+        "DC02",
+        "DC34"
+      ],
+      "note": "Every step/question assessment is handled under the assigned current Twill Operation; no automatic extra inspection or role. A question not applicable requires original authorization and an attributable decision."
+    }
+  },
+  "goal_skills": {
+    "twill-change-environment": {
+      "skill": "discoverable-goals/twill-change-environment/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-change-environment/binding.en.md",
+      "workflow": "discoverable-goals/twill-change-environment/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "baseline",
+          "subject": "twill-environment-change",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC08",
+            "DC20",
+            "DC22"
+          ]
+        },
+        {
+          "id": "change",
+          "subject": "twill-environment-change",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC08",
+            "DC20",
+            "DC22"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "current_effect_identity": [
+          "DC07",
+          "DC08",
+          "DC24"
+        ],
+        "desired_state_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "preservation_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "authorized_actions_only": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-code-development": {
+      "skill": "discoverable-goals/twill-code-development/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-code-development/binding.en.md",
+      "workflow": "discoverable-goals/twill-code-development/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "A01",
+          "subject": "twill-to-be",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC02",
+            "DC34"
+          ]
+        },
+        {
+          "id": "A02",
+          "subject": "twill-as-is",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC02",
+            "DC08"
+          ]
+        },
+        {
+          "id": "A03",
+          "subject": "twill-solution-planning",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC04",
+            "DC07",
+            "DC09"
+          ]
+        },
+        {
+          "id": "A04",
+          "subject": "twill-red-tests",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC06",
+            "DC28"
+          ]
+        },
+        {
+          "id": "A05",
+          "subject": "twill-green-implementation",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC07",
+            "DC08",
+            "DC09",
+            "DC10",
+            "DC11"
+          ]
+        },
+        {
+          "id": "A06",
+          "subject": "twill-refactoring",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC08",
+            "DC29"
+          ]
+        },
+        {
+          "id": "A07",
+          "subject": "twill-documentation",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC08",
+            "DC36"
+          ]
+        },
+        {
+          "id": "A08",
+          "subject": "twill-integration",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC20",
+            "DC22",
+            "DC30"
+          ]
+        },
+        {
+          "id": "A09",
+          "subject": "twill-publication",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC20",
+            "DC22",
+            "DC30"
+          ]
+        },
+        {
+          "id": "A10",
+          "subject": "twill-adoption",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC20",
+            "DC22",
+            "DC24"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "mandatory_selected_results_accounted": [
+          "DC06",
+          "DC24"
+        ],
+        "behavior_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "integration_target_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "all_selected_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-deploy-release": {
+      "skill": "discoverable-goals/twill-deploy-release/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-deploy-release/binding.en.md",
+      "workflow": "discoverable-goals/twill-deploy-release/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "adopt",
+          "subject": "twill-adoption",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC20",
+            "DC22",
+            "DC24"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "artifact_matches_accepted_release": [
+          "DC06",
+          "DC24"
+        ],
+        "effective_entrypoint_version": [
+          "DC07",
+          "DC08",
+          "DC24"
+        ],
+        "required_use_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "scope_effects_accounted": [
+          "DC07",
+          "DC08",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-design-solution": {
+      "skill": "discoverable-goals/twill-design-solution/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-design-solution/binding.en.md",
+      "workflow": "discoverable-goals/twill-design-solution/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "design",
+          "subject": "twill-solution-planning",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC04",
+            "DC07",
+            "DC09"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "alternatives_compared": [
+          "DC06",
+          "DC24"
+        ],
+        "selection_authorized": [
+          "DC06",
+          "DC24"
+        ],
+        "design_covers_obligations": [
+          "DC06",
+          "DC24"
+        ],
+        "design_verification_supported": [
+          "DC06",
+          "DC24"
+        ],
+        "no_product_implementation": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-develop-tests": {
+      "skill": "discoverable-goals/twill-develop-tests/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-develop-tests/binding.en.md",
+      "workflow": "discoverable-goals/twill-develop-tests/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "tests",
+          "subject": "twill-test-package-development",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC06",
+            "DC28"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "coverage_accounted": [
+          "DC06",
+          "DC24"
+        ],
+        "independent_oracles": [
+          "DC06",
+          "DC24"
+        ],
+        "sensitivity_supported": [
+          "DC06",
+          "DC24"
+        ],
+        "production_unchanged": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-diagnose-environment": {
+      "skill": "discoverable-goals/twill-diagnose-environment/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-diagnose-environment/binding.en.md",
+      "workflow": "discoverable-goals/twill-diagnose-environment/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "reproduction",
+          "subject": "twill-failure-diagnostics",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC26"
+          ]
+        },
+        {
+          "id": "experiments",
+          "subject": "twill-failure-diagnostics",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC26"
+          ]
+        },
+        {
+          "id": "causal_report",
+          "subject": "twill-failure-diagnostics",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC26"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "symptoms_distinguished": [
+          "DC06",
+          "DC24"
+        ],
+        "causal_evidence_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "confirmation_reconciled": [
+          "DC06",
+          "DC24"
+        ],
+        "uncertainty_permitted_or_cause_supported": [
+          "DC06",
+          "DC24"
+        ],
+        "target_unchanged": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-evaluate-technology": {
+      "skill": "discoverable-goals/twill-evaluate-technology/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-evaluate-technology/binding.en.md",
+      "workflow": "discoverable-goals/twill-evaluate-technology/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "research",
+          "subject": "twill-evidence-analysis",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC25"
+          ]
+        },
+        {
+          "id": "assessment",
+          "subject": "twill-external-assessment",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC12",
+            "DC25"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "criteria_coverage_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "candidate_version_bound": [
+          "DC10",
+          "DC24"
+        ],
+        "decisive_claims_checked": [
+          "DC06",
+          "DC24"
+        ],
+        "limitations_and_uncertainty_explicit": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-integrate-results": {
+      "skill": "discoverable-goals/twill-integrate-results/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-integrate-results/binding.en.md",
+      "workflow": "discoverable-goals/twill-integrate-results/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "integration",
+          "subject": "twill-integration",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC20",
+            "DC22",
+            "DC30"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "candidate_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "target_source_inclusion_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "actual_delivery_effect_identified": [
+          "DC07",
+          "DC08",
+          "DC24"
+        ],
+        "local_record_not_target_claim": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-maintain-software": {
+      "skill": "discoverable-goals/twill-maintain-software/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-maintain-software/binding.en.md",
+      "workflow": "discoverable-goals/twill-maintain-software/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "requirements",
+          "subject": "twill-to-be",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC02",
+            "DC34"
+          ]
+        },
+        {
+          "id": "baseline",
+          "subject": "twill-as-is",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC02",
+            "DC08"
+          ]
+        },
+        {
+          "id": "design",
+          "subject": "twill-solution-planning",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC04",
+            "DC07",
+            "DC09"
+          ]
+        },
+        {
+          "id": "tests",
+          "subject": "twill-test-package-development",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC06",
+            "DC28"
+          ]
+        },
+        {
+          "id": "implementation",
+          "subject": "twill-green-implementation",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC07",
+            "DC08",
+            "DC09",
+            "DC10",
+            "DC11"
+          ]
+        },
+        {
+          "id": "documentation",
+          "subject": "twill-documentation",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC08",
+            "DC36"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "maintenance_objective_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "compatibility_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "evidence_current": [
+          "DC06",
+          "DC24"
+        ],
+        "documentation_accounted": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-migrate-data": {
+      "skill": "discoverable-goals/twill-migrate-data/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-migrate-data/binding.en.md",
+      "workflow": "discoverable-goals/twill-migrate-data/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "migrate",
+          "subject": "twill-data-migration",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC20",
+            "DC32"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "population_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "key_content_invariants_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "exceptions_accounted": [
+          "DC06",
+          "DC24"
+        ],
+        "cutover_state_correct": [
+          "DC06",
+          "DC24"
+        ],
+        "no_unauthorized_source_deletion": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-profile-software": {
+      "skill": "discoverable-goals/twill-profile-software/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-profile-software/binding.en.md",
+      "workflow": "discoverable-goals/twill-profile-software/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "baseline",
+          "subject": "twill-profiling",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC06",
+            "DC27"
+          ]
+        },
+        {
+          "id": "measurement",
+          "subject": "twill-profiling",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC06",
+            "DC27"
+          ]
+        },
+        {
+          "id": "analysis",
+          "subject": "twill-profiling",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC06",
+            "DC27"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "raw_measurements_identified": [
+          "DC06",
+          "DC24"
+        ],
+        "workload_comparable": [
+          "DC06",
+          "DC24"
+        ],
+        "uncertainty_stated": [
+          "DC06",
+          "DC24"
+        ],
+        "confirmation_reconciled": [
+          "DC06",
+          "DC24"
+        ],
+        "no_optimization": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-publish-version": {
+      "skill": "discoverable-goals/twill-publish-version/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-publish-version/binding.en.md",
+      "workflow": "discoverable-goals/twill-publish-version/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "publish",
+          "subject": "twill-publication",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC20",
+            "DC22",
+            "DC30"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "metadata_agreed": [
+          "DC06",
+          "DC24"
+        ],
+        "verified_commit_packaged": [
+          "DC06",
+          "DC24"
+        ],
+        "version_available_for_installation": [
+          "DC10",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-research": {
+      "skill": "discoverable-goals/twill-research/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-research/binding.en.md",
+      "workflow": "discoverable-goals/twill-research/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "collection",
+          "subject": "twill-evidence-analysis",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC25"
+          ]
+        },
+        {
+          "id": "analysis",
+          "subject": "twill-evidence-analysis",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC25"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "evidence_provenance_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "claims_supported": [
+          "DC06",
+          "DC24"
+        ],
+        "counterevidence_reconciled": [
+          "DC06",
+          "DC24"
+        ],
+        "required_coverage_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-restore-service": {
+      "skill": "discoverable-goals/twill-restore-service/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-restore-service/binding.en.md",
+      "workflow": "discoverable-goals/twill-restore-service/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "restore",
+          "subject": "twill-service-restoration",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC20",
+            "DC31"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "authorized_effects": [
+          "DC07",
+          "DC08",
+          "DC24"
+        ],
+        "consumer_recovery_observed": [
+          "DC06",
+          "DC24"
+        ],
+        "required_observation_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "residual_risks_handed_off": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-retire-software": {
+      "skill": "discoverable-goals/twill-retire-software/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-retire-software/binding.en.md",
+      "workflow": "discoverable-goals/twill-retire-software/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "retire",
+          "subject": "twill-software-retirement",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC20",
+            "DC33"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "cessation_observed": [
+          "DC06",
+          "DC24"
+        ],
+        "consumers_accounted": [
+          "DC06",
+          "DC24"
+        ],
+        "data_obligations_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "preserved_services_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "residual_owner_notified": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-review-result": {
+      "skill": "discoverable-goals/twill-review-result/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-review-result/binding.en.md",
+      "workflow": "discoverable-goals/twill-review-result/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "assessment",
+          "subject": "twill-external-assessment",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC12",
+            "DC25"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "subject_identity_verified": [
+          "DC10",
+          "DC24"
+        ],
+        "required_coverage_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "report_evidence_applicable": [
+          "DC06",
+          "DC24"
+        ],
+        "negative_or_unknown_correctly_qualified": [
+          "DC06",
+          "DC24"
+        ],
+        "no_external_repairs": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-specify-sprint": {
+      "skill": "discoverable-goals/twill-specify-sprint/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-specify-sprint/binding.en.md",
+      "workflow": "discoverable-goals/twill-specify-sprint/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "author",
+          "subject": "twill-sprint-composition",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC34",
+            "DC35"
+          ]
+        },
+        {
+          "id": "publish",
+          "subject": "twill-sprint-composition",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC34",
+            "DC35"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "children_cohesive": [
+          "DC06",
+          "DC24"
+        ],
+        "source_coverage_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "same_sprint_dag_valid": [
+          "DC06",
+          "DC24"
+        ],
+        "publication_membership_readback": [
+          "DC06",
+          "DC24"
+        ],
+        "no_implicit_child_start": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-specify-task": {
+      "skill": "discoverable-goals/twill-specify-task/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-specify-task/binding.en.md",
+      "workflow": "discoverable-goals/twill-specify-task/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "author",
+          "subject": "twill-task-contract-authoring",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC34"
+          ]
+        },
+        {
+          "id": "publish",
+          "subject": "twill-task-contract-authoring",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC34"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "contract_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "contract_goal_traceable": [
+          "DC24"
+        ],
+        "exact_payload_published": [
+          "DC06",
+          "DC24"
+        ],
+        "published_identity_readback": [
+          "DC10",
+          "DC24"
+        ],
+        "no_implicit_ready_start": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-understand-software": {
+      "skill": "discoverable-goals/twill-understand-software/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-understand-software/binding.en.md",
+      "workflow": "discoverable-goals/twill-understand-software/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "familiarize",
+          "subject": "twill-codebase-familiarization",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC01",
+            "DC02",
+            "DC05"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "revision_and_sources_verified": [
+          "DC06",
+          "DC24"
+        ],
+        "representative_flows_supported": [
+          "DC06",
+          "DC24"
+        ],
+        "runtime_claims_grounded": [
+          "DC06",
+          "DC24"
+        ],
+        "scope_limits_explicit": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-verify-result": {
+      "skill": "discoverable-goals/twill-verify-result/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-verify-result/binding.en.md",
+      "workflow": "discoverable-goals/twill-verify-result/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "assessment",
+          "subject": "twill-external-assessment",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC12",
+            "DC25"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "subject_identity_verified": [
+          "DC10",
+          "DC24"
+        ],
+        "required_coverage_complete": [
+          "DC06",
+          "DC24"
+        ],
+        "report_evidence_applicable": [
+          "DC06",
+          "DC24"
+        ],
+        "negative_or_unknown_correctly_qualified": [
+          "DC06",
+          "DC24"
+        ],
+        "no_external_repairs": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    },
+    "twill-write-documentation": {
+      "skill": "discoverable-goals/twill-write-documentation/SKILL.md",
+      "goal_binding": "discoverable-goals/twill-write-documentation/binding.en.md",
+      "workflow": "discoverable-goals/twill-write-documentation/workflow.json",
+      "selection": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ],
+      "subject_method_steps": [
+        {
+          "id": "documentation",
+          "subject": "twill-documentation",
+          "class_ids": [
+            "DC03",
+            "DC05",
+            "DC17",
+            "DC37",
+            "DC08",
+            "DC36"
+          ]
+        }
+      ],
+      "completion_predicates": {
+        "understanding_verified": [
+          "DC01",
+          "DC02"
+        ],
+        "document_obligations_covered": [
+          "DC06",
+          "DC24"
+        ],
+        "facts_and_examples_supported": [
+          "DC06",
+          "DC24"
+        ],
+        "links_resolve": [
+          "DC06",
+          "DC24"
+        ],
+        "source_identity_bound": [
+          "DC10",
+          "DC24"
+        ],
+        "document_delivered": [
+          "DC06",
+          "DC24"
+        ],
+        "all_activity_acceptances": [
+          "DC17"
+        ],
+        "delivery_target_resolved": [
+          "DC21",
+          "DC24"
+        ],
+        "delivery_result_verified_at_target": [
+          "DC22",
+          "DC24"
+        ],
+        "delivery_notification_sent": [
+          "DC23",
+          "DC24"
+        ],
+        "delivery_evidence_recorded": [
+          "DC10",
+          "DC24"
+        ]
+      },
+      "terminal_decision": "DC24",
+      "delivery": [
+        "DC20",
+        "DC21",
+        "DC22",
+        "DC23",
+        "DC24"
+      ],
+      "note": "Final decision requires actual Reviewer authority and accepted Subject Activity results; predicates are not mere checked boxes."
+    }
+  }
+}

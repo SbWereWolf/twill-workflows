@@ -1,0 +1,1757 @@
+{
+  "schema": "twill-decision-matrix-1",
+  "version": "2.3.1",
+  "nature": "Decision tables are normative mappings of existing Twill operations; identifiers are packaging labels, not new Domain Entities/Commands/States.",
+  "context_actors": {
+    "Executor.Work": "Executor",
+    "Reviewer.Inspection": "Reviewer",
+    "Reviewer.CorrectionReview": "Reviewer",
+    "Reviewer.DoDValidation": "Reviewer",
+    "Customer.Decision": "Customer",
+    "Executor.Delivery": "Executor",
+    "Reviewer.TaskCompletion": "Reviewer"
+  },
+  "classes": [
+    {
+      "id": "DC01",
+      "name": "Factual premise and reusable input",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "UNDERSTANDING U02-U05; Twill R03/R24",
+      "assessment_basis": "Source observations independent of Customer assertion, revision, applicability",
+      "selection_rule": "A Customer preference is normative; treat observed claims separately. A research answer may legitimately remain unknown when the answer is the requested Result.",
+      "outcomes": [
+        {
+          "id": "verified",
+          "actions": {
+            "Executor.Work": "use_verified_fact",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Preserve provenance and applicability; use only on matching input revisions"
+        },
+        {
+          "id": "contradicted",
+          "actions": {
+            "Executor.Work": "record_conflict_request_customer",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Dependent work cannot proceed until the material discrepancy is resolved"
+        },
+        {
+          "id": "unverified_or_stale",
+          "actions": {
+            "Executor.Work": "verify_or_record_missing_basis",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No positive claim or silent use of stale evidence"
+        }
+      ]
+    },
+    {
+      "id": "DC02",
+      "name": "TO-BE / AS-IS / gap comprehension",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "UNDERSTANDING U01/U06",
+      "assessment_basis": "Evidence for claims, stated Goal, recorded gap",
+      "selection_rule": "Do not require the answer of a research Task as a prerequisite to studying it.",
+      "outcomes": [
+        {
+          "id": "clear_verified",
+          "actions": {
+            "Executor.Work": "record_understanding",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Proceed under applicable admitted Task gates"
+        },
+        {
+          "id": "material_conflict",
+          "actions": {
+            "Executor.Work": "record_conflict_request_customer",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Customer decision needed before dependent work"
+        },
+        {
+          "id": "material_gap_unknown",
+          "actions": {
+            "Executor.Work": "verify_or_record_missing_basis",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not pretend the research object is an existing fact; bound unknowns"
+        }
+      ]
+    },
+    {
+      "id": "DC03",
+      "name": "Phase DoR and Admission",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "Twill R01/R03",
+      "assessment_basis": "Original DoR, readiness methods, actual observations",
+      "selection_rule": "Admission is a recorded decision based on checks, not merely the existence of DoR text.",
+      "outcomes": [
+        {
+          "id": "all_confirmed",
+          "actions": {
+            "Executor.Work": "request_actual_admission",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Admit only by existing task authority"
+        },
+        {
+          "id": "criterion_refuted",
+          "actions": {
+            "Executor.Work": "record_unmet_gate",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No dependent Work"
+        },
+        {
+          "id": "criterion_undetermined",
+          "actions": {
+            "Executor.Work": "record_missing_basis",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No implicit empty/approved list"
+        }
+      ]
+    },
+    {
+      "id": "DC04",
+      "name": "Immediate plan and SMARFit",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "Twill R04/R23",
+      "assessment_basis": "Plan, S/M/A/R criteria, source input capabilities",
+      "selection_rule": "Do not demand a future SolutionDesign in order to prepare its own Activity.",
+      "outcomes": [
+        {
+          "id": "supported",
+          "actions": {
+            "Executor.Work": "submit_plan_for_review",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Plan accepted only on attributable Review"
+        },
+        {
+          "id": "refuted",
+          "actions": {
+            "Executor.Work": "revise_draft_within_work",
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Correct within allowed Preparation or existing frozen Findings route"
+        },
+        {
+          "id": "undetermined",
+          "actions": {
+            "Executor.Work": "record_missing_basis",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No fictitious T requirement or unconditional admission"
+        }
+      ]
+    },
+    {
+      "id": "DC05",
+      "name": "Individual subject WorkStep Result",
+      "contexts": [
+        "Executor.Work"
+      ],
+      "source_rule": "Twill R05/R14/R24; subject contracts",
+      "assessment_basis": "Current WorkStep output, method and applicable gate",
+      "selection_rule": "Negative subject values can satisfy a report-style WorkStep when its specified Result is a truthful negative report.",
+      "outcomes": [
+        {
+          "id": "criterion_met",
+          "actions": {
+            "Executor.Work": "complete_step_with_evidence"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Mark verified progress and continue only to authorized WorkStep"
+        },
+        {
+          "id": "criterion_failed_repairable",
+          "actions": {
+            "Executor.Work": "correct_within_authorized_work"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Correct subject Result while Work is open, not a new RemediationPass"
+        },
+        {
+          "id": "criterion_failed_not_authorized",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Stop/transfer with original unmet criterion; do not weaken it"
+        },
+        {
+          "id": "criterion_undetermined",
+          "actions": {
+            "Executor.Work": "resolve_or_record_unverified"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Perform permitted check or retain unsupported status"
+        },
+        {
+          "id": "inapplicable_with_prior_authorization",
+          "actions": {
+            "Executor.Work": "record_authorized_nonapplication"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Only explicit Contract/Goal binding can omit a WorkStep"
+        }
+      ]
+    },
+    {
+      "id": "DC06",
+      "name": "Verification result classification",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "Twill R14/R16/R24/R28",
+      "assessment_basis": "Method, run output, oracle, run context, ResultRevision",
+      "selection_rule": "R28 applies only when RED is chosen; do not add RED to unrelated Tasks.",
+      "outcomes": [
+        {
+          "id": "valid_pass",
+          "actions": {
+            "Executor.Work": "record_check_pass",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Positive evidence only for the specified criterion/revision"
+        },
+        {
+          "id": "valid_expected_negative",
+          "actions": {
+            "Executor.Work": "record_expected_negative",
+            "Reviewer.Inspection": "assess_negative_report_criteria"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Meaningful RED or warranted negative external report is not automatically a Task failure"
+        },
+        {
+          "id": "valid_unexpected_failure",
+          "actions": {
+            "Executor.Work": "correct_or_record_unmet",
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Nonconforming result cannot be presented as satisfied"
+        },
+        {
+          "id": "invalid_or_interrupted",
+          "actions": {
+            "Executor.Work": "record_unverified_check",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Environment/test error is not positive Evidence"
+        },
+        {
+          "id": "inconclusive",
+          "actions": {
+            "Executor.Work": "resolve_or_record_unverified",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Only original criteria can allow an inconclusive final report"
+        }
+      ]
+    },
+    {
+      "id": "DC07",
+      "name": "Side-effect classification",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection",
+        "Reviewer.CorrectionReview"
+      ],
+      "source_rule": "Twill R05/R11/R14/R19/R20/R24; A05-EDOD3",
+      "assessment_basis": "Actual diff/side effect, original Scope, preservation obligations, authorized dependencies",
+      "selection_rule": "Classification precedence: authorized change before permitted; unauthorized applied change is outside_scope; unimplemented optional idea is deferred, not a deviation. Reviewer CorrectionReview cannot open a new findings window.",
+      "outcomes": [
+        {
+          "id": "necessary_authorized",
+          "actions": {
+            "Executor.Work": "record_permitted_effect",
+            "Reviewer.Inspection": "confirm_effect_compliance",
+            "Reviewer.CorrectionReview": "confirm_existing_closure_effect"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Effect justified by original obligation and necessary dependencies"
+        },
+        {
+          "id": "explicitly_permitted",
+          "actions": {
+            "Executor.Work": "record_permitted_effect",
+            "Reviewer.Inspection": "confirm_effect_compliance",
+            "Reviewer.CorrectionReview": "confirm_existing_closure_effect"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Recorded authorization and preservation checks establish admissibility"
+        },
+        {
+          "id": "prohibited_within_scope",
+          "actions": {
+            "Executor.Work": "correct_before_submission",
+            "Reviewer.Inspection": "register_finding_in_window",
+            "Reviewer.CorrectionReview": "record_nonacceptance_no_new_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Prohibition is not cured merely by disclosure"
+        },
+        {
+          "id": "outside_scope_change",
+          "actions": {
+            "Executor.Work": "remove_unrelated_change",
+            "Reviewer.Inspection": "route_scope_deviation_decision",
+            "Reviewer.CorrectionReview": "record_nonacceptance_no_new_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No voluntary extra change; ScopeDeviation requires confirmed evidence and existing procedure"
+        },
+        {
+          "id": "material_undetermined",
+          "actions": {
+            "Executor.Work": "resolve_or_record_unverified",
+            "Reviewer.Inspection": "withhold_criterion",
+            "Reviewer.CorrectionReview": "record_nonacceptance_no_new_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Cannot accept unsupported applicable preservation"
+        },
+        {
+          "id": "optional_unimplemented_idea",
+          "actions": {
+            "Executor.Work": "record_deferred_proposal",
+            "Reviewer.Inspection": "record_deferred_proposal",
+            "Reviewer.CorrectionReview": "ignore_optional_for_acceptance"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No binding Finding or change to DoD"
+        }
+      ]
+    },
+    {
+      "id": "DC08",
+      "name": "Preservation of existing obligations",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection",
+        "Reviewer.CorrectionReview"
+      ],
+      "source_rule": "Twill R05/R11/R14/R24; A05-R3",
+      "assessment_basis": "Required preserved behavior and states, selected impact scope, Evidence",
+      "selection_rule": "Default on new Task Contract: preserve applicable unaffected behavior except explicitly authorized changes. No demand to prove absence of all possible side effects.",
+      "outcomes": [
+        {
+          "id": "preserved",
+          "actions": {
+            "Executor.Work": "record_preservation_evidence",
+            "Reviewer.Inspection": "confirm_criterion",
+            "Reviewer.CorrectionReview": "confirm_existing_closure_effect"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "State what relevant boundaries were actually checked"
+        },
+        {
+          "id": "violated",
+          "actions": {
+            "Executor.Work": "correct_before_submission",
+            "Reviewer.Inspection": "register_finding_in_window",
+            "Reviewer.CorrectionReview": "record_nonacceptance_no_new_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not submit as conforming if known violating preserved property"
+        },
+        {
+          "id": "unverified_material",
+          "actions": {
+            "Executor.Work": "resolve_or_record_unverified",
+            "Reviewer.Inspection": "withhold_criterion",
+            "Reviewer.CorrectionReview": "record_nonacceptance_no_new_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Cannot infer absence of side effects from no report"
+        }
+      ]
+    },
+    {
+      "id": "DC09",
+      "name": "Scope compliance and extra implementation",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "Twill R05/R11/R19-R21",
+      "assessment_basis": "Authorized Scope, change map, actual observation",
+      "selection_rule": "Extra unimplemented suggestion is handled by DC16, not confirmed out-of-Scope implementation.",
+      "outcomes": [
+        {
+          "id": "within_scope",
+          "actions": {
+            "Executor.Work": "record_scope_assessment",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Result may proceed subject to other criteria"
+        },
+        {
+          "id": "confirmed_out_of_scope",
+          "actions": {
+            "Executor.Work": "remove_unrelated_change",
+            "Reviewer.Inspection": "route_scope_deviation_decision"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not automatically identify every technical failure as ScopeDeviation"
+        },
+        {
+          "id": "alleged_or_undetermined",
+          "actions": {
+            "Executor.Work": "resolve_or_record_unverified",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No confirmed deviation without attributable Evidence"
+        }
+      ]
+    },
+    {
+      "id": "DC10",
+      "name": "Evidence applicability",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection",
+        "Reviewer.CorrectionReview"
+      ],
+      "source_rule": "Twill R14/R16/R24",
+      "assessment_basis": "ResultRevision, actual source, method, input context",
+      "selection_rule": "Hash with no accessible bytes is not an accessible source.",
+      "outcomes": [
+        {
+          "id": "applicable_current",
+          "actions": {
+            "Executor.Work": "record_applicable_evidence",
+            "Reviewer.Inspection": "confirm_criterion",
+            "Reviewer.CorrectionReview": "confirm_original_closure"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Supports only stated criteria and current revisions"
+        },
+        {
+          "id": "stale_or_wrong_revision",
+          "actions": {
+            "Executor.Work": "recheck_affected_evidence",
+            "Reviewer.Inspection": "withhold_criterion",
+            "Reviewer.CorrectionReview": "retain_finding_unclosed"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Historic PASS retained as history but not current proof"
+        },
+        {
+          "id": "missing_or_unresolvable",
+          "actions": {
+            "Executor.Work": "record_missing_basis",
+            "Reviewer.Inspection": "withhold_criterion",
+            "Reviewer.CorrectionReview": "retain_finding_unclosed"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Unverifiable claim cannot become Acceptance"
+        }
+      ]
+    },
+    {
+      "id": "DC11",
+      "name": "Executor Submission readiness",
+      "contexts": [
+        "Executor.Work"
+      ],
+      "source_rule": "Twill R05/R14/R17/R18; execution guide",
+      "assessment_basis": "Current source/ResultRevision, original Scope/DoD, side-effect assessment",
+      "selection_rule": "No assertive compliant Submission merely because a violation was disclosed.",
+      "outcomes": [
+        {
+          "id": "conforming_supported",
+          "actions": {
+            "Executor.Work": "submit_with_evidence"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Submission is not Acceptance"
+        },
+        {
+          "id": "known_violation_repairable",
+          "actions": {
+            "Executor.Work": "correct_before_submission"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Known invalid effect or obligation must be corrected during authorized Work"
+        },
+        {
+          "id": "known_violation_unrepairable_or_unauthorized",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not submit as conforming; bounded deficiency record"
+        },
+        {
+          "id": "material_unverified",
+          "actions": {
+            "Executor.Work": "resolve_or_record_unverified"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Verify, or stop with missing evidence and precise obligation"
+        }
+      ]
+    },
+    {
+      "id": "DC12",
+      "name": "Reviewer primary Inspection classification",
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "Twill R07-R10/R14/R15/R19",
+      "assessment_basis": "Current ResultRevision, original criteria, actual evidence",
+      "selection_rule": "Collect Findings only in original permitted window; no third window.",
+      "outcomes": [
+        {
+          "id": "mandatory_violation_proven",
+          "actions": {
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Immutable Finding with violated original obligation and closure criterion"
+        },
+        {
+          "id": "no_obligation_violated",
+          "actions": {
+            "Reviewer.Inspection": "record_no_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Does not itself prove DoD"
+        },
+        {
+          "id": "allegation_unverified",
+          "actions": {
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Record missing Evidence; not a confirmed mandatory Finding"
+        },
+        {
+          "id": "optional_improvement",
+          "actions": {
+            "Reviewer.Inspection": "record_deferred_proposal"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Never block Acceptance for optional polish"
+        }
+      ]
+    },
+    {
+      "id": "DC13",
+      "name": "Findings window availability",
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "Twill R07-R10/R13",
+      "assessment_basis": "Register identity, window state, Activity phase",
+      "selection_rule": "One FindingsRegister across both Phases and all AgentInstances.",
+      "outcomes": [
+        {
+          "id": "preparation_initial_open",
+          "actions": {
+            "Reviewer.Inspection": "inspect_in_open_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "First window only in Preparation primary Inspection"
+        },
+        {
+          "id": "execution_joint_open_once",
+          "actions": {
+            "Reviewer.Inspection": "inspect_in_open_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "One shared reopened register; do not rewrite older Findings"
+        },
+        {
+          "id": "already_final_frozen",
+          "actions": {
+            "Reviewer.Inspection": "no_new_findings_after_freeze"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Apply original DoD and NonAcceptance; never invent new window"
+        }
+      ]
+    },
+    {
+      "id": "DC14",
+      "name": "Original Finding closure outcome",
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "source_rule": "Twill R10/R13/R24",
+      "assessment_basis": "Immutable closure criterion, correction revision, evidence",
+      "selection_rule": "CorrectionReview never creates new Finding.",
+      "outcomes": [
+        {
+          "id": "closure_proven_current",
+          "actions": {
+            "Reviewer.CorrectionReview": "confirm_original_closure"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Close original ID on currently applicable evidence"
+        },
+        {
+          "id": "closure_refuted",
+          "actions": {
+            "Reviewer.CorrectionReview": "retain_finding_unclosed"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Same original obligation and closure method; no Finding rewrite"
+        },
+        {
+          "id": "closure_unverified",
+          "actions": {
+            "Reviewer.CorrectionReview": "retain_finding_unclosed"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not count as closed"
+        },
+        {
+          "id": "meaning_modified",
+          "actions": {
+            "Reviewer.CorrectionReview": "deny_changed_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No authorized correction review with rewritten obligation"
+        }
+      ]
+    },
+    {
+      "id": "DC15",
+      "name": "Remediation residual after CorrectionReview",
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "source_rule": "Twill R10-R13/R24/R26",
+      "assessment_basis": "U_before, U_after, current closure evidence",
+      "selection_rule": "Strict subset must hold, not just lower count.",
+      "outcomes": [
+        {
+          "id": "empty_and_preserved",
+          "actions": {
+            "Reviewer.CorrectionReview": "evaluate_original_dod"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Next is DoD evaluation, not another pass"
+        },
+        {
+          "id": "nonempty_strict_subset_preserved",
+          "actions": {
+            "Reviewer.CorrectionReview": "request_authorized_repeat"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Repeat allowed only with authorized transition and same frozen register"
+        },
+        {
+          "id": "not_strict_decrease",
+          "actions": {
+            "Reviewer.CorrectionReview": "record_nonacceptance_no_repeat"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No repeat; do not rename or split a Finding"
+        },
+        {
+          "id": "prior_closure_reintroduced",
+          "actions": {
+            "Reviewer.CorrectionReview": "record_nonacceptance_no_repeat"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No repeat even if numeric count decreased"
+        },
+        {
+          "id": "finding_meaning_mutated",
+          "actions": {
+            "Reviewer.CorrectionReview": "deny_changed_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No bypass via changed closure test"
+        }
+      ]
+    },
+    {
+      "id": "DC16",
+      "name": "Optional work and deferral",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "Twill R11/R19",
+      "assessment_basis": "Source obligation/Scope and optional idea",
+      "selection_rule": "Do not use an improvement as a new mandatory Finding.",
+      "outcomes": [
+        {
+          "id": "outside_mandatory_scope",
+          "actions": {
+            "Executor.Work": "record_deferred_proposal",
+            "Reviewer.Inspection": "record_deferred_proposal"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Optional idea cannot block acceptance or create a new Task automatically"
+        },
+        {
+          "id": "already_original_requirement",
+          "actions": {
+            "Executor.Work": "work_within_authorized_contract",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Not a DeferredProposal; original DoD applies"
+        },
+        {
+          "id": "not_justified",
+          "actions": {
+            "Executor.Work": "record_no_action",
+            "Reviewer.Inspection": "record_no_action"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not create work merely because possible"
+        }
+      ]
+    },
+    {
+      "id": "DC17",
+      "name": "DefinitionOfDone and phase Acceptance",
+      "contexts": [
+        "Reviewer.DoDValidation"
+      ],
+      "source_rule": "Twill R14/R15/R16",
+      "assessment_basis": "All original DoD, current Evidence, OutstandingFindings",
+      "selection_rule": "Only assigned Reviewer supplies semantic decision; record through established task binding.",
+      "outcomes": [
+        {
+          "id": "all_confirmed_and_no_outstanding",
+          "actions": {
+            "Reviewer.DoDValidation": "accept_on_original_dod"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Positive Acceptance must follow; optional improvements cannot block"
+        },
+        {
+          "id": "original_criterion_refuted",
+          "actions": {
+            "Reviewer.DoDValidation": "record_nonacceptance_no_new_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not reopen findings after final Freeze"
+        },
+        {
+          "id": "original_criterion_undetermined",
+          "actions": {
+            "Reviewer.DoDValidation": "record_nonacceptance_no_new_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Inconclusive is not positive acceptance"
+        },
+        {
+          "id": "outstanding_finding",
+          "actions": {
+            "Reviewer.DoDValidation": "record_nonacceptance_no_new_finding"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No positive Acceptance even if some tests passed"
+        }
+      ]
+    },
+    {
+      "id": "DC18",
+      "name": "Confirmed ScopeDeviation and disciplinary branch",
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "Twill R20-R22",
+      "assessment_basis": "Deviation evidence, previous directive and role/Task history",
+      "selection_rule": "Customer decides keep|replace; no auto-replace.",
+      "outcomes": [
+        {
+          "id": "no_confirmed_deviation",
+          "actions": {
+            "Reviewer.Inspection": "record_no_deviation"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No disciplinary action"
+        },
+        {
+          "id": "first_confirmed",
+          "actions": {
+            "Reviewer.Inspection": "issue_first_directive"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "One grounded CorrectionDirective and return to original Scope"
+        },
+        {
+          "id": "repeated_confirmed",
+          "actions": {
+            "Reviewer.Inspection": "request_customer_continuation"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Scoped rollback of reversible offending changes and Customer chooses"
+        },
+        {
+          "id": "ordinary_failed_correction",
+          "actions": {
+            "Reviewer.Inspection": "classify_technical_failure"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Technical failure is not ScopeDeviation automatically"
+        },
+        {
+          "id": "suspected_without_proof",
+          "actions": {
+            "Reviewer.Inspection": "withhold_deviation_judgment"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No confirmed deviation without evidence"
+        }
+      ]
+    },
+    {
+      "id": "DC19",
+      "name": "Customer continuation after repeated deviation",
+      "contexts": [
+        "Customer.Decision"
+      ],
+      "source_rule": "Twill R21/R22",
+      "assessment_basis": "Confirmed repeat, rollback disposition, attributable Customer decision",
+      "selection_rule": "Executor/Reviewer cannot impersonate Customer.",
+      "outcomes": [
+        {
+          "id": "keep",
+          "actions": {
+            "Customer.Decision": "record_customer_keep"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Resume only with recorded authorized assignment and unchanged history"
+        },
+        {
+          "id": "replace",
+          "actions": {
+            "Customer.Decision": "record_customer_replace"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Reassign without new Contract or findings windows"
+        },
+        {
+          "id": "pending",
+          "actions": {
+            "Customer.Decision": "record_pending_customer_decision"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No continuation pending CustomerDecision"
+        }
+      ]
+    },
+    {
+      "id": "DC20",
+      "name": "External effect and repeat safety",
+      "contexts": [
+        "Executor.Work"
+      ],
+      "source_rule": "Twill R27",
+      "assessment_basis": "Target, action identity, readback, external effect policy",
+      "selection_rule": "Unknown external effect is not proof of absence or permission to repeat.",
+      "outcomes": [
+        {
+          "id": "effect_observed_done",
+          "actions": {
+            "Executor.Work": "verify_existing_effect_no_repeat"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not repeat an already accomplished external effect"
+        },
+        {
+          "id": "effect_observed_absent",
+          "actions": {
+            "Executor.Work": "apply_only_if_authorized"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Proceed once under actual authorized repeat/application conditions"
+        },
+        {
+          "id": "effect_unknown",
+          "actions": {
+            "Executor.Work": "inspect_target_before_repeating"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No blind duplicate effects; if inspection unavailable record blocker"
+        },
+        {
+          "id": "operation_not_authorized",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No effect without permission"
+        }
+      ]
+    },
+    {
+      "id": "DC21",
+      "name": "Delivery destination readiness",
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "source_rule": "DELIVERY D01-D05",
+      "assessment_basis": "Actual target and authorization",
+      "selection_rule": "Readback when appropriate; a proposed path is not an agreed destination.",
+      "outcomes": [
+        {
+          "id": "authorized_and_resolvable",
+          "actions": {
+            "Executor.Delivery": "perform_authorized_delivery"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Place only at Customer-designated/authorized target"
+        },
+        {
+          "id": "missing_or_ambiguous",
+          "actions": {
+            "Executor.Delivery": "request_destination_decision"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not call a temporary file final delivery"
+        },
+        {
+          "id": "unwritable_or_unreachable",
+          "actions": {
+            "Executor.Delivery": "record_delivery_blocker"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not claim completion"
+        },
+        {
+          "id": "unauthorized_target",
+          "actions": {
+            "Executor.Delivery": "record_delivery_blocker"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No redirected delivery without real decision"
+        }
+      ]
+    },
+    {
+      "id": "DC22",
+      "name": "Delivery readback/identity",
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "source_rule": "DELIVERY D02-D05",
+      "assessment_basis": "Destination readback, versions, service state where relevant",
+      "selection_rule": "Report of a failed effect is delivery of information, not evidence that state-change Goal is met.",
+      "outcomes": [
+        {
+          "id": "verified_at_agreed_target",
+          "actions": {
+            "Executor.Delivery": "record_verified_placement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Report actual location/identity and continue to notification"
+        },
+        {
+          "id": "mismatch_or_wrong_target",
+          "actions": {
+            "Executor.Delivery": "correct_placement_before_completion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Deliver the required revision to authorized target or report blocker"
+        },
+        {
+          "id": "not_observable",
+          "actions": {
+            "Executor.Delivery": "record_delivery_blocker"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No inference of placement from a write intent"
+        },
+        {
+          "id": "service_result_only_reported",
+          "actions": {
+            "Executor.Delivery": "record_service_failure_not_success"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Communicate status; requested service change still unfulfilled"
+        }
+      ]
+    },
+    {
+      "id": "DC23",
+      "name": "Handoff/notification completion",
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "source_rule": "Twill R17/R18; DELIVERY D04",
+      "assessment_basis": "Readback of Handoff, actual message evidence and receiver",
+      "selection_rule": "Do not assume recipient has read the message.",
+      "outcomes": [
+        {
+          "id": "recorded_and_sent_to_assigned_recipient",
+          "actions": {
+            "Executor.Delivery": "complete_transfer_record"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Transfer completed; sent is not read"
+        },
+        {
+          "id": "recorded_but_unsent",
+          "actions": {
+            "Executor.Delivery": "send_required_notification"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Draft does not complete Handoff"
+        },
+        {
+          "id": "sent_to_wrong_recipient",
+          "actions": {
+            "Executor.Delivery": "notify_correct_recipient"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Correct destination; preserve audit trail"
+        },
+        {
+          "id": "missing_record_or_references",
+          "actions": {
+            "Executor.Delivery": "complete_handoff_record"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No unrecorded work transfer"
+        },
+        {
+          "id": "acknowledgement_required_but_pending",
+          "actions": {
+            "Executor.Delivery": "record_pending_acknowledgement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Only where actual Contract requires acknowledgement"
+        }
+      ]
+    },
+    {
+      "id": "DC24",
+      "name": "Task Goal completion",
+      "contexts": [
+        "Reviewer.TaskCompletion"
+      ],
+      "source_rule": "DELIVERY D05; COMPOSITION",
+      "assessment_basis": "Accepted Activity outputs, goal predicates, actual delivery, Reviewer decision",
+      "selection_rule": "No new Twill terminal state; disposition is an attributable Task-goal conclusion.",
+      "outcomes": [
+        {
+          "id": "all_goal_predicates_and_delivery_confirmed",
+          "actions": {
+            "Reviewer.TaskCompletion": "confirm_task_completion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Success only with goal-result and delivery criteria both satisfied"
+        },
+        {
+          "id": "negative_assessment_is_goal_result",
+          "actions": {
+            "Reviewer.TaskCompletion": "confirm_negative_report_as_result"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Valid negative verdict may satisfy assessment Task, not repair the subject"
+        },
+        {
+          "id": "required_state_change_failed",
+          "actions": {
+            "Reviewer.TaskCompletion": "deny_task_success_record_failure"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Failure report may be delivered; requested state not achieved"
+        },
+        {
+          "id": "material_goal_predicate_unverified",
+          "actions": {
+            "Reviewer.TaskCompletion": "withhold_task_completion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No positive completion from a checklist without evidence"
+        },
+        {
+          "id": "delivery_unconfirmed",
+          "actions": {
+            "Reviewer.TaskCompletion": "withhold_task_completion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Result may be correct but Task not delivered"
+        }
+      ]
+    },
+    {
+      "id": "DC25",
+      "name": "External product conformance and defect assessment",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "Poise verification/review goal bindings",
+      "assessment_basis": "Fixed external subject, agreed coverage, report evidence",
+      "selection_rule": "Reviewer accepts the report if it meets its criteria, not the external product.",
+      "outcomes": [
+        {
+          "id": "warranted_positive",
+          "actions": {
+            "Executor.Work": "record_warranted_assessment",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Report may be accepted when coverage/criteria satisfied"
+        },
+        {
+          "id": "warranted_negative",
+          "actions": {
+            "Executor.Work": "record_warranted_assessment",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Negative product verdict can be successful assessment Task"
+        },
+        {
+          "id": "inconclusive_allowed_by_original_criteria",
+          "actions": {
+            "Executor.Work": "record_warranted_uncertainty",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "A bounded inconclusive report may meet an explicit report DoD"
+        },
+        {
+          "id": "inconclusive_not_allowed_or_capture_incomplete",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No false successful assessment"
+        }
+      ]
+    },
+    {
+      "id": "DC26",
+      "name": "Causal diagnosis result",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-failure-diagnostics subject binding",
+      "assessment_basis": "Symptoms, distinguishing experiments, confirmation evidence",
+      "selection_rule": "Diagnosis is not authorization for repair or restoration.",
+      "outcomes": [
+        {
+          "id": "cause_confirmed",
+          "actions": {
+            "Executor.Work": "record_warranted_assessment",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Record evidence-supported cause, uncertainty and limits"
+        },
+        {
+          "id": "leading_hypothesis_refuted",
+          "actions": {
+            "Executor.Work": "record_warranted_assessment",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not invent root cause; report tested refutation"
+        },
+        {
+          "id": "unresolved_allowed_by_contract",
+          "actions": {
+            "Executor.Work": "record_warranted_uncertainty",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Truthful qualified non-result may be accepted when required report permits it"
+        },
+        {
+          "id": "unresolved_not_permitted",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Missing root-cause evidence cannot be labeled success"
+        }
+      ]
+    },
+    {
+      "id": "DC27",
+      "name": "Profiling / measurement claim",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-profiling subject binding",
+      "assessment_basis": "Raw samples, workload, environment, uncertainty",
+      "selection_rule": "3% measurement uncertainty applies only where selected by actual improvement Contract.",
+      "outcomes": [
+        {
+          "id": "measurement_supported",
+          "actions": {
+            "Executor.Work": "record_valid_measurement",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Use actual raw observations and qualified uncertainty"
+        },
+        {
+          "id": "material_confounded_or_unreliable",
+          "actions": {
+            "Executor.Work": "record_unverified_measurement",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not assert improvement or suitability"
+        },
+        {
+          "id": "run_failed_or_incomplete",
+          "actions": {
+            "Executor.Work": "record_unverified_measurement",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No fake measurement"
+        }
+      ]
+    },
+    {
+      "id": "DC28",
+      "name": "Test package sensitivity and oracle",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-test-package-development / R28 conditional",
+      "assessment_basis": "Independent oracle, fixtures, demonstrated sensitivity",
+      "selection_rule": "RED is a special activity; a test package can test already working behavior.",
+      "outcomes": [
+        {
+          "id": "coverage_and_sensitivity_valid",
+          "actions": {
+            "Executor.Work": "record_check_pass",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Tests are useful result, even if product already satisfies them"
+        },
+        {
+          "id": "oracle_or_sensitivity_invalid",
+          "actions": {
+            "Executor.Work": "correct_before_submission",
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not falsify expected values or break product to manufacture failure"
+        },
+        {
+          "id": "evidence_inconclusive",
+          "actions": {
+            "Executor.Work": "resolve_or_record_unverified",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No claim of sensitivity without observation"
+        }
+      ]
+    },
+    {
+      "id": "DC29",
+      "name": "Structural assessment and one coherent refactoring objective",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-refactoring 1.2.0 / A06-R1–R4, A06-M1–M3 and references/assessment.en.md",
+      "assessment_basis": "Current bounded nine-dimension source assessment, candidate dispositions, preservation adequacy, fixed hypothesis, whole-boundary before/after Evidence and effective-source identity",
+      "selection_rule": "Before transformation: incomplete or materially undetermined assessment/preservation blocks no-opportunity; supported actionable candidate requires one proposed plan. After transformation: check preservation before benefit; refuted/undetermined preservation or benefit requires restoration, not another hypothesis. After restoration: record baseline only on current proof. Second independent attempt is denied. Optional unrelated ideas are deferred. Qualitative gain needs no runtime proof. Reviewer independently checks source, including no-opportunity grounds; these categories are not automatic Acceptance.",
+      "outcomes": [
+        {
+          "id": "improvement_verified",
+          "actions": {
+            "Executor.Work": "record_improved_version",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Record candidate only when fixed structural benefit and original behavior are supported across the whole affected boundary; no new behavior or unsupported speed claim."
+        },
+        {
+          "id": "no_justified_opportunity",
+          "actions": {
+            "Executor.Work": "record_authorized_nonapplication",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Only after complete/current nine-dimension assessment, no actionable or materially undetermined in-scope candidate, adequate preservation and original permission: propose unchanged baseline. Reviewer checks negative grounds; empty candidate list or GREEN alone is insufficient."
+        },
+        {
+          "id": "attempt_failed_reverted",
+          "actions": {
+            "Executor.Work": "record_restored_version",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Actual restored GREEN and identity permit the original fallback assessment; attempted benefit is not claimed. Attempt history remains consumed."
+        },
+        {
+          "id": "attempt_failed_not_reverted",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Do not accept broken improvement"
+        },
+        {
+          "id": "second_independent_attempt_requested",
+          "actions": {
+            "Executor.Work": "deny_unauthorized_repeat",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Do not rebrand second attempt as Remediation"
+        },
+        {
+          "id": "assessment_incomplete",
+          "actions": {
+            "Executor.Work": "complete_refactoring_assessment",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Complete the missing permitted source observations; do not edit the product or count incomplete assessment as no opportunity."
+        },
+        {
+          "id": "assessment_undetermined",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Record the unresolved material source/structure condition and legitimate continuation; no speculative skip or transformation."
+        },
+        {
+          "id": "preservation_evidence_insufficient",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Resolve only already authorized preservation observations or record unmet readiness; no candidate and no false GREEN."
+        },
+        {
+          "id": "actionable_opportunity",
+          "actions": {
+            "Executor.Work": "submit_plan_for_review",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Propose one coherent hypothesis with predeclared structural benefit and preservation method; Reviewer assesses within existing Preparation. No silent skip or self-Admission."
+        },
+        {
+          "id": "benefit_not_established",
+          "actions": {
+            "Executor.Work": "restore_refactoring_baseline",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Record failed/undetermined benefit, restore and verify the original GREEN source; no alternative experiment or new metric."
+        },
+        {
+          "id": "behavior_not_preserved",
+          "actions": {
+            "Executor.Work": "restore_refactoring_baseline",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Reject the broken candidate even when structural scores improve; restoration is an action to verify, not an already completed fallback."
+        },
+        {
+          "id": "candidate_preservation_undetermined",
+          "actions": {
+            "Executor.Work": "restore_refactoring_baseline",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Do not equate missing preservation evidence with pass or proved failure; restore the baseline when the candidate cannot be justified at the final attempt decision."
+        },
+        {
+          "id": "unrelated_opportunity",
+          "actions": {
+            "Executor.Work": "record_deferred_proposal",
+            "Reviewer.Inspection": "record_deferred_proposal"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation; current structural assessment, candidate dispositions and attempt history",
+          "effect": "Record optional out-of-scope opportunity without beginning work; this alone does not prove that the mandatory structural assessment is complete."
+        }
+      ]
+    },
+    {
+      "id": "DC30",
+      "name": "Integration/publication identity",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-integration/twill-publication; DELIVERY",
+      "assessment_basis": "Candidate, target source, readback, revision identity",
+      "selection_rule": "Do not repeat external publication blindly when receipt missing; use DC20.",
+      "outcomes": [
+        {
+          "id": "candidate_matches_target_verified",
+          "actions": {
+            "Executor.Work": "record_verified_placement",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Integrated or published candidate matches agreed revision"
+        },
+        {
+          "id": "candidate_target_mismatch",
+          "actions": {
+            "Executor.Work": "correct_before_submission",
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No positive delivery/acceptance based on wrong artifact"
+        },
+        {
+          "id": "identity_unverified",
+          "actions": {
+            "Executor.Work": "record_missing_basis",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Local receipt without target update is not proof of remote delivery"
+        }
+      ]
+    },
+    {
+      "id": "DC31",
+      "name": "Service restoration outcome",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-service-restoration; DELIVERY D05",
+      "assessment_basis": "Actual service behavior, threshold, readback",
+      "selection_rule": "Rollback may be safe, but is not automatically goal fulfillment.",
+      "outcomes": [
+        {
+          "id": "required_state_observed",
+          "actions": {
+            "Executor.Work": "record_restored_service",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Confirm the service Goal and required report separately"
+        },
+        {
+          "id": "still_unavailable_or_degraded",
+          "actions": {
+            "Executor.Work": "record_service_failure_not_success",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Status report is not restoration"
+        },
+        {
+          "id": "state_unverifiable",
+          "actions": {
+            "Executor.Work": "record_service_failure_not_success",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Unknown is not success"
+        }
+      ]
+    },
+    {
+      "id": "DC32",
+      "name": "Data migration integrity outcome",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-data-migration; DELIVERY",
+      "assessment_basis": "Dataset revisions, reconciliation, integrity and coverage evidence",
+      "selection_rule": "Repeat only under authorized external-effect policy DC20.",
+      "outcomes": [
+        {
+          "id": "reconciliation_confirmed",
+          "actions": {
+            "Executor.Work": "record_migration_reconciliation",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Current target dataset and source mapping proven"
+        },
+        {
+          "id": "mismatch_or_data_loss",
+          "actions": {
+            "Executor.Work": "correct_or_record_unmet",
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Cannot accept migration on disclosed loss"
+        },
+        {
+          "id": "incomplete_or_unverified",
+          "actions": {
+            "Executor.Work": "record_unverified_check",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No success from unconfirmed counts"
+        }
+      ]
+    },
+    {
+      "id": "DC33",
+      "name": "Software retirement outcome",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-software-retirement; DELIVERY",
+      "assessment_basis": "Readback of disabled entry points, data retention and dependencies",
+      "selection_rule": "Deleting a file is not automatically retiring its service.",
+      "outcomes": [
+        {
+          "id": "use_stopped_dependencies_accounted",
+          "actions": {
+            "Executor.Work": "record_retirement_verified",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Required retirement and retention conditions observed"
+        },
+        {
+          "id": "still_in_use_or_dependency_unresolved",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff",
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No false claim of retirement"
+        },
+        {
+          "id": "unverified_state",
+          "actions": {
+            "Executor.Work": "record_missing_basis",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Missing observation blocks positive retirement assertion"
+        }
+      ]
+    },
+    {
+      "id": "DC34",
+      "name": "Task Contract specification",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-task-contract-authoring",
+      "assessment_basis": "Intent, criteria, permissions, references and source decisions",
+      "selection_rule": "No automatic new Task execution after Task Contract publication.",
+      "outcomes": [
+        {
+          "id": "complete_consistent_authorized",
+          "actions": {
+            "Executor.Work": "submit_with_evidence",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Only authorized specification may be accepted"
+        },
+        {
+          "id": "material_ambiguity_or_conflict",
+          "actions": {
+            "Executor.Work": "record_conflict_request_customer",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Clarification required; do not invent Customer intent"
+        },
+        {
+          "id": "missing_criterion_or_basis",
+          "actions": {
+            "Executor.Work": "record_missing_basis",
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No completion for unsupported Task Contract"
+        }
+      ]
+    },
+    {
+      "id": "DC35",
+      "name": "Sprint Task dependency/Goal coverage",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-sprint-composition",
+      "assessment_basis": "Task contracts, DAG, Goal→Task coverage, actual publication receipts",
+      "selection_rule": "No invisible automatic Sprint/Task creation.",
+      "outcomes": [
+        {
+          "id": "acyclic_full_coverage",
+          "actions": {
+            "Executor.Work": "submit_with_evidence",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Tasks and dependencies can be published only under authorized Contract"
+        },
+        {
+          "id": "cyclic_or_missing_coverage",
+          "actions": {
+            "Executor.Work": "correct_before_submission",
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Neither a list nor a graph alone establishes Sprint coverage"
+        },
+        {
+          "id": "unverified_children_or_publication",
+          "actions": {
+            "Executor.Work": "record_missing_basis",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Cannot infer child Task creation from request"
+        }
+      ]
+    },
+    {
+      "id": "DC36",
+      "name": "Documentation Result fidelity",
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "source_rule": "twill-documentation goal binding",
+      "assessment_basis": "Requirement→documentation references and observed commands",
+      "selection_rule": "Do not add a new document for every accurate existing section.",
+      "outcomes": [
+        {
+          "id": "accurate_and_applicable",
+          "actions": {
+            "Executor.Work": "record_check_pass",
+            "Reviewer.Inspection": "confirm_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Existing accurate text can be reused as Result"
+        },
+        {
+          "id": "incorrect_or_incomplete",
+          "actions": {
+            "Executor.Work": "correct_before_submission",
+            "Reviewer.Inspection": "register_finding_in_window"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Cannot accept a document contradicted by actual behavior"
+        },
+        {
+          "id": "not_verified_or_stale",
+          "actions": {
+            "Executor.Work": "record_unverified_check",
+            "Reviewer.Inspection": "withhold_criterion"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No truth claim from untested example"
+        },
+        {
+          "id": "authorized_no_code_change_skip",
+          "actions": {
+            "Executor.Work": "record_authorized_nonapplication",
+            "Reviewer.Inspection": "assess_original_requirement"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Only code-development goal and original Contract can authorize skip; standalone documentation never uses it"
+        }
+      ]
+    },
+    {
+      "id": "DC37",
+      "name": "Activity Goal / subject method selection",
+      "contexts": [
+        "Executor.Work"
+      ],
+      "source_rule": "COMPOSITION; Twill R02/R29",
+      "assessment_basis": "Task Goal, input/Result revisions, selected subject binding",
+      "selection_rule": "This is method applicability, not agent self-assignment to another Role.",
+      "outcomes": [
+        {
+          "id": "applicable_and_inputs_verified",
+          "actions": {
+            "Executor.Work": "apply_selected_subject_method"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Use method only under active Goal/Activity Contract"
+        },
+        {
+          "id": "method_applicability_conflict",
+          "actions": {
+            "Executor.Work": "record_unmet_obligation_handoff"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not silently rewrite intrinsic source method"
+        },
+        {
+          "id": "missing_input_evidence",
+          "actions": {
+            "Executor.Work": "verify_or_record_missing_basis"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "Do not invent previous Activity acceptance"
+        },
+        {
+          "id": "unnecessary_activity_for_goal",
+          "actions": {
+            "Executor.Work": "omit_unselected_activity"
+          },
+          "required_record": "obligation + input/ResultRevision + Evidence or explicit absence + outcome + attributable decision + actual effect/continuation",
+          "effect": "No fake SDLC work; authorized Goal composition rules apply"
+        }
+      ]
+    }
+  ]
+}

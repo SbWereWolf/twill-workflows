@@ -1,0 +1,20 @@
+{
+  "id": "C024",
+  "started_at": "2026-11-14T05:53:00.085479+00:00",
+  "duration_seconds": 0.0019043610000153421,
+  "argv": [
+    "git",
+    "merge-base",
+    "--is-ancestor",
+    "f7ee63f0e942b4368628569f952f36261feca7e5",
+    "020c6fcd1721636772ba6e8710656fe01066e179"
+  ],
+  "cwd": "customer-repository",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

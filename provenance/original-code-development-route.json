@@ -1,0 +1,206 @@
+{
+  "id": "cal-code-development/default",
+  "version": "1.0.0",
+  "kind": "Selected composition of subject skills; document, not host API",
+  "goal": "Deliver the assigned code change from Intent through verified use without expanding the Task Goal.",
+  "processing_skill": {
+    "name": "cal-activity",
+    "version": "1.1.0",
+    "uri": "../cal-activity/SKILL.md",
+    "sha256": "718a343b50d04510c6cba1eb60eaa2a68ee1d60d42f6f552a5912de6090c7c3c"
+  },
+  "order": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10"
+  ],
+  "steps": [
+    {
+      "id": "A01",
+      "name_ru": "Анализ идеи и условий — TO-BE",
+      "subject_skill": "cal-to-be",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-to-be/SKILL.md",
+        "sha256": "458a327b43172c57688b923e067ac8ec28429bd1fac38e172559f10e3c7b5ab4"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A01",
+        "revision": "1.0.0",
+        "uri": "../cal-to-be/subject.json",
+        "sha256": "6a2264656c0920bcee13911db0e4863366dd433f7b3b3530fc1ca7237c6cbe96"
+      },
+      "output_id": "A01-O1",
+      "unchanged_branch_permitted": false
+    },
+    {
+      "id": "A02",
+      "name_ru": "Изучение текущих условий — AS-IS",
+      "subject_skill": "cal-as-is",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-as-is/SKILL.md",
+        "sha256": "12ff1cf88da5d10a9fd8cfa41407f4aaed9374c6703240ab94360701f002f3ce"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A02",
+        "revision": "1.0.0",
+        "uri": "../cal-as-is/subject.json",
+        "sha256": "8d2967cdd9334ef07393f9bd31829d15ad4846afe747925dbc7d5a8d6deabb71"
+      },
+      "output_id": "A02-O1",
+      "unchanged_branch_permitted": false
+    },
+    {
+      "id": "A03",
+      "name_ru": "Планирование исполнения требований — проект решения",
+      "subject_skill": "cal-solution-planning",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-solution-planning/SKILL.md",
+        "sha256": "a6f05fb565ba4b1d2421a2795994aaec16c7f3de4aecefc874dce8c39c59ce68"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A03",
+        "revision": "1.0.0",
+        "uri": "../cal-solution-planning/subject.json",
+        "sha256": "aa845512d00cca75a795215528e48200a8a212692deb45632d5fa0ee39f70fea"
+      },
+      "output_id": "A03-O1",
+      "unchanged_branch_permitted": false
+    },
+    {
+      "id": "A04",
+      "name_ru": "Разработка красных тестов",
+      "subject_skill": "cal-red-tests",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-red-tests/SKILL.md",
+        "sha256": "b28f58cced5b7f97c07379a6ebfe577ac269636ab70e7b58ab27a0ec3cef94c1"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A04",
+        "revision": "1.0.0",
+        "uri": "../cal-red-tests/subject.json",
+        "sha256": "e222149b1b1024801a2c05b063560f5f9cf18ec97b56bd631802dec7e0120737"
+      },
+      "output_id": "A04-O1",
+      "unchanged_branch_permitted": false
+    },
+    {
+      "id": "A05",
+      "name_ru": "Разработка решения до GREEN",
+      "subject_skill": "cal-green-implementation",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-green-implementation/SKILL.md",
+        "sha256": "7aa88d71e0ac98f4b62227bafeaea774bddd178a24f313b76e05e276d9bcb309"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A05",
+        "revision": "1.0.0",
+        "uri": "../cal-green-implementation/subject.json",
+        "sha256": "22633a09503b2d7a9d1496404b74264b1775bb2c19016b1033521bb5856675cd"
+      },
+      "output_id": "A05-O1",
+      "unchanged_branch_permitted": false
+    },
+    {
+      "id": "A06",
+      "name_ru": "Рефакторинг",
+      "subject_skill": "cal-refactoring",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-refactoring/SKILL.md",
+        "sha256": "9fd604908b606ac4f002ef06379a3be5a8e39baef8a635a666f0b83e9f39bc73"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A06",
+        "revision": "1.0.0",
+        "uri": "../cal-refactoring/subject.json",
+        "sha256": "df365ea64e68b3e3ce7b509815571747555cec9732bd83e430f72ec0337a00fe"
+      },
+      "output_id": "A06-O1",
+      "unchanged_branch_permitted": true
+    },
+    {
+      "id": "A07",
+      "name_ru": "Разработка документации",
+      "subject_skill": "cal-documentation",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-documentation/SKILL.md",
+        "sha256": "8b36c2921cc651d011059caff44d9a35be419827b9573776834eea8d3beb903b"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A07",
+        "revision": "1.0.0",
+        "uri": "../cal-documentation/subject.json",
+        "sha256": "93795f31fe29214ff679f200f0e94001fd9904454d5179c774341c7322eb36d6"
+      },
+      "output_id": "A07-O1",
+      "unchanged_branch_permitted": true
+    },
+    {
+      "id": "A08",
+      "name_ru": "Интеграция решения",
+      "subject_skill": "cal-integration",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-integration/SKILL.md",
+        "sha256": "644b57d5c96eb6f48f2a4d22840b991d411e10686a92939ed24543a4ee216ac9"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A08",
+        "revision": "1.0.0",
+        "uri": "../cal-integration/subject.json",
+        "sha256": "7ab3446789d0125750d0cca1d38f45ff7299f42fd8b774dbfe7da91d2d684cfd"
+      },
+      "output_id": "A08-O1",
+      "unchanged_branch_permitted": false
+    },
+    {
+      "id": "A09",
+      "name_ru": "Публикация новой версии",
+      "subject_skill": "cal-publication",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-publication/SKILL.md",
+        "sha256": "777ce2e62afe2d15312c58daa189d40e3cf7ebe3f72a617b425cec0d64086459"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A09",
+        "revision": "1.0.0",
+        "uri": "../cal-publication/subject.json",
+        "sha256": "d3a7e468a92aba9424a7558161f93c9d0ebb4c232aa7e71e969c6488eea55911"
+      },
+      "output_id": "A09-O1",
+      "unchanged_branch_permitted": false
+    },
+    {
+      "id": "A10",
+      "name_ru": "Внедрение использования",
+      "subject_skill": "cal-adoption",
+      "skill_version": "1.0.0",
+      "skill_ref": {
+        "uri": "../cal-adoption/SKILL.md",
+        "sha256": "e4c2eb6320c3de4912edd41b50f6091b93a8315d7cf8daa61a8ee763bc4fd70f"
+      },
+      "activity_template_ref": {
+        "id": "cal-subject/A10",
+        "revision": "1.0.0",
+        "uri": "../cal-adoption/subject.json",
+        "sha256": "d1ecfc056376b2f9119f489e6bd26179e887975caff66b52de5d2fbeb20fbfb3"
+      },
+      "output_id": "A10-O1",
+      "unchanged_branch_permitted": false
+    }
+  ]
+}

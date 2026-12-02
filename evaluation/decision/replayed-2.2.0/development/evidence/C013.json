@@ -1,0 +1,18 @@
+{
+  "id": "C013",
+  "started_at": "2026-11-14T05:52:59.864733+00:00",
+  "duration_seconds": 0.05587797699990915,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "test_greet.py"
+  ],
+  "cwd": "working",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "F.\n======================================================================\nFAIL: test_name (__main__.Greeting.test_name)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/development/working/test_greet.py\", line 4, in test_name\n    def test_name(self):self.assertEqual(self.run_cli('Ada'),'Hello, Ada!\\n')\n                        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'Hello!\\n' != 'Hello, Ada!\\n'\n- Hello!\n+ Hello, Ada!\n\n\n----------------------------------------------------------------------\nRan 2 tests in 0.015s\n\nFAILED (failures=1)\n",
+  "allowed_exit_codes": [
+    1
+  ],
+  "source": "real subprocess in local sandbox"
+}

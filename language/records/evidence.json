@@ -1,0 +1,37 @@
+{
+  "record_status": "template",
+  "id": null,
+  "criterion_id": null,
+  "finding_id": null,
+  "verification_method_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "kind": null,
+  "result_revision": null,
+  "input_refs": [],
+  "conditions": {},
+  "actual_procedure": null,
+  "started_at": null,
+  "finished_at": null,
+  "exit_code": null,
+  "observation_refs": [],
+  "outcome": null,
+  "grounds": null,
+  "applicability": {
+    "established": null,
+    "reason": null
+  },
+  "actor_assignment_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "registration_receipt_ref": null,
+  "language_version": "2.0.0",
+  "language_manifest_ref": "language/LANGUAGE-MANIFEST.json",
+  "language_reference_base": "package_root, distinct from Task work_root"
+}

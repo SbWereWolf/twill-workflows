@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "counts": {
+    "canonical_files": 34,
+    "terms": 55,
+    "invariants": 29,
+    "commands": 26,
+    "events": 27,
+    "skills": 43,
+    "reviewed_skills": 43
+  },
+  "errors": [],
+  "scope": "Current-edition structure, declared meanings, source anchors and curated semantic constraints. Not independent AI or a proof of arbitrary text."
+}

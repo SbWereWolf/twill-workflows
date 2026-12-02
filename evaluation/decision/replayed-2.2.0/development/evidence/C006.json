@@ -1,0 +1,18 @@
+{
+  "id": "C006",
+  "started_at": "2026-11-14T05:52:59.833102+00:00",
+  "duration_seconds": 0.0014789799997743103,
+  "argv": [
+    "git",
+    "rev-parse",
+    "HEAD"
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "e2b3782ffaf16443349df1fa5f33127666eaa30c\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

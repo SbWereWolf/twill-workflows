@@ -1,0 +1,12 @@
+{
+  "scenario": "restore",
+  "original_prompt": "Restore a local service via its authorized existing runbook; service is running but consumer health check fails.",
+  "fixture_authority": "Synthetic Customer assignment for a disposable evaluation; not a real external Customer statement",
+  "scope": "This case directory only; no production target",
+  "delivery_destination": "customer-target",
+  "recipient": "Scenario Customer (test double)",
+  "notification_channel": "customer-inbox: a simulated addressed Task-files recipient; final real Customer receives the archive by Gmail",
+  "actor": "single current assistant; no separate AI contexts",
+  "review": "recorded self-inspection, not independent Acceptance",
+  "facts": "Existing fixture code/data/commands are created by evaluator before worker inspection. No factual probe code is written by worker during intake."
+}

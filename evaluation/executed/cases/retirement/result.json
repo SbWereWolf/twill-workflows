@@ -1,0 +1,15 @@
+{
+  "id": "retirement",
+  "goal_skill": "cal-retire-software",
+  "started_at": "2026-11-14T04:22:41.452875+00:00",
+  "finished_at": "2026-11-14T04:22:41.981551+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "4add2de8c7b12171d04e611f9a41242f91a5b05c469e03d68baacb080b85e4a9",
+  "commands": 10,
+  "checks": 8,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

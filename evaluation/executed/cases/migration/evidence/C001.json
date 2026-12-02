@@ -1,0 +1,17 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-14T04:22:41.410412+00:00",
+  "duration_seconds": 0.001888527999994949,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/migration/mapping.txt"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "id->id, value->value; keys unique A/B; source retained; replace target by atomic local file move after reconciliation. Destination data/target.csv.\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

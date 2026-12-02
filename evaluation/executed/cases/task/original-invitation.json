@@ -1,0 +1,13 @@
+{
+  "id": "task",
+  "goal_skill": "cal-specify-task",
+  "prompt": "Create one task statement from customer materials and conflicting factual assumptions. Publish only through the existing task mechanism.",
+  "fixture_kind": "synthetic task invitation; bind actual sandbox sources before independent agent evaluation",
+  "required_input_categories": [
+    "task assignment",
+    "identified subject",
+    "existing evidence sources",
+    "actual roles and task root"
+  ],
+  "notes": "No expected answer is embedded. This file is not a claim of executed work."
+}

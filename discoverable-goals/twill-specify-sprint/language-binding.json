@@ -1,0 +1,22 @@
+{
+  "skill": "twill-specify-sprint",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "a40531e32337886b23eca82d86ae0a3953a2517c946254efc6a4988b98ee5dc7"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "c984d364faf3121e0869e9713024401a0aafdb862318e0ce36db8d60db0f0321"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "6971016ebfe22f8ff39589da223e1ba75fd72a72717cc545dec232d1b7ce7af7"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

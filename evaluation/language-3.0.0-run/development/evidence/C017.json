@@ -1,0 +1,19 @@
+{
+  "id": "C017",
+  "started_at": "2026-11-15T03:24:43.221737+00:00",
+  "duration_seconds": 0.006508024999902773,
+  "argv": [
+    "git",
+    "commit",
+    "-m",
+    "Add named greeting and checks"
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "[feature/name 052d302] Add named greeting and checks\n 3 files changed, 10 insertions(+), 2 deletions(-)\n create mode 100644 test_greet.py\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

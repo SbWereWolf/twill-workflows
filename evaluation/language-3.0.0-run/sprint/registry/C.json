@@ -1,0 +1,18 @@
+{
+  "id": "C",
+  "sprint_id": "SPR-001",
+  "goal": "Document supported converter usage",
+  "status": "draft",
+  "depends_on": [
+    "B"
+  ],
+  "DoR": [
+    "assigned inputs available"
+  ],
+  "DoD": [
+    "named output produced",
+    "criterion evidence supplied",
+    "delivered to requested destination"
+  ],
+  "detail_policy": "coarse contract only; imminent phase designed when assigned"
+}

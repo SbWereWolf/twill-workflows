@@ -1,0 +1,45 @@
+{
+  "record_kind": "actual local placement + simulated addressed notification",
+  "task_id": "SCENARIO-restore",
+  "recipient": "Scenario Customer (test double)",
+  "items": [
+    {
+      "kind": "service_report",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "a8330e47d06c352efa0095e8af6cfce7af30cc2f614b50d177589f2cc4b01e09",
+      "actual_observation_ref": "evidence/C008.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "service",
+      "target": "http://127.0.0.1:38583/health",
+      "identity_matches": true,
+      "accessible": true,
+      "observation_refs": [
+        "evidence/C004.json",
+        "evidence/C005.json",
+        "evidence/C006.json"
+      ],
+      "expected_observation": "ok\n",
+      "lifetime": "real local test server active during observations and transfer; intentionally stopped at fixture teardown"
+    }
+  ],
+  "service": true,
+  "goal_observed_met": true,
+  "review_status": "same-assistant self-inspection; no independent Reviewer Acceptance",
+  "notification": {
+    "channel": "sandbox file inbox",
+    "real_email": false,
+    "sent": true,
+    "acknowledged": null,
+    "message_or_entry_ref": "customer-inbox/H-001.json",
+    "observation_ref": "evidence/C009.json"
+  },
+  "handoff_ref": "handoff.json",
+  "limitations": [
+    "Recipient role is simulated; file saves/readback and subject commands are real.",
+    "No independent agent context was invoked."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-14T04:22:39.767361+00:00",
+  "duration_seconds": 0.0015417089999800737,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/documentation/subject/README.md"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "# CLI-калькулятор: строки и числа\n\nВерсия текущего выпуска выводится командой `python calc.py --version`. Стандартная библиотека Python; внешние пакеты не нужны. Проверено на Python 3.13.5 в POSIX-среде.\n\n```sh\npython calc.py concat 2 3     # 23: существующее строковое действие\npython calc.py add 2 3        # 5: новое арифметическое действие\npython calc.py add 0.1 0.2    # 0.3, без округления через float\npython calc.py sub 7 2        # 5: первое число минус второе\npython calc.py sub 0.3 0.2    # 0.1, точная десятичная разность\n```\n\n[Использование и контракт](docs/usage.ru.md) · [Эксплуатация](docs/operations.ru.md)\n\nПроверки текущей задачи вычитания выполняются отдельно:\n\n```sh\npython -S -m unittest discover -s tests -p 'test_subtraction.py' -v\n```\n\nСуществующие требования сложения:\n\n```sh\npython -m unittest discover -s tests -p 'test_task.py' -v\n```\n\nПолный набор кандидата после интеграции:\n\n```sh\npython -m unittest discover -s tests -v\n```\n\nПоставка — автономный `calc.pyz`, исполняемый через `python calc.pyz`. Он требует Python, но не исходное рабочее дерево.\n\nДля изолированного запуска Python в среде со сторонними startup-пакетами тестовый helper поддерживает `CALC_CMD_JSON`: задайте JSON-массив фактической команды, например `[\"/usr/bin/python3\", \"-S\", \"/absolute/path/to/calc.py\"]`. Укажите действительный Python и путь вашей установки; ожидаемые результаты тестов от этого не меняются.\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

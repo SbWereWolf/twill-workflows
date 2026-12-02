@@ -1,0 +1,15 @@
+{
+  "id": "development",
+  "goal_skill": "twill-code-development",
+  "started_at": "2026-11-15T03:24:42.962351+00:00",
+  "finished_at": "2026-11-15T03:24:43.367162+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "5da9427904e845ccdca660c09e00068eef33ff4955c1867183335985f38e1e45",
+  "commands": 27,
+  "checks": 10,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 1,
+  "notes": []
+}

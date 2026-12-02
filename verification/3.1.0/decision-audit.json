@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "errors": [],
+  "counts": {
+    "decision_classes": 37,
+    "outcomes": 147,
+    "action_types": 89,
+    "subject_skills": 22,
+    "subject_worksteps": 128,
+    "subject_questions": 98,
+    "subject_gate_groups": 88,
+    "goal_skills": 20,
+    "goal_completion_predicates": 209
+  }
+}

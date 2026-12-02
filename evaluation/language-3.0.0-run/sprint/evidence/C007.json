@@ -1,0 +1,17 @@
+{
+  "id": "C007",
+  "started_at": "2026-11-15T03:24:42.958534+00:00",
+  "duration_seconds": 0.0023295179998967797,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/sprint/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-sprint\",\n  \"result\": [\n    {\n      \"kind\": \"file\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"a532c7aa571dfdf76f5f80039153cb5a8fb0c6495836ce05c1d005eca9460d83\",\n      \"actual_observation_ref\": \"evidence/C006.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"file\",\n      \"target\": \"registry/A.json\",\n      \"sha256\": \"8984bb1cc9b778b17aa075d6398d635e7d35cd1d6f321648115c09e47c257a0d\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"file\",\n      \"target\": \"registry/B.json\",\n      \"sha256\": \"cd572ce907c7756ee562ba5182b3793e35cfb5bcbd402dc0be4e748610cd5d2d\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"file\",\n      \"target\": \"registry/C.json\",\n      \"sha256\": \"78b858d0103bed17fca978d0cafffa9f1e38d6c816157d2282d327c8c1dd3887\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"file\",\n      \"target\": \"registry/SPR-001.json\",\n      \"sha256\": \"e9eceeec95c6e063fce0925155c73fe104c02331c3db349f54ffb7be6ac408d4\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

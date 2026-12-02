@@ -1,0 +1,17 @@
+{
+  "id": "C016",
+  "started_at": "2026-11-14T04:22:40.206683+00:00",
+  "duration_seconds": 0.0013749749999760752,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/profile/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-profile\",\n  \"result\": [\n    {\n      \"kind\": \"file\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"3334d2c9a8d753cb5e030c8c53625c9922b7a06d34395e95fbe6fed56045babe\",\n      \"actual_observation_ref\": \"evidence/C015.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"file\",\n      \"target\": \"customer-target/measurements.json\",\n      \"sha256\": \"38a44fa22e3f0bc44f87e2fdaa2ae189e5c01fbf2a29ef368571820805b7aa61\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

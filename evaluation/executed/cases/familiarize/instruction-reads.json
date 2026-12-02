@@ -1,0 +1,30 @@
+[
+  {
+    "path": "discoverable-goals/cal-understand-software/SKILL.md",
+    "sha256": "cd1c2d63acebd483f3889584f0d13c94000f89cf20acd0332511d232121bee80"
+  },
+  {
+    "path": "discoverable-goals/cal-understand-software/binding.en.md",
+    "sha256": "5c9932992626dee290987f24a3b819d07bcbba0a6455f53d9cbcac3d3a495354"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "d14769ac6fb7fdc072d169962bd42717a2963052fad83afefefbbd690638db97"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "0adfdacc4c4576f91eddefe54aa43a9cc576abae03f33a44998d93d3fb20f2e8"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "3a5f8958e0007fe72a96a86cf070e4bb1e903fdd7cd61132b6dbb526bcc1487b"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "23a1d81e43c2fc566ef46a3257e778ebbc6cf1b62efa54b8b1936942d721365b"
+  },
+  {
+    "path": "internal/skills/cal-codebase-familiarization/SKILL.md",
+    "sha256": "5259ddc4f467d9deca75e8d93c9e11679a7dca8eb36d3a636faa269e4ca0bea5"
+  }
+]

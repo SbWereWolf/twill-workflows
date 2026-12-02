@@ -1,0 +1,22 @@
+{
+  "skill": "twill-evidence-analysis",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "29d3940aa237b61eddd55e128085df630f11e902059527a954a88d5b489b06c5"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "64240df7a4e1c48583bf24462443152972ee1eac3beeb71dcac32fe36c6d4abb"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "370022e4bb6f19d5af01613dad3cc559ae17ff92c30e76b3ffe7d7627d4adadd"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

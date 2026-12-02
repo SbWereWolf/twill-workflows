@@ -1,0 +1,36 @@
+{
+  "id": "T-001",
+  "status": "draft",
+  "goal": "Provide integer multiplication command without altering existing operations",
+  "requirements": [
+    {
+      "id": "M1",
+      "meaning": "mul 3 -4 returns -12; operand order does not affect arithmetic product"
+    }
+  ],
+  "DoR": [
+    "current verified baseline identified",
+    "task execution assigned by owner"
+  ],
+  "DoD": [
+    "M1 checked on delivered revision",
+    "preserved behavior checks pass",
+    "change delivered to designated target"
+  ],
+  "verification": [
+    "existing arithmetic expectations plus independent integer oracle"
+  ],
+  "constraints": [
+    "no division",
+    "no task auto-start"
+  ],
+  "activities": [
+    "requirements",
+    "source study",
+    "solution",
+    "checks",
+    "implementation",
+    "integration"
+  ],
+  "destination": "to be confirmed in future Task Preparation before dependent work"
+}

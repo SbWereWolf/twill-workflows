@@ -1,0 +1,19 @@
+{
+  "id": "C005",
+  "started_at": "2026-11-15T03:24:42.982892+00:00",
+  "duration_seconds": 0.009473369000033927,
+  "argv": [
+    "git",
+    "commit",
+    "-m",
+    "Fixture baseline"
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "[main (root-commit) dde412d] Fixture baseline\n 2 files changed, 3 insertions(+)\n create mode 100644 README.md\n create mode 100644 greet.py\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

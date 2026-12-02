@@ -1,0 +1,30 @@
+[
+  {
+    "path": "discoverable-goals/cal-write-documentation/SKILL.md",
+    "sha256": "0bf722589bb406e7550b2d93ff10d5fd4e2ef6bbc6b602ad674f3fd646952f5d"
+  },
+  {
+    "path": "discoverable-goals/cal-write-documentation/binding.en.md",
+    "sha256": "a6343cc196c138b51218dec83f7b3fa622b0ffae5f0b801ef0d4ec90608454a0"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "e7dcc3fb5bf521abb718e9fd987d7645f790ef7cdebadf0b6f2abfa0c99a2917"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "04410bfdb19ea8a54d09fdce49238c7beb6c19197d4cb95ac0a0fb707eed3d78"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "f686c5162238cc8e4f888c2730191be9d1b636a78c63bd7fd580e282771c4f38"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "e68b406f7dca55d4eda8169a6cd5be04b5eec410ed8b9a3f7789ddd397bb08bb"
+  },
+  {
+    "path": "internal/skills/cal-documentation/SKILL.md",
+    "sha256": "543b58b7e173c9d31ffffc5777a524bcf8dd48e94c40d3932643d75351441927"
+  }
+]

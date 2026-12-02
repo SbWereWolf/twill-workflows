@@ -1,0 +1,301 @@
+{
+  "id": "twill-subject/twill-sprint-composition",
+  "version": "1.1.0",
+  "name": "twill-sprint-composition",
+  "name_ru": "Составление спринта",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "Produce a coherent set of focused Task Contracts and same-Sprint dependencies that cover the assigned Goal; publish them only under the selected authorized Goal.",
+  "result": "Sprint specification with child contracts, coverage and acyclic dependency graph; publication mode adds actual Sprint/child identity mapping and readback.",
+  "inputs": [
+    "Initial assignment, Customer clarification and accepted constraints",
+    "Task goal catalogue and project conventions",
+    "Publication schema/owner/authority when actual Sprint creation is required"
+  ],
+  "result_obligations": [
+    {
+      "id": "N06-R1",
+      "text": "Every child Task has one cohesive result and traceable contribution; no unowned obligation or artificial task per edited file."
+    },
+    {
+      "id": "N06-R2",
+      "text": "Each child contract is verifiable and independently scoped; detailed future execution plans are not invented."
+    },
+    {
+      "id": "N06-R3",
+      "text": "Graph endpoints refer to actual planned children, same-Sprint membership is consistent, no cycles/dangling/duplicate edges."
+    },
+    {
+      "id": "N06-R4",
+      "text": "Published Sprint and children match the accepted stable specification; creation is not execution admission or automatic launch."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N06-M1",
+      "text": "Clarify only material Customer ambiguities; no speculative requirements agreement or guessed policy authority."
+    },
+    {
+      "id": "N06-M2",
+      "text": "Decompose by result and dependency, not by stages of a single undeliverable task; shared context has explicit ownership."
+    },
+    {
+      "id": "N06-M3",
+      "text": "Use the real schema and stable intent/alias mapping; incomplete publication is not repaired by silently recreating children."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N06-Q1",
+      "text": "What final Sprint outcome and boundaries are agreed?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "assignment and decisions",
+      "record_as": "Goal/coverage target",
+      "unknown_action": "No invented business priority."
+    },
+    {
+      "id": "N06-Q2",
+      "text": "Does every proposed Task have one distinct result?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "decomposition and contracts",
+      "record_as": "child list with source links",
+      "unknown_action": "Merge duplicates or report gaps in the unaccepted draft."
+    },
+    {
+      "id": "N06-Q3",
+      "text": "Which Result creates each dependency?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "child inputs/outputs",
+      "record_as": "DAG edge grounds",
+      "unknown_action": "No edge merely for preferred ordering."
+    },
+    {
+      "id": "N06-Q4",
+      "text": "Which exact objects were created and which remain unresolved?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "publication receipts and readback",
+      "record_as": "alias/ID map",
+      "unknown_action": "No all-or-nothing success from a partial transaction."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N06-W1",
+      "name": "Frame and decompose",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "Goal, constraints and sources",
+      "method": "Identify cohesive deliverables and assign stable draft aliases; preserve provenance of each required part.",
+      "result": "decomposition map",
+      "verification": "Every child serves the Goal; optional opportunities remain separate.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Continue with an evidenced decomposition.",
+      "serves": [
+        "N06-R1",
+        "N06-R2",
+        "N06-R3",
+        "N06-R4",
+        "N06-M1",
+        "N06-M2",
+        "N06-M3"
+      ]
+    },
+    {
+      "id": "N06-W2",
+      "name": "Author child contracts",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "deliverables and selected goal types",
+      "method": "For each child define Goal/Scope, requirements, DoR/DoD, evidence, ownership constraints and coarse Activities. Do not author future detailed execution.",
+      "result": "child Task Contracts",
+      "verification": "Check result cohesion and individual executability.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No actual child creation yet.",
+      "serves": [
+        "N06-R1",
+        "N06-R2",
+        "N06-R3",
+        "N06-R4",
+        "N06-M1",
+        "N06-M2",
+        "N06-M3"
+      ]
+    },
+    {
+      "id": "N06-W3",
+      "name": "Construct dependency graph",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "child inputs/outputs",
+      "method": "Create only output-to-input edges inside the Sprint. Validate endpoints, duplicate edges, topological ordering and actual shared-artifact responsibilities.",
+      "result": "same-Sprint DAG and shared-context plan",
+      "verification": "Algorithmic cycle detection plus semantic dependency grounds.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Cycles are specification defects, not accepted scheduling choices.",
+      "serves": [
+        "N06-R1",
+        "N06-R2",
+        "N06-R3",
+        "N06-R4",
+        "N06-M1",
+        "N06-M2",
+        "N06-M3"
+      ]
+    },
+    {
+      "id": "N06-W4",
+      "name": "Verify total coverage",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "contracts, graph, original Goal",
+      "method": "Trace every source obligation to a child result and final acceptance; check missing/duplicated work and schema without changing the draft during its check.",
+      "result": "validated Sprint specification",
+      "verification": "Coverage and DAG evidence, no invented future hashes.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Author-only binding returns for Acceptance.",
+      "serves": [
+        "N06-R1",
+        "N06-R2",
+        "N06-R3",
+        "N06-R4",
+        "N06-M1",
+        "N06-M2",
+        "N06-M3"
+      ]
+    },
+    {
+      "id": "N06-W5",
+      "name": "Publish accepted Sprint",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted exact body and actual authority",
+      "method": "Use configured creation owner, preserve actual explicit/automatic ID modes, request identities, aliases and membership. Inspect prior/partial effects before retry.",
+      "result": "creation receipts and child allocation map",
+      "verification": "No unsupported envelope keys or direct database writes.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No blind duplicate creation on partial failure.",
+      "serves": [
+        "N06-R1",
+        "N06-R2",
+        "N06-R3",
+        "N06-R4",
+        "N06-M1",
+        "N06-M2",
+        "N06-M3"
+      ]
+    },
+    {
+      "id": "N06-W6",
+      "name": "Read back published graph",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "Sprint/child identities and receipts",
+      "method": "Confirm actual stable contracts, membership, rewritten dependencies and state. Preserve later legitimate child changes rather than resetting them.",
+      "result": "published Sprint Result",
+      "verification": "Compare stable intended fields and actual edges; report pending discrepancies honestly.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Return; do not start child Tasks.",
+      "serves": [
+        "N06-R1",
+        "N06-R2",
+        "N06-R3",
+        "N06-R4",
+        "N06-M1",
+        "N06-M2",
+        "N06-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N06-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Initial assignment, Customer clarification and accepted constraints; Task goal catalogue and project conventions; Publication schema/owner/authority when actual Sprint creation is required.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N06-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N06-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N06-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N06-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N06-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N06-EDOD1",
+        "condition": "Every child Task has one cohesive result and traceable contribution; no unowned obligation or artificial task per edited file.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N06-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N06-EDOD2",
+        "condition": "Each child contract is verifiable and independently scoped; detailed future execution plans are not invented.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N06-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N06-EDOD3",
+        "condition": "Graph endpoints refer to actual planned children, same-Sprint membership is consistent, no cycles/dangling/duplicate edges.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N06-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N06-EDOD4",
+        "condition": "Published Sprint and children match the accepted stable specification; creation is not execution admission or automatic launch.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N06-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "One Task is not automatically a Sprint. A Sprint specification may be final when that was the requested Goal; native Poise sprint_planning completion requires actual publication/readback.",
+  "source_ids": [
+    "POISE:sprint_planning"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "e313f5912e4596a08b8697eb17c279871cdc6249b241fb75bf8588785b538236"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "c819f82e84c5da31fa3d594bb72ca0f452e7bd36eeabe9dec635caed6d83a7f2"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

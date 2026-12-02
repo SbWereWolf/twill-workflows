@@ -1,0 +1,17 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-14T05:53:00.106098+00:00",
+  "duration_seconds": 0.0022039529999346996,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/resume/subject/calc.py"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "ecdfa436561d04c07eb012aadc1414dbe74297d7126b1bffd4f41e114eaac133  /mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/resume/subject/calc.py\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

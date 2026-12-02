@@ -1,0 +1,20 @@
+{
+  "id": "C007",
+  "started_at": "2026-11-14T04:22:41.472637+00:00",
+  "duration_seconds": 0.007950650999987374,
+  "argv": [
+    "curl",
+    "--noproxy",
+    "*",
+    "-sS",
+    "http://127.0.0.1:34359/other"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "keep\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

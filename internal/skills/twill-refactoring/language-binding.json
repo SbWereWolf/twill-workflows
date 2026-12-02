@@ -1,0 +1,22 @@
+{
+  "skill": "twill-refactoring",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "70f5e116915258e21f17353f20a330d999b6289985c657b7aa98d27c90a3c834"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "9d6b092b5eba2a907a43fc771f979c948000a9a660f1602ca4d991bff976cdbb"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "af7d1f884b859c9535a3b9fbd834d9e5a25e1d40ba36d0cea0694c2af4db714b"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

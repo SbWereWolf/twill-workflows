@@ -1,0 +1,104 @@
+{
+  "id": "A02",
+  "name_ru": "Изучение текущих условий — AS-IS",
+  "name_en": "Current-state analysis",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A02-PDOR1",
+        "A02-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A02-PDOD1",
+        "A02-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A02-EDOR1",
+        "A02-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A02-EDOD1",
+        "A02-EDOD2",
+        "A02-EDOD3",
+        "A02-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A02-R1",
+    "A02-R2",
+    "A02-R3",
+    "A02-R4"
+  ],
+  "method_obligations": [
+    "A02-M1",
+    "A02-M2",
+    "A02-M3"
+  ],
+  "questions": [
+    "A02-Q1",
+    "A02-Q2",
+    "A02-Q3",
+    "A02-Q4",
+    "A02-Q5"
+  ],
+  "work_steps": [
+    "A02-W1",
+    "A02-W2",
+    "A02-W3",
+    "A02-W4",
+    "A02-W5",
+    "A02-W6"
+  ],
+  "verification_methods": [
+    "A02-V1",
+    "A02-V2",
+    "A02-V3",
+    "A02-V4"
+  ],
+  "output_id": "A02-O1",
+  "unchanged_branch_permitted": false,
+  "skill": "twill-as-is",
+  "version": "1.1.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A02",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "7722d5daa9d8d7ff7a1820b78de20fd2680e9ef99cae6a08db0707e0f972bc90"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "8c030e113dbc3dd45a1fdb9559acf69ab6c604dbb30747d72990f67ea5a6b326"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/02-as-is.en.md",
+  "source_template_sha256": "c1a7555ac264231f46e0a6729c9bf240213f2774b61230a39fcdf8e2e645910e",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

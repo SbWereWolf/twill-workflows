@@ -1,0 +1,19 @@
+{
+  "id": "C002",
+  "started_at": "2026-11-14T04:22:42.063015+00:00",
+  "duration_seconds": 0.0023051599999917016,
+  "argv": [
+    "git",
+    "config",
+    "user.email",
+    "fixture@example.invalid"
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-14T04:22:42.443930+00:00",
+  "duration_seconds": 0.004690757999924244,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/cal-scenario-run-03/resume/subject/calc.py"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "ecdfa436561d04c07eb012aadc1414dbe74297d7126b1bffd4f41e114eaac133  /mnt/data/cal-scenario-run-03/resume/subject/calc.py\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

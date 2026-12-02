@@ -1,0 +1,36 @@
+{
+  "record_kind": "Task delivery evidence attachment to Handoff; not a new Twill entity or API",
+  "record_status": "template",
+  "task_id": null,
+  "contract_revision_ref": null,
+  "result_revision_refs": [],
+  "destination_decision_ref": null,
+  "recipient": null,
+  "items": [
+    {
+      "id": null,
+      "kind": "versioned_file | file | remote_file | service_report | other",
+      "result_ref": null,
+      "target": null,
+      "placement_method": null,
+      "actual_observation_ref": null,
+      "identity_matches": null,
+      "accessible": null
+    }
+  ],
+  "service_effect_evidence_refs": [],
+  "notification": {
+    "channel": null,
+    "recipient": null,
+    "message_or_entry_ref": null,
+    "sent": false,
+    "acknowledged": null,
+    "acknowledgement_required": false
+  },
+  "handoff_ref": null,
+  "outcome": "unperformed",
+  "limitations": [],
+  "language_version": "2.0.0",
+  "language_manifest_ref": "language/LANGUAGE-MANIFEST.json",
+  "language_reference_base": "package_root, distinct from Task work_root"
+}

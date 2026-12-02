@@ -1,0 +1,22 @@
+{
+  "skill": "twill-to-be",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "5d138d342e9bfab4f58135ca6de5c4ec979d8cb1e9abcec5e56504906d2d655f"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "b4f0af180624d1631be73223280b7c5dfbd9ef89656ce8c770b6e67449d3be45"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "a43b63fa7de393196917544deab658e77a27d5ecabc8983b9f65ab95a00bbd96"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

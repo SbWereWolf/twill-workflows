@@ -1,0 +1,20 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-15T03:24:42.964937+00:00",
+  "duration_seconds": 0.006795995999937077,
+  "argv": [
+    "git",
+    "init",
+    "-b",
+    "main",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/development/working"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "Initialized empty Git repository in /mnt/data/_twill_language_audit/scenarios-3.0.0/development/working/.git/\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

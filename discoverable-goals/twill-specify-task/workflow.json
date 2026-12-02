@@ -1,0 +1,95 @@
+{
+  "id": "task_planning",
+  "name": "twill-specify-task",
+  "name_ru": "Постановка и публикация одной задачи",
+  "goal": "Publish one complete future/revised Task Contract through the established task mechanism.",
+  "result": "Actual published Task with reviewed contract, identity and readback.",
+  "initial_inputs": {
+    "assignment": "Customer statement and clarification sources",
+    "task_catalogue": "Supported goal types and project rules",
+    "publication_authority": "Existing creation method, target and actual permission"
+  },
+  "steps": [
+    {
+      "id": "author",
+      "subject": "twill-task-contract-authoring",
+      "activity_goal": "Author and validate one contract",
+      "requires": [
+        "assignment",
+        "task_catalogue"
+      ],
+      "provides": [
+        "task_contract"
+      ],
+      "segment": "author",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-task-contract-authoring/SKILL.md",
+      "subject_sha256": "cd7ca6ab94b6401086d807b197b14d510950301e552e1070e578f1c7a7730a7d",
+      "activity_template_ref": "bindings/author.json"
+    },
+    {
+      "id": "publish",
+      "subject": "twill-task-contract-authoring",
+      "activity_goal": "Publish and read back accepted contract",
+      "requires": [
+        "task_contract",
+        "publication_authority"
+      ],
+      "provides": [
+        "published_task"
+      ],
+      "segment": "publish",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-task-contract-authoring/SKILL.md",
+      "subject_sha256": "cd7ca6ab94b6401086d807b197b14d510950301e552e1070e578f1c7a7730a7d",
+      "activity_template_ref": "bindings/publish.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "contract_complete",
+    "contract_goal_traceable",
+    "exact_payload_published",
+    "published_identity_readback",
+    "no_implicit_ready_start",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "Not a Sprint and not execution of the newly created Task.",
+  "source_ids": [
+    "POISE:task_planning"
+  ],
+  "notes": "A files-managed Task can be genuinely published as its assigned task materials plus notification/readback. A backend-managed Task uses the actual owner and schemas, not a shadow file receipt.",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "task_contract",
+      "published_task"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

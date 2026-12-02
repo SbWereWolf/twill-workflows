@@ -1,0 +1,56 @@
+{
+  "kind": "Offline comparison on identical DECLARED facts. Not skill execution by two AI agents, not measured model improvement.",
+  "total": 6,
+  "passed": 6,
+  "results": [
+    {
+      "id": "unsupported-skip",
+      "old": "allowed_recorded_action",
+      "new": "denied_refactoring_evidence_missing",
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "denied_refactoring_evidence_missing",
+      "passed": true
+    },
+    {
+      "id": "actionable-problem-labelled-no-opportunity",
+      "old": "allowed_recorded_action",
+      "new": "denied_refactoring_actionable_skip",
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "denied_refactoring_actionable_skip",
+      "passed": true
+    },
+    {
+      "id": "unknown-labelled-no-opportunity",
+      "old": "allowed_recorded_action",
+      "new": "denied_refactoring_assessment_unproved",
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "denied_refactoring_assessment_unproved",
+      "passed": true
+    },
+    {
+      "id": "broken-behavior-called-improved",
+      "old": "allowed_recorded_action",
+      "new": "denied_refactoring_improvement_unproved",
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "denied_refactoring_improvement_unproved",
+      "passed": true
+    },
+    {
+      "id": "complete-justified-unchanged",
+      "old": "allowed_recorded_action",
+      "new": "allowed_recorded_action",
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "one-objective-multiple-edits",
+      "old": "allowed_recorded_action",
+      "new": "allowed_recorded_action",
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "allowed_recorded_action",
+      "passed": true
+    }
+  ]
+}
+

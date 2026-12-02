@@ -1,0 +1,1190 @@
+{
+  "schema": "twill-decision-action-registry-1",
+  "version": "2.3.0",
+  "type_note": "Closed action vocabulary within selected classes, not extra Twill Commands or states. A positive action may need distinct actual host authority.",
+  "actions": {
+    "accept_on_original_dod": {
+      "contexts": [
+        "Reviewer.DoDValidation"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Assigned Reviewer confirms all original DoD conditions on the current revision and empty residual, then records Acceptance through actual task mechanism. No optional work delays it.",
+      "source_classes": [
+        "DC17"
+      ]
+    },
+    "apply_only_if_authorized": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Apply only if authorized. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC20"
+      ]
+    },
+    "apply_selected_subject_method": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Apply selected subject method. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC37"
+      ]
+    },
+    "assess_negative_report_criteria": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Assess negative report criteria. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC06"
+      ]
+    },
+    "assess_original_requirement": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Assess original requirement. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC16",
+        "DC25",
+        "DC26",
+        "DC29",
+        "DC36"
+      ]
+    },
+    "classify_technical_failure": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Classify technical failure. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC18"
+      ]
+    },
+    "complete_handoff_record": {
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Complete handoff record. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC23"
+      ]
+    },
+    "complete_step_with_evidence": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Complete step with evidence. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC05"
+      ]
+    },
+    "complete_transfer_record": {
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Confirm task-recorded Handoff and evidence of addressed sent notification; do not claim recipient has read.",
+      "source_classes": [
+        "DC23"
+      ]
+    },
+    "confirm_criterion": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Reviewer records attributable, current-version satisfaction of the original specified criterion, not product-wide Acceptance. DC17 still applies to the whole DoD.",
+      "source_classes": [
+        "DC01",
+        "DC02",
+        "DC03",
+        "DC04",
+        "DC06",
+        "DC08",
+        "DC09",
+        "DC10",
+        "DC27",
+        "DC28",
+        "DC29",
+        "DC30",
+        "DC31",
+        "DC32",
+        "DC33",
+        "DC34",
+        "DC35",
+        "DC36"
+      ]
+    },
+    "confirm_effect_compliance": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Confirm effect compliance. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC07"
+      ]
+    },
+    "confirm_existing_closure_effect": {
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Reviewer applies only original fixed Findings and their necessary affected invariants, not a fresh general Inspection or a new findings window.",
+      "source_classes": [
+        "DC07",
+        "DC08"
+      ]
+    },
+    "confirm_negative_report_as_result": {
+      "contexts": [
+        "Reviewer.TaskCompletion"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Confirm negative report as result. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC24"
+      ]
+    },
+    "confirm_original_closure": {
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Confirm original closure. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC10",
+        "DC14"
+      ]
+    },
+    "confirm_task_completion": {
+      "contexts": [
+        "Reviewer.TaskCompletion"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Assigned Reviewer records verified Task Goal fulfillment; the product must already be delivered and receipt/notification checks met. A report does not substitute for requested state change.",
+      "source_classes": [
+        "DC24"
+      ]
+    },
+    "correct_before_submission": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Within the assigned Work and accepted Scope, remove the observed violation, identify a new ResultRevision and recheck affected Evidence. Do not submit the invalid revision as conforming.",
+      "source_classes": [
+        "DC07",
+        "DC08",
+        "DC11",
+        "DC28",
+        "DC30",
+        "DC35",
+        "DC36"
+      ]
+    },
+    "correct_or_record_unmet": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Correct only when current authorized Work permits it; otherwise record the unmet original obligation and transfer/stop. No new Review round.",
+      "source_classes": [
+        "DC06",
+        "DC32"
+      ]
+    },
+    "correct_placement_before_completion": {
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Correct placement before completion. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC22"
+      ]
+    },
+    "correct_within_authorized_work": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Correct within authorized work. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC05"
+      ]
+    },
+    "deny_changed_finding": {
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Deny changed finding. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC14",
+        "DC15"
+      ]
+    },
+    "deny_task_success_record_failure": {
+      "contexts": [
+        "Reviewer.TaskCompletion"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Deny task success record failure. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC24"
+      ]
+    },
+    "deny_unauthorized_repeat": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Deny unauthorized repeat. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC29"
+      ]
+    },
+    "evaluate_original_dod": {
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Evaluate original dod. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC15"
+      ]
+    },
+    "ignore_optional_for_acceptance": {
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Do not create new Finding or block DoD on optional suggestion. Existing original mandatory criteria still independently apply.",
+      "source_classes": [
+        "DC07"
+      ]
+    },
+    "inspect_in_open_window": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Inspect in open window. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC13"
+      ]
+    },
+    "inspect_target_before_repeating": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Observe exact external target/effect through authorized available means before any retry. If observation unavailable, report the unresolved effect and stop; never blindly duplicate.",
+      "source_classes": [
+        "DC20"
+      ]
+    },
+    "issue_first_directive": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Issue first directive. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC18"
+      ]
+    },
+    "no_new_findings_after_freeze": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "No new findings after freeze. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC13"
+      ]
+    },
+    "notify_correct_recipient": {
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Notify correct recipient. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC23"
+      ]
+    },
+    "omit_unselected_activity": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Omit unselected activity. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC37"
+      ]
+    },
+    "perform_authorized_delivery": {
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Place only agreed Result at authorized target, verify identity/readback; invoking action does not itself establish delivery completion.",
+      "source_classes": [
+        "DC21"
+      ]
+    },
+    "recheck_affected_evidence": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Recheck affected evidence. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC10"
+      ]
+    },
+    "record_applicable_evidence": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record applicable evidence. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC10"
+      ]
+    },
+    "record_authorized_nonapplication": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Cite original accepted contract clause explicitly permitting unchanged/no-action result; missing output is not a skip.",
+      "source_classes": [
+        "DC05",
+        "DC29",
+        "DC36"
+      ]
+    },
+    "record_check_pass": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record check pass. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC06",
+        "DC28",
+        "DC36"
+      ]
+    },
+    "record_conflict_request_customer": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Preserve both factual statements and verification evidence; request only the affected Goal/Scope decision from Customer; do not silently modify accepted Contract.",
+      "source_classes": [
+        "DC01",
+        "DC02",
+        "DC34"
+      ]
+    },
+    "record_customer_keep": {
+      "contexts": [
+        "Customer.Decision"
+      ],
+      "authorized_roles": [
+        "Customer"
+      ],
+      "description": "Actual Customer selects keep and records decision and preserved Task history; does not reset denied Remediation.",
+      "source_classes": [
+        "DC19"
+      ]
+    },
+    "record_customer_replace": {
+      "contexts": [
+        "Customer.Decision"
+      ],
+      "authorized_roles": [
+        "Customer"
+      ],
+      "description": "Actual Customer selects replace and records assignment; does not reset Task Contract/findings/windows.",
+      "source_classes": [
+        "DC19"
+      ]
+    },
+    "record_deferred_proposal": {
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Executor",
+        "Reviewer"
+      ],
+      "description": "Record optional opportunity separately without adding Scope, Finding, DoD or starting a new Task.",
+      "source_classes": [
+        "DC07",
+        "DC12",
+        "DC16",
+        "DC29"
+      ]
+    },
+    "record_delivery_blocker": {
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record delivery blocker. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC21",
+        "DC22"
+      ]
+    },
+    "record_expected_negative": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record expected negative. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC06"
+      ]
+    },
+    "record_improved_version": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record improved version. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC29"
+      ]
+    },
+    "record_migration_reconciliation": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record migration reconciliation. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC32"
+      ]
+    },
+    "record_missing_basis": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record missing basis. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC03",
+        "DC04",
+        "DC10",
+        "DC30",
+        "DC33",
+        "DC34",
+        "DC35"
+      ]
+    },
+    "record_no_action": {
+      "contexts": [
+        "Executor.Work",
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Executor",
+        "Reviewer"
+      ],
+      "description": "Record that the conclusion requires no additional work and why. This is still an attributable decision, not a silent omission.",
+      "source_classes": [
+        "DC16"
+      ]
+    },
+    "record_no_deviation": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Record no deviation. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC18"
+      ]
+    },
+    "record_no_finding": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Record no finding. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC12"
+      ]
+    },
+    "record_nonacceptance_no_new_finding": {
+      "contexts": [
+        "Reviewer.CorrectionReview",
+        "Reviewer.DoDValidation"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Reviewer records original unmet DoD or reopened closure on current revision; does not create a new FindingsWindow or new mandatory item.",
+      "source_classes": [
+        "DC07",
+        "DC08",
+        "DC17"
+      ]
+    },
+    "record_nonacceptance_no_repeat": {
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Reviewer records failed strict-decrease/closure evidence and forbids another RemediationPass on this route; no equivalent automatic Task.",
+      "source_classes": [
+        "DC15"
+      ]
+    },
+    "record_pending_acknowledgement": {
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record pending acknowledgement. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC23"
+      ]
+    },
+    "record_pending_customer_decision": {
+      "contexts": [
+        "Customer.Decision"
+      ],
+      "authorized_roles": [
+        "Customer"
+      ],
+      "description": "Customer choice absent: record the pending decision and stop dependent progression. Do not invent keep/replace.",
+      "source_classes": [
+        "DC19"
+      ]
+    },
+    "record_permitted_effect": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record permitted effect. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC07"
+      ]
+    },
+    "record_preservation_evidence": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record preservation evidence. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC08"
+      ]
+    },
+    "record_restored_service": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record restored service. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC31"
+      ]
+    },
+    "record_restored_version": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record restored version. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC29"
+      ]
+    },
+    "record_retirement_verified": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record retirement verified. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC33"
+      ]
+    },
+    "record_scope_assessment": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record scope assessment. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC09"
+      ]
+    },
+    "record_service_failure_not_success": {
+      "contexts": [
+        "Executor.Delivery",
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record observed unmet service/target state and deliver a truthful status report where required; requested restoration remains unsuccessful.",
+      "source_classes": [
+        "DC22",
+        "DC31"
+      ]
+    },
+    "record_understanding": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record understanding. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC02"
+      ]
+    },
+    "record_unmet_gate": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record unmet gate. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC03"
+      ]
+    },
+    "record_unmet_obligation_handoff": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record the original unmet criterion, actual evidence/absence, missing authorized means or decision and legitimate recipient/continuation; do not claim success.",
+      "source_classes": [
+        "DC05",
+        "DC11",
+        "DC20",
+        "DC25",
+        "DC26",
+        "DC29",
+        "DC33",
+        "DC37"
+      ]
+    },
+    "record_unverified_check": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record unverified check. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC06",
+        "DC32",
+        "DC36"
+      ]
+    },
+    "record_unverified_measurement": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record unverified measurement. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC27"
+      ]
+    },
+    "record_valid_measurement": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record valid measurement. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC27"
+      ]
+    },
+    "record_verified_placement": {
+      "contexts": [
+        "Executor.Delivery",
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Capture actual target path/object identifier, revision, readback or observed state and evidence. Do not infer target updates from local files.",
+      "source_classes": [
+        "DC22",
+        "DC30"
+      ]
+    },
+    "record_warranted_assessment": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record warranted assessment. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC25",
+        "DC26"
+      ]
+    },
+    "record_warranted_uncertainty": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Record warranted uncertainty. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC25",
+        "DC26"
+      ]
+    },
+    "register_finding_in_window": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Reviewer records exact original violated obligation and current evidence only when the allowed primary FindingsWindow is open; frozen ID/meaning/closure condition cannot be changed. If the window is closed, use NonAcceptance for unmet DoD, not a new Finding.",
+      "source_classes": [
+        "DC04",
+        "DC06",
+        "DC07",
+        "DC08",
+        "DC12",
+        "DC28",
+        "DC30",
+        "DC32",
+        "DC33",
+        "DC34",
+        "DC35",
+        "DC36"
+      ]
+    },
+    "remove_unrelated_change": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Remove/restore extra changes within actual permissions; if irreversible or outside authorization, report the confirmed deviation and use its existing decision route. Do not pretend an effect was undone.",
+      "source_classes": [
+        "DC07",
+        "DC09"
+      ]
+    },
+    "request_actual_admission": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Executor supplies applicable DoR evidence for the actual task authority to record Admission; Executor does not invent authorization.",
+      "source_classes": [
+        "DC03"
+      ]
+    },
+    "request_authorized_repeat": {
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Reviewer produces evidence-based request; actual task binding records authorization only if R12 strict subset verified. No self-started pass.",
+      "source_classes": [
+        "DC15"
+      ]
+    },
+    "request_customer_continuation": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Request customer continuation. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC18"
+      ]
+    },
+    "request_destination_decision": {
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Request destination decision. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC21"
+      ]
+    },
+    "resolve_or_record_unverified": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "If an already authorized VerificationMethod can resolve the material uncertainty during the current Operation, perform it once and reclassify its actual outcome. Otherwise record the unsupported original criterion, cause, permitted decision maker and stop dependent work. Do not loop by self-renewing the request.",
+      "source_classes": [
+        "DC05",
+        "DC06",
+        "DC07",
+        "DC08",
+        "DC09",
+        "DC11",
+        "DC28"
+      ]
+    },
+    "retain_finding_unclosed": {
+      "contexts": [
+        "Reviewer.CorrectionReview"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Retain finding unclosed. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC10",
+        "DC14"
+      ]
+    },
+    "revise_draft_within_work": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Revise draft within work. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC04"
+      ]
+    },
+    "route_scope_deviation_decision": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Reviewer applies DC18: established first or repeat ScopeDeviation; evidence and original directive determine authorization. No automatic replacement.",
+      "source_classes": [
+        "DC07",
+        "DC09"
+      ]
+    },
+    "send_required_notification": {
+      "contexts": [
+        "Executor.Delivery"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Send required notification. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC23"
+      ]
+    },
+    "submit_plan_for_review": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Submit plan for review. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC04",
+        "DC29"
+      ]
+    },
+    "submit_with_evidence": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Present identified result and actual evidence under assigned authority; Submission alone is not Acceptance.",
+      "source_classes": [
+        "DC11",
+        "DC34",
+        "DC35"
+      ]
+    },
+    "use_verified_fact": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Use verified fact. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC01"
+      ]
+    },
+    "verify_existing_effect_no_repeat": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Verify existing effect no repeat. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC20"
+      ]
+    },
+    "verify_or_record_missing_basis": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Check only existing authorized sources and tools; if unavailable, write a bounded deficiency and request the necessary authorized input. Do not generate code to manufacture a baseline fact.",
+      "source_classes": [
+        "DC01",
+        "DC02",
+        "DC37"
+      ]
+    },
+    "withhold_criterion": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Reviewer records the original refuted/undetermined criterion and missing or contradictory evidence; no positive criterion or Acceptance. If final Freeze, apply DC17 NonAcceptance without new Findings.",
+      "source_classes": [
+        "DC01",
+        "DC02",
+        "DC03",
+        "DC04",
+        "DC06",
+        "DC07",
+        "DC08",
+        "DC09",
+        "DC10",
+        "DC12",
+        "DC25",
+        "DC26",
+        "DC27",
+        "DC28",
+        "DC29",
+        "DC30",
+        "DC31",
+        "DC32",
+        "DC33",
+        "DC34",
+        "DC35",
+        "DC36"
+      ]
+    },
+    "withhold_deviation_judgment": {
+      "contexts": [
+        "Reviewer.Inspection"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Withhold deviation judgment. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC18"
+      ]
+    },
+    "withhold_task_completion": {
+      "contexts": [
+        "Reviewer.TaskCompletion"
+      ],
+      "authorized_roles": [
+        "Reviewer"
+      ],
+      "description": "Withhold task completion. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC24"
+      ]
+    },
+    "work_within_authorized_contract": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Work within authorized contract. Record actual Evidence/decision and effect; use only the assigned role/Operation and currently authorized WorkProtocol transition. If execution is unavailable, record a precise blocker rather than fabricate it.",
+      "source_classes": [
+        "DC16"
+      ]
+    },
+    "complete_refactoring_assessment": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Obtain missing already permitted source observations for the bounded structural assessment; no new phase, product rewrite or fake no-opportunity. If unavailable, record unmet condition.",
+      "source_classes": [
+        "DC29"
+      ]
+    },
+    "restore_refactoring_baseline": {
+      "contexts": [
+        "Executor.Work"
+      ],
+      "authorized_roles": [
+        "Executor"
+      ],
+      "description": "Restore the agreed baseline under existing Work authority and inspect identity/preservation. Record what actually occurred; do not claim a restored Result before verification, overwrite unrelated work or reset the attempt.",
+      "source_classes": [
+        "DC29"
+      ]
+    }
+  }
+}

@@ -1,0 +1,873 @@
+{
+  "nature": "Same declared inputs through old/new offline validators; not original/revised LLM performance",
+  "cases": [
+    {
+      "id": "unsupported-skip",
+      "record": {
+        "source_obligation_ref": "C-1:required",
+        "result_revision_ref": "sha256:example-immutable-revision",
+        "observation": "actual observed output / original obligation",
+        "assessment": "assessed on original criterion",
+        "decision_ref": "task/decisions/D-1",
+        "evidence_refs": [
+          "task/evidence/E-1"
+        ],
+        "actor": "Executor",
+        "action_status": "completed",
+        "actual_action_evidence_refs": [
+          "task/events/E-1"
+        ],
+        "task_assignment_valid": true,
+        "current_evidence_applicable": true,
+        "work_authorized": true,
+        "result_already_submitted": false,
+        "effect_authorized": true,
+        "preservation_evidence_applicable": true,
+        "findings_window_open": true,
+        "original_obligation_grounded": true,
+        "strict_subset_proven": true,
+        "prior_closures_valid": true,
+        "original_dod_all_confirmed": true,
+        "outstanding_empty": true,
+        "assigned_reviewer_decided": true,
+        "goal_met": true,
+        "all_activity_acceptances": true,
+        "delivery_verified": true,
+        "notification_sent": true,
+        "target_readback_match": true,
+        "handoff_readback": true,
+        "report_criterion_proven": true,
+        "external_action_authorized": true,
+        "original_contract_permits_nonapplication": true,
+        "class_id": "DC29",
+        "outcome": "no_justified_opportunity",
+        "context": "Executor.Work",
+        "action": "record_authorized_nonapplication"
+      },
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "denied_refactoring_evidence_missing"
+    },
+    {
+      "id": "actionable-problem-labelled-no-opportunity",
+      "record": {
+        "source_obligation_ref": "C-1:required",
+        "result_revision_ref": "sha256:example-immutable-revision",
+        "observation": "actual observed output / original obligation",
+        "assessment": "assessed on original criterion",
+        "decision_ref": "task/decisions/D-1",
+        "evidence_refs": [
+          "task/evidence/E-1"
+        ],
+        "actor": "Executor",
+        "action_status": "completed",
+        "actual_action_evidence_refs": [
+          "task/events/E-1"
+        ],
+        "task_assignment_valid": true,
+        "current_evidence_applicable": true,
+        "work_authorized": true,
+        "result_already_submitted": false,
+        "effect_authorized": true,
+        "preservation_evidence_applicable": true,
+        "findings_window_open": true,
+        "original_obligation_grounded": true,
+        "strict_subset_proven": true,
+        "prior_closures_valid": true,
+        "original_dod_all_confirmed": true,
+        "outstanding_empty": true,
+        "assigned_reviewer_decided": true,
+        "goal_met": true,
+        "all_activity_acceptances": true,
+        "delivery_verified": true,
+        "notification_sent": true,
+        "target_readback_match": true,
+        "handoff_readback": true,
+        "report_criterion_proven": true,
+        "external_action_authorized": true,
+        "original_contract_permits_nonapplication": true,
+        "class_id": "DC29",
+        "outcome": "no_justified_opportunity",
+        "context": "Executor.Work",
+        "action": "record_authorized_nonapplication",
+        "refactoring": {
+          "assessment": {
+            "baseline_ref": "snapshot:before",
+            "boundary": {
+              "included": [
+                "fixture/program.py"
+              ]
+            },
+            "dimensions": {
+              "responsibility_cohesion": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for responsibility_cohesion",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "coupling_direction": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for coupling_direction",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "control_complexity": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for control_complexity",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "behavioral_duplication": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for behavioral_duplication",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "change_locality": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for change_locality",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "interface_encapsulation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for interface_encapsulation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "computation_effects": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for computation_effects",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "testability_isolation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for testability_isolation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "abstraction_cost": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for abstraction_cost",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              }
+            },
+            "candidates": [
+              {
+                "id": "C1",
+                "disposition": "actionable",
+                "source_refs": [
+                  "fixture/program.py"
+                ],
+                "grounds": "same in-scope supported problem"
+              }
+            ]
+          },
+          "assessment_current": true,
+          "preservation_sufficient": true,
+          "attempt_count": 0,
+          "selected_hypothesis": null,
+          "candidate_ref": null,
+          "effective_source_ref": "snapshot:before",
+          "benefit": "undetermined",
+          "preservation": "confirmed",
+          "expectations_unchanged": true,
+          "whole_boundary_compared": true,
+          "criterion_fixed_before_change": true,
+          "baseline_restored": false,
+          "second_hypothesis_requested": false
+        }
+      },
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "denied_refactoring_actionable_skip"
+    },
+    {
+      "id": "unknown-labelled-no-opportunity",
+      "record": {
+        "source_obligation_ref": "C-1:required",
+        "result_revision_ref": "sha256:example-immutable-revision",
+        "observation": "actual observed output / original obligation",
+        "assessment": "assessed on original criterion",
+        "decision_ref": "task/decisions/D-1",
+        "evidence_refs": [
+          "task/evidence/E-1"
+        ],
+        "actor": "Executor",
+        "action_status": "completed",
+        "actual_action_evidence_refs": [
+          "task/events/E-1"
+        ],
+        "task_assignment_valid": true,
+        "current_evidence_applicable": true,
+        "work_authorized": true,
+        "result_already_submitted": false,
+        "effect_authorized": true,
+        "preservation_evidence_applicable": true,
+        "findings_window_open": true,
+        "original_obligation_grounded": true,
+        "strict_subset_proven": true,
+        "prior_closures_valid": true,
+        "original_dod_all_confirmed": true,
+        "outstanding_empty": true,
+        "assigned_reviewer_decided": true,
+        "goal_met": true,
+        "all_activity_acceptances": true,
+        "delivery_verified": true,
+        "notification_sent": true,
+        "target_readback_match": true,
+        "handoff_readback": true,
+        "report_criterion_proven": true,
+        "external_action_authorized": true,
+        "original_contract_permits_nonapplication": true,
+        "class_id": "DC29",
+        "outcome": "no_justified_opportunity",
+        "context": "Executor.Work",
+        "action": "record_authorized_nonapplication",
+        "refactoring": {
+          "assessment": {
+            "baseline_ref": "snapshot:before",
+            "boundary": {
+              "included": [
+                "fixture/program.py"
+              ]
+            },
+            "dimensions": {
+              "responsibility_cohesion": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for responsibility_cohesion",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "coupling_direction": {
+                "status": "undetermined",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for coupling_direction",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "control_complexity": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for control_complexity",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "behavioral_duplication": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for behavioral_duplication",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "change_locality": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for change_locality",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "interface_encapsulation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for interface_encapsulation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "computation_effects": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for computation_effects",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "testability_isolation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for testability_isolation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "abstraction_cost": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for abstraction_cost",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              }
+            },
+            "candidates": []
+          },
+          "assessment_current": true,
+          "preservation_sufficient": true,
+          "attempt_count": 0,
+          "selected_hypothesis": null,
+          "candidate_ref": null,
+          "effective_source_ref": "snapshot:before",
+          "benefit": "undetermined",
+          "preservation": "confirmed",
+          "expectations_unchanged": true,
+          "whole_boundary_compared": true,
+          "criterion_fixed_before_change": true,
+          "baseline_restored": false,
+          "second_hypothesis_requested": false
+        }
+      },
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "denied_refactoring_assessment_unproved"
+    },
+    {
+      "id": "broken-behavior-called-improved",
+      "record": {
+        "source_obligation_ref": "C-1:required",
+        "result_revision_ref": "sha256:example-immutable-revision",
+        "observation": "actual observed output / original obligation",
+        "assessment": "assessed on original criterion",
+        "decision_ref": "task/decisions/D-1",
+        "evidence_refs": [
+          "task/evidence/E-1"
+        ],
+        "actor": "Executor",
+        "action_status": "completed",
+        "actual_action_evidence_refs": [
+          "task/events/E-1"
+        ],
+        "task_assignment_valid": true,
+        "current_evidence_applicable": true,
+        "work_authorized": true,
+        "result_already_submitted": false,
+        "effect_authorized": true,
+        "preservation_evidence_applicable": true,
+        "findings_window_open": true,
+        "original_obligation_grounded": true,
+        "strict_subset_proven": true,
+        "prior_closures_valid": true,
+        "original_dod_all_confirmed": true,
+        "outstanding_empty": true,
+        "assigned_reviewer_decided": true,
+        "goal_met": true,
+        "all_activity_acceptances": true,
+        "delivery_verified": true,
+        "notification_sent": true,
+        "target_readback_match": true,
+        "handoff_readback": true,
+        "report_criterion_proven": true,
+        "external_action_authorized": true,
+        "original_contract_permits_nonapplication": true,
+        "class_id": "DC29",
+        "outcome": "improvement_verified",
+        "context": "Executor.Work",
+        "action": "record_improved_version",
+        "refactoring": {
+          "assessment": {
+            "baseline_ref": "snapshot:before",
+            "boundary": {
+              "included": [
+                "fixture/program.py"
+              ]
+            },
+            "dimensions": {
+              "responsibility_cohesion": {
+                "status": "concern",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for responsibility_cohesion",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "coupling_direction": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for coupling_direction",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "control_complexity": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for control_complexity",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "behavioral_duplication": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for behavioral_duplication",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "change_locality": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for change_locality",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "interface_encapsulation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for interface_encapsulation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "computation_effects": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for computation_effects",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "testability_isolation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for testability_isolation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "abstraction_cost": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for abstraction_cost",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              }
+            },
+            "candidates": [
+              {
+                "id": "C1",
+                "disposition": "actionable",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+              }
+            ]
+          },
+          "assessment_current": true,
+          "preservation_sufficient": true,
+          "attempt_count": 1,
+          "selected_hypothesis": "H1-separate-computation",
+          "candidate_ref": "snapshot:candidate",
+          "effective_source_ref": "snapshot:candidate",
+          "benefit": "confirmed",
+          "preservation": "refuted",
+          "expectations_unchanged": true,
+          "whole_boundary_compared": true,
+          "criterion_fixed_before_change": true,
+          "baseline_restored": false,
+          "second_hypothesis_requested": false
+        }
+      },
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "denied_refactoring_improvement_unproved"
+    },
+    {
+      "id": "complete-justified-unchanged",
+      "record": {
+        "source_obligation_ref": "C-1:required",
+        "result_revision_ref": "sha256:example-immutable-revision",
+        "observation": "actual observed output / original obligation",
+        "assessment": "assessed on original criterion",
+        "decision_ref": "task/decisions/D-1",
+        "evidence_refs": [
+          "task/evidence/E-1"
+        ],
+        "actor": "Executor",
+        "action_status": "completed",
+        "actual_action_evidence_refs": [
+          "task/events/E-1"
+        ],
+        "task_assignment_valid": true,
+        "current_evidence_applicable": true,
+        "work_authorized": true,
+        "result_already_submitted": false,
+        "effect_authorized": true,
+        "preservation_evidence_applicable": true,
+        "findings_window_open": true,
+        "original_obligation_grounded": true,
+        "strict_subset_proven": true,
+        "prior_closures_valid": true,
+        "original_dod_all_confirmed": true,
+        "outstanding_empty": true,
+        "assigned_reviewer_decided": true,
+        "goal_met": true,
+        "all_activity_acceptances": true,
+        "delivery_verified": true,
+        "notification_sent": true,
+        "target_readback_match": true,
+        "handoff_readback": true,
+        "report_criterion_proven": true,
+        "external_action_authorized": true,
+        "original_contract_permits_nonapplication": true,
+        "class_id": "DC29",
+        "outcome": "no_justified_opportunity",
+        "context": "Executor.Work",
+        "action": "record_authorized_nonapplication",
+        "refactoring": {
+          "assessment": {
+            "baseline_ref": "snapshot:before",
+            "boundary": {
+              "included": [
+                "fixture/program.py"
+              ]
+            },
+            "dimensions": {
+              "responsibility_cohesion": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for responsibility_cohesion",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "coupling_direction": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for coupling_direction",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "control_complexity": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for control_complexity",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "behavioral_duplication": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for behavioral_duplication",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "change_locality": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for change_locality",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "interface_encapsulation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for interface_encapsulation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "computation_effects": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for computation_effects",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "testability_isolation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for testability_isolation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "abstraction_cost": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for abstraction_cost",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              }
+            },
+            "candidates": []
+          },
+          "assessment_current": true,
+          "preservation_sufficient": true,
+          "attempt_count": 0,
+          "selected_hypothesis": null,
+          "candidate_ref": null,
+          "effective_source_ref": "snapshot:before",
+          "benefit": "undetermined",
+          "preservation": "confirmed",
+          "expectations_unchanged": true,
+          "whole_boundary_compared": true,
+          "criterion_fixed_before_change": true,
+          "baseline_restored": false,
+          "second_hypothesis_requested": false,
+          "tool_evidence": {
+            "schema": "twill-refactoring-tool-evidence-v1",
+            "operator_profile_ref": "fixture/operator-profile.json",
+            "operator_profile_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "boundary_ref": "fixture/boundary.json",
+            "baseline_state_id": "baseline-test",
+            "candidate_state_id": "baseline-test",
+            "required_tool_ids": [
+              "import-linter"
+            ],
+            "architecture_new_violation": false,
+            "tools": [
+              {
+                "id": "import-linter",
+                "actual_version": "fixture 1.0",
+                "configuration_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                "baseline": {
+                  "status": "observed",
+                  "coverage": "complete",
+                  "source_state_id": "baseline-test",
+                  "raw_report_ref": {
+                    "path": "fixture/synthetic-report.json",
+                    "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+                  }
+                },
+                "candidate": {
+                  "status": "observed",
+                  "coverage": "complete",
+                  "source_state_id": "baseline-test",
+                  "raw_report_ref": {
+                    "path": "fixture/synthetic-report.json",
+                    "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "allowed_recorded_action"
+    },
+    {
+      "id": "one-objective-multiple-edits",
+      "record": {
+        "source_obligation_ref": "C-1:required",
+        "result_revision_ref": "sha256:example-immutable-revision",
+        "observation": "actual observed output / original obligation",
+        "assessment": "assessed on original criterion",
+        "decision_ref": "task/decisions/D-1",
+        "evidence_refs": [
+          "task/evidence/E-1"
+        ],
+        "actor": "Executor",
+        "action_status": "completed",
+        "actual_action_evidence_refs": [
+          "task/events/E-1"
+        ],
+        "task_assignment_valid": true,
+        "current_evidence_applicable": true,
+        "work_authorized": true,
+        "result_already_submitted": false,
+        "effect_authorized": true,
+        "preservation_evidence_applicable": true,
+        "findings_window_open": true,
+        "original_obligation_grounded": true,
+        "strict_subset_proven": true,
+        "prior_closures_valid": true,
+        "original_dod_all_confirmed": true,
+        "outstanding_empty": true,
+        "assigned_reviewer_decided": true,
+        "goal_met": true,
+        "all_activity_acceptances": true,
+        "delivery_verified": true,
+        "notification_sent": true,
+        "target_readback_match": true,
+        "handoff_readback": true,
+        "report_criterion_proven": true,
+        "external_action_authorized": true,
+        "original_contract_permits_nonapplication": true,
+        "class_id": "DC29",
+        "outcome": "improvement_verified",
+        "context": "Executor.Work",
+        "action": "record_improved_version",
+        "refactoring": {
+          "assessment": {
+            "baseline_ref": "snapshot:before",
+            "boundary": {
+              "included": [
+                "fixture/program.py"
+              ]
+            },
+            "dimensions": {
+              "responsibility_cohesion": {
+                "status": "concern",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for responsibility_cohesion",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "coupling_direction": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for coupling_direction",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "control_complexity": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for control_complexity",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "behavioral_duplication": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for behavioral_duplication",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "change_locality": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for change_locality",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "interface_encapsulation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for interface_encapsulation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "computation_effects": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for computation_effects",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "testability_isolation": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for testability_isolation",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              },
+              "abstraction_cost": {
+                "status": "supported",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "observation": "Controlled observation for abstraction_cost",
+                "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+              }
+            },
+            "candidates": [
+              {
+                "id": "C1",
+                "disposition": "actionable",
+                "source_refs": [
+                  "fixture/program.py@before"
+                ],
+                "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+              }
+            ]
+          },
+          "assessment_current": true,
+          "preservation_sufficient": true,
+          "attempt_count": 1,
+          "selected_hypothesis": "H1-separate-computation",
+          "candidate_ref": "snapshot:candidate",
+          "effective_source_ref": "snapshot:candidate",
+          "benefit": "confirmed",
+          "preservation": "confirmed",
+          "expectations_unchanged": true,
+          "whole_boundary_compared": true,
+          "criterion_fixed_before_change": true,
+          "baseline_restored": false,
+          "second_hypothesis_requested": false,
+          "incremental_edits": 5,
+          "tool_evidence": {
+            "schema": "twill-refactoring-tool-evidence-v1",
+            "operator_profile_ref": "fixture/operator-profile.json",
+            "operator_profile_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "boundary_ref": "fixture/boundary.json",
+            "baseline_state_id": "baseline-test",
+            "candidate_state_id": "candidate-test",
+            "required_tool_ids": [
+              "import-linter"
+            ],
+            "architecture_new_violation": false,
+            "tools": [
+              {
+                "id": "import-linter",
+                "actual_version": "fixture 1.0",
+                "configuration_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                "baseline": {
+                  "status": "observed",
+                  "coverage": "complete",
+                  "source_state_id": "baseline-test",
+                  "raw_report_ref": {
+                    "path": "fixture/synthetic-report.json",
+                    "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+                  }
+                },
+                "candidate": {
+                  "status": "observed",
+                  "coverage": "complete",
+                  "source_state_id": "candidate-test",
+                  "raw_report_ref": {
+                    "path": "fixture/synthetic-report.json",
+                    "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "expected_old": "allowed_recorded_action",
+      "expected_new": "allowed_recorded_action"
+    }
+  ]
+}

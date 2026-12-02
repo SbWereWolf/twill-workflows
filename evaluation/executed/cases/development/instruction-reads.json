@@ -1,0 +1,66 @@
+[
+  {
+    "path": "discoverable-goals/cal-code-development/SKILL.md",
+    "sha256": "f85cf88680f906bd0d85094961fbd10248e0aae1098d47129b887434d63962ca"
+  },
+  {
+    "path": "discoverable-goals/cal-code-development/binding.en.md",
+    "sha256": "adac12c84577147061cce8b144f371277cfa6b435fcbbba9fb808da009d0b8c7"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "d14769ac6fb7fdc072d169962bd42717a2963052fad83afefefbbd690638db97"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "0adfdacc4c4576f91eddefe54aa43a9cc576abae03f33a44998d93d3fb20f2e8"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "3a5f8958e0007fe72a96a86cf070e4bb1e903fdd7cd61132b6dbb526bcc1487b"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "23a1d81e43c2fc566ef46a3257e778ebbc6cf1b62efa54b8b1936942d721365b"
+  },
+  {
+    "path": "internal/skills/cal-to-be/SKILL.md",
+    "sha256": "f88d15e1e9b62cfd736e67c1f32816fea445a7e9a11348ead80fe06825f5d28e"
+  },
+  {
+    "path": "internal/skills/cal-as-is/SKILL.md",
+    "sha256": "37bea63d859386171426223180f736751f9704337e1216041c194ca598d1c0ee"
+  },
+  {
+    "path": "internal/skills/cal-solution-planning/SKILL.md",
+    "sha256": "d5c96e9911c13200b62c68d85a9f9d3b53e9bcfbb510fe485a68e2c5553fec0f"
+  },
+  {
+    "path": "internal/skills/cal-red-tests/SKILL.md",
+    "sha256": "6c9c9daddb565ed737a73b3cea28c627fcdf43ef94cabb3d560d7330659c4ac8"
+  },
+  {
+    "path": "internal/skills/cal-green-implementation/SKILL.md",
+    "sha256": "1b26916847213c3633cd2c194ec9f0f803222a6bbfe8a1af75b3dfca9b27775d"
+  },
+  {
+    "path": "internal/skills/cal-refactoring/SKILL.md",
+    "sha256": "69923523929bfb46c2a3cfe791f934348f9b4ac89d13fc5e8fc1733b134c8bea"
+  },
+  {
+    "path": "internal/skills/cal-documentation/SKILL.md",
+    "sha256": "75a32533a0b87da817cba32bf0d5c489db0589f432634e70a5ed116b134cb897"
+  },
+  {
+    "path": "internal/skills/cal-integration/SKILL.md",
+    "sha256": "0a0a38be9b25aa10a3efc249c28eaf2838cdf316ae1da333abf64d3c285a3b7f"
+  },
+  {
+    "path": "internal/skills/cal-publication/SKILL.md",
+    "sha256": "c7e09a4eaf4af1ee054aa7e69074248c067c360afae1ea48563f1b359e0fb4ec"
+  },
+  {
+    "path": "internal/skills/cal-adoption/SKILL.md",
+    "sha256": "26a2e28f7592194228733386c38459fbca9efdfe1f3a79f619408719dbbb59bf"
+  }
+]

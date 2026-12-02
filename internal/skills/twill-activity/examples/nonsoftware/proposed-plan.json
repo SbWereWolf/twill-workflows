@@ -1,0 +1,93 @@
+{
+  "record_status": "proposed",
+  "record_kind": "Preparation Result",
+  "task_id": "CAT-001",
+  "activity_id": "CAT-SUMMARY",
+  "phase": "Preparation",
+  "role": "Executor",
+  "plan_status": "proposed",
+  "goal": "Produce a CSV that counts input catalogue rows by category. Preserve the supplied source.",
+  "scope": {
+    "included": [
+      "Plan creation of the count CSV from the one supplied input."
+    ],
+    "excluded": [
+      "Software development lifecycle",
+      "Changing item categories",
+      "Publishing or deploying the summary"
+    ]
+  },
+  "input_refs": [
+    {
+      "id": "INPUT1",
+      "revision": "e3cc9a2219e3e2b0a0e9b571908b8c8398a9333d982351e9f60eff7b087e4f0f",
+      "uri": "input-catalogue.csv",
+      "sha256": "e3cc9a2219e3e2b0a0e9b571908b8c8398a9333d982351e9f60eff7b087e4f0f"
+    }
+  ],
+  "execution_dor": [
+    {
+      "id": "DOR1",
+      "condition": "Input bytes match the identified source; CSV has item_id and category columns.",
+      "method": "mechanical"
+    }
+  ],
+  "execution_dod": [
+    {
+      "id": "D1",
+      "condition": "summary.csv contains header category,count and one row for each input category, sorted by category.",
+      "method": "mechanical"
+    },
+    {
+      "id": "D2",
+      "condition": "Each count equals the number of input rows with that category; their total equals the number of input items.",
+      "method": "mechanical"
+    },
+    {
+      "id": "D3",
+      "condition": "The input is unchanged and the summary answers the stated category-count Goal without recategorization.",
+      "method": "mechanical + semantic"
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "WS1",
+      "action": "Read input, verify its identity and columns.",
+      "result": "Input checks recorded."
+    },
+    {
+      "id": "WS2",
+      "action": "Count rows by category and write only the required summary CSV.",
+      "result": "summary.csv"
+    },
+    {
+      "id": "WS3",
+      "action": "Check counts, sort order and source preservation; identify result bytes.",
+      "result": "Evidence for D1-D3 and proposed Handoff."
+    }
+  ],
+  "verification_methods": [
+    {
+      "id": "V1",
+      "procedure": "Compare input SHA-256 and required CSV columns."
+    },
+    {
+      "id": "V2",
+      "procedure": "Parse summary CSV; compare category counts to independent fixture expectations and total input rows."
+    },
+    {
+      "id": "V3",
+      "procedure": "Check input SHA-256 after execution; Reviewer assesses Goal/scope against source and result."
+    }
+  ],
+  "smar_fit": {
+    "specific": "One count summary CSV from one fixed source.",
+    "measurable": "Exact header/order/counts and unchanged input can be checked.",
+    "achievable": "CSV reading/writing and counting use available local tools.",
+    "relevant": "The summary directly answers the Goal."
+  },
+  "customer_schedule_expectation": null,
+  "reviewer_decision_ref": null,
+  "registration_receipt_ref": null,
+  "verification_note": "Authored example, not an independent Reviewer-accepted plan."
+}

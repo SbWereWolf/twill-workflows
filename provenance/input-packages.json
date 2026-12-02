@@ -1,0 +1,14 @@
+{
+  "checked_utc_date": "2026-11-14",
+  "poise_commit": "86a98a5c7ee207f74548c09bc73e3e2c94ca5af4",
+  "files": [
+    {
+      "name": "poise-op-source.zip",
+      "sha256": "ef75bd57d55e3812a0b9b98cd98a1ac534a05f876780a4e50a0d187e4e1dd7f9"
+    },
+    {
+      "name": "cal-development-skills-1.0.0.zip",
+      "sha256": "fb2988d723e17115e1f4523762379d839f9079298c82500efb1806aca8fb2798"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "source_package": "twill-workflows-2.4.0.zip",
+  "sha256": "ba17caf6f26ad02705fd1bef48d0fb5be4a3724eda1944123a504076c9a2855c",
+  "output_package": "Twill Workflows 3.0.0",
+  "language_version": "2.0.0",
+  "no_backward_compatibility": true,
+  "role_arrangement": "Single assistant author and self-review; no independently launched Reviewer",
+  "goal": "A canonical language with direct dependency binding and audited meanings across 43 skills",
+  "delivery": "Complete archive and evidence through this conversation",
+  "no_new_domain_roles_phases_or_subject_algorithms": true
+}

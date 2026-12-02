@@ -1,0 +1,17 @@
+{
+  "id": "C027",
+  "started_at": "2026-11-14T04:22:42.432385+00:00",
+  "duration_seconds": 0.001566046999982973,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/development/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-development\",\n  \"result\": [\n    {\n      \"kind\": \"file\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"a8d8aec456b2e2ceae8d86179ebd8f8fb7e6a9d65ecba4aa61b3e0e933acf341\",\n      \"actual_observation_ref\": \"evidence/C026.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"versioned_file\",\n      \"target\": \"customer-repository/main:greet.py\",\n      \"delivered_file_ref\": \"customer-repository/greet.py\",\n      \"repository_bundle_ref\": \"target-history.bundle\",\n      \"revision\": \"3139c5c5ae2b6640ed150eb337ba6562128a32be\",\n      \"sha256\": \"bde10e94bf0aaffbf9f6339c1b903d7bc78cafdd86f3c07b4a3137810ffdad27\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "twill-test-package-development",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "8b47cc83adb218ba2b06d881d8009a231c41f51286abd0b3a22a1d48211bf809"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "ba5a55e64a366186da918d1202010ef44cbfb4698a84d0d9f877ea6be133af14"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "2cd51b08ba660f82b0d3a7d3151556353867da341b7d592fe44f82afa7471fcc"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

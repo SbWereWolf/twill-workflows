@@ -1,0 +1,17 @@
+{
+  "id": "C014",
+  "started_at": "2026-11-15T03:24:41.085067+00:00",
+  "duration_seconds": 0.003834819000076095,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/profile/customer-target/measurements.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "b39deb21e1ddee9ef9d7b5d76f1f6764def4d7e733287dfaabb8d882a7852fb4  /mnt/data/_twill_language_audit/scenarios-3.0.0/profile/customer-target/measurements.json\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

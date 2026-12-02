@@ -1,0 +1,104 @@
+{
+  "id": "A04",
+  "name_ru": "Разработка красных тестов",
+  "name_en": "RED verification development",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A04-PDOR1",
+        "A04-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A04-PDOD1",
+        "A04-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A04-EDOR1",
+        "A04-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A04-EDOD1",
+        "A04-EDOD2",
+        "A04-EDOD3",
+        "A04-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A04-R1",
+    "A04-R2",
+    "A04-R3",
+    "A04-R4"
+  ],
+  "method_obligations": [
+    "A04-M1",
+    "A04-M2",
+    "A04-M3"
+  ],
+  "questions": [
+    "A04-Q1",
+    "A04-Q2",
+    "A04-Q3",
+    "A04-Q4",
+    "A04-Q5"
+  ],
+  "work_steps": [
+    "A04-W1",
+    "A04-W2",
+    "A04-W3",
+    "A04-W4",
+    "A04-W5",
+    "A04-W6"
+  ],
+  "verification_methods": [
+    "A04-V1",
+    "A04-V2",
+    "A04-V3",
+    "A04-V4"
+  ],
+  "output_id": "A04-O1",
+  "unchanged_branch_permitted": false,
+  "skill": "twill-red-tests",
+  "version": "1.1.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A04",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "cbf53fab2615b37c456a4bc468a781df068c02a29225169db9be82c9f299d81b"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "b3e74f56dc6dcfb40e80a039aabd59203b96d532d53b121a090989c58d02e28a"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/04-red-verification.en.md",
+  "source_template_sha256": "6f5682111798beb285d5a92ad9825663147cf7028002999ddb049d17121f5cdd",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "twill-failure-diagnostics",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "60ea32df8c35a702dcd2c01e9b141dc8f7b5c4da4ff5db03915e8334b8cb1b52"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "5d23d6c26268e4622cb558fc55f33f871c134d13439e9bb887c258311dc05935"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "150acbf04438ffa90738e9cc96c164d7a3f24d4f9758d75475e416bf6ad4cf87"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

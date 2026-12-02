@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-11-15T03:24:41.760722+00:00",
+  "phase": "Preparation",
+  "role": "Executor / single-assistant study",
+  "goal": "Восстановить потребительское health=ok",
+  "DoR": [
+    "scenario assignment and identity exist",
+    "permitted sources and output destination available"
+  ],
+  "DoD": [
+    "concrete immediate work and checks identified",
+    "S/M/A/R supported; no mandatory time bound"
+  ],
+  "execution_DoR": [
+    "identified fixture source exists",
+    "material factual conflicts require scripted clarification before dependent work"
+  ],
+  "execution_DoD": [
+    "не только процесс жив",
+    "авторизованный runbook",
+    "три успешных наблюдения",
+    "отчёт"
+  ],
+  "work_steps": [
+    "проверить текущий ответ",
+    "прочитать runbook",
+    "применить",
+    "проверить потребительский путь"
+  ],
+  "delivery": "Place the real result in customer-target, read back, notify through the sandbox inbox",
+  "review_status": "self-inspected by same assistant, not an independent Reviewer decision"
+}

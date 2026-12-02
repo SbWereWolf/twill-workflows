@@ -1,0 +1,19 @@
+{
+  "id": "C004",
+  "started_at": "2026-11-14T04:22:41.417374+00:00",
+  "duration_seconds": 0.0029692440000417264,
+  "argv": [
+    "wc",
+    "-l",
+    "/mnt/data/cal-scenario-run-03/migration/data/source.csv",
+    "/mnt/data/cal-scenario-run-03/migration/data/target.csv"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": " 3 /mnt/data/cal-scenario-run-03/migration/data/source.csv\n 3 /mnt/data/cal-scenario-run-03/migration/data/target.csv\n 6 total\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

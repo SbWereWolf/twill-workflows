@@ -1,0 +1,6 @@
+{
+  "schema": "A",
+  "converter": "B",
+  "guide": "C",
+  "edges_express_output_inputs": true
+}

@@ -1,0 +1,13 @@
+{
+  "origin": "calculator-subtraction-skill-study.zip",
+  "archive_sha256": "bbc43d7eb627740c1092e020ff401cffd4972d71684d3fc0f8866a9605f27f08",
+  "version": "0.3.0",
+  "files": {
+    "README.md": "bc670ed9a887ea4d7114c36176a1b9c0b76c32955fa9ff74e22b99c15866f6cd",
+    "calc.pyz": "a31af9c34cb45c4e095468c254b26f1a4c7d40f7bec3dab52d0a661c18ca84a0",
+    "calc.py": "20e2fe812815a4c63d0f91e0a1b7d7f19a74dfaffd06a750eacf1cffe593d330",
+    "docs/usage.ru.md": "0973af5fb5b7ffabeae6a463226d2111f4d4b419b807b874f4e130fb7a1fd4c8",
+    "docs/requirements-map.json": "7640e3c01e2c82cac0515298295449cdd5f4fbffe402d5f5faca43c072346411",
+    "docs/operations.ru.md": "564130c4d968121c7ea573fec662211220d4c6979cfbefb583acf0451cf44fa2"
+  }
+}

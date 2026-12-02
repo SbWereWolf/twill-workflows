@@ -1,0 +1,15 @@
+{
+  "id": "migration",
+  "goal_skill": "twill-migrate-data",
+  "started_at": "2026-11-15T03:24:42.308801+00:00",
+  "finished_at": "2026-11-15T03:24:42.354093+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "741aba41bc226fcc6c637126a16e39228ce7b4b80b479ed50b436ec85a107a01",
+  "commands": 14,
+  "checks": 8,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

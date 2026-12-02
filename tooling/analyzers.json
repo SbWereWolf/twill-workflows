@@ -1,0 +1,601 @@
+{
+  "schema": "twill-analyzer-catalog-v1",
+  "catalogue_version": "1.0.0",
+  "owned_by": "Twill Workflows 3.1.0 supplementary tooling, not an executable inventory",
+  "selection_authority": "operator_harness_only",
+  "provider_executed_in_this_release": false,
+  "roles": {
+    "Harness": "select applicable configured tools, run batch, pin revisions/configurations, produce primary reports and mechanical classifications",
+    "Executor": "consume compact metrics and targeted references, choose one justified objective, record Twill action",
+    "Reviewer": "independently inspect primary reports, source and actual consequences; decide on original obligations"
+  },
+  "tools": [
+    {
+      "id": "sonarqube",
+      "display_name": "SonarQube Server / SonarScanner",
+      "role": "cross-language static analysis",
+      "applicable_languages": [
+        "python",
+        "php",
+        "javascript",
+        "typescript"
+      ],
+      "provider_version": "operator_pin_per_run",
+      "configuration_required": [
+        "sonar-project.properties or approved equivalent",
+        "quality profile and analyzer plugins",
+        "server endpoint/project key/branch",
+        "token supplied securely at runtime"
+      ],
+      "requires_external_service": true,
+      "metrics": [
+        {
+          "id": "cognitive_complexity",
+          "unit": "provider score",
+          "kind": "numeric",
+          "aggregation": "sum over disjoint comparable function/file scope",
+          "nominal_direction": "lower",
+          "meaning": "Provider cognitive complexity, not proof of code cohesion"
+        },
+        {
+          "id": "complexity",
+          "unit": "paths",
+          "kind": "numeric",
+          "aggregation": "sum over nonoverlapping file/function scopes",
+          "nominal_direction": "lower",
+          "meaning": "Cyclomatic complexity, language-specific increment rules"
+        },
+        {
+          "id": "duplicated_lines",
+          "unit": "lines",
+          "kind": "numeric",
+          "aggregation": "sum over comparable nonoverlapping file scopes",
+          "nominal_direction": "lower",
+          "meaning": "Duplicated lines; retains clone source locations"
+        },
+        {
+          "id": "duplicated_lines_density",
+          "unit": "percent",
+          "kind": "ratio",
+          "aggregation": "provider numerator/denominator only",
+          "nominal_direction": "lower",
+          "meaning": "Do not average percentages across files"
+        },
+        {
+          "id": "software_quality_maintainability_issues",
+          "unit": "issues",
+          "kind": "numeric",
+          "aggregation": "sum disjoint issues only",
+          "nominal_direction": "lower",
+          "meaning": "MQR mode only; do not merge Standard Experience"
+        },
+        {
+          "id": "code_smells",
+          "unit": "issues",
+          "kind": "numeric",
+          "aggregation": "sum disjoint issues only",
+          "nominal_direction": "lower",
+          "meaning": "Standard Experience mode; mode is pinned"
+        },
+        {
+          "id": "coverage",
+          "unit": "percent",
+          "kind": "ratio",
+          "aggregation": "provider coverage universe only",
+          "nominal_direction": "neutral",
+          "meaning": "Preservation requires original behavior evidence beyond coverage"
+        }
+      ],
+      "official_reference": "https://docs.sonarsource.com/sonarqube-server/2026.1/user-guide/code-metrics/metrics-definition",
+      "limitations": "Requires a real server and scanner; an offline CLI presence is not project analysis. Quality Gate PASS is not structural improvement.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "codescene",
+      "display_name": "CodeScene",
+      "role": "Code Health and history-driven code change risk",
+      "applicable_languages": [
+        "python",
+        "php",
+        "javascript",
+        "typescript"
+      ],
+      "provider_version": "operator_pin_per_run",
+      "configuration_required": [
+        "licensed provider endpoint/edition or approved CLI",
+        "actual Code Health ruleset",
+        "repository Git history and analysis interval",
+        "per-version data mapping"
+      ],
+      "requires_external_service": true,
+      "metrics": [
+        {
+          "id": "file_code_health",
+          "unit": "1..10 score",
+          "kind": "numeric",
+          "aggregation": "distribution per file; provider aggregate only",
+          "nominal_direction": "higher",
+          "meaning": "Actual file score, not any invented LCOM4"
+        },
+        {
+          "id": "hotspot_code_health",
+          "unit": "provider weighted score",
+          "kind": "numeric",
+          "aggregation": "provider-reported hotspot aggregate only",
+          "nominal_direction": "higher",
+          "meaning": "History window, hotspot membership and weighting fixed"
+        },
+        {
+          "id": "brain_class",
+          "unit": "located findings",
+          "kind": "finding",
+          "aggregation": "stable provider IDs and source locations",
+          "nominal_direction": "lower",
+          "meaning": "Provider Brain Class finding"
+        },
+        {
+          "id": "brain_method",
+          "unit": "located findings",
+          "kind": "finding",
+          "aggregation": "stable provider IDs and source locations",
+          "nominal_direction": "lower",
+          "meaning": "Provider Brain Method finding"
+        },
+        {
+          "id": "low_cohesion",
+          "unit": "located findings",
+          "kind": "finding",
+          "aggregation": "stable provider IDs and source locations",
+          "nominal_direction": "lower",
+          "meaning": "Low Cohesion warning does not yield a numeric LCOM score"
+        },
+        {
+          "id": "temporal_coupling",
+          "unit": "change-history relations",
+          "kind": "relation",
+          "aggregation": "history window and file identities",
+          "nominal_direction": "neutral",
+          "meaning": "Historical co-change supports priority not automatic architecture violation"
+        }
+      ],
+      "official_reference": "https://docs.enterprise.codescene.io/latest/guides/technical/code-health.html",
+      "limitations": "Provider-version mappings and subscription features differ. If only a CLI is present, do not invent history-based KPIs.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "import-linter",
+      "display_name": "Import Linter",
+      "role": "Python architecture contracts",
+      "applicable_languages": [
+        "python"
+      ],
+      "provider_version": "operator_pin_per_run",
+      "configuration_required": [
+        ".importlinter or pyproject tool configuration",
+        "Python package import resolution root",
+        "pinned excludes and contract definitions"
+      ],
+      "requires_external_service": false,
+      "metrics": [
+        {
+          "id": "broken_contracts",
+          "unit": "contracts",
+          "kind": "numeric",
+          "aggregation": "per configured contract identity",
+          "nominal_direction": "lower",
+          "meaning": "Forbidden/layers/independence/acyclic_siblings with matching config"
+        },
+        {
+          "id": "forbidden_import_edges",
+          "unit": "edges",
+          "kind": "relation",
+          "aggregation": "new/existing/eliminated source/importer/target/rule identity",
+          "nominal_direction": "lower",
+          "meaning": "Actual forbidden relation under committed contract"
+        }
+      ],
+      "official_reference": "https://import-linter.readthedocs.io/en/stable/contract_types/",
+      "limitations": "Static import analysis may not see dynamic imports or runtime DI; configure actual domain/infrastructure layers.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "deptrac",
+      "display_name": "Deptrac",
+      "role": "PHP architecture contracts",
+      "applicable_languages": [
+        "php"
+      ],
+      "provider_version": "operator_pin_per_run",
+      "configuration_required": [
+        "deptrac.yaml or approved project config",
+        "application class collection paths",
+        "layer rules, skips, excludes",
+        "project pinned Deptrac version"
+      ],
+      "requires_external_service": false,
+      "metrics": [
+        {
+          "id": "forbidden_dependencies",
+          "unit": "edges",
+          "kind": "relation",
+          "aggregation": "new/existing/eliminated forbidden edges",
+          "nominal_direction": "lower",
+          "meaning": "Module/class dependency rule violations"
+        },
+        {
+          "id": "uncovered_dependencies",
+          "unit": "edges",
+          "kind": "relation",
+          "aggregation": "uncovered edges and known baseline debt",
+          "nominal_direction": "lower",
+          "meaning": "In a strict profile use fail-on-uncovered; do not skip uncovered silently"
+        },
+        {
+          "id": "unassigned_tokens",
+          "unit": "classes",
+          "kind": "numeric",
+          "aggregation": "actual debug:unassigned output coverage",
+          "nominal_direction": "lower",
+          "meaning": "Unassigned classes do not prove bad behavior but affect rule coverage"
+        }
+      ],
+      "official_reference": "https://github.com/deptrac/deptrac",
+      "limitations": "Reuse existing project deptrac.yaml and pinned Composer dependency. ERP optimizer has project-specific rules; do not replace them with a generic layering template.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "dependency-cruiser",
+      "display_name": "dependency-cruiser",
+      "role": "JS/TS dependency graph and architecture",
+      "applicable_languages": [
+        "javascript",
+        "typescript"
+      ],
+      "provider_version": "operator_pin_per_run",
+      "configuration_required": [
+        ".dependency-cruiser.js or approved config",
+        "Node/TS resolution and tsconfig path mappings",
+        "explicit severity and rules"
+      ],
+      "requires_external_service": false,
+      "metrics": [
+        {
+          "id": "forbidden_violations",
+          "unit": "rule matches",
+          "kind": "finding",
+          "aggregation": "matched rule/from/to/source identities",
+          "nominal_direction": "lower",
+          "meaning": "Forbidden edges, missing allowed/required, circular rules if configured"
+        },
+        {
+          "id": "circular_dependencies",
+          "unit": "cycles",
+          "kind": "relation",
+          "aggregation": "stable module-level cycle identities",
+          "nominal_direction": "lower",
+          "meaning": "Scope configured to module/folder; do not combine them"
+        },
+        {
+          "id": "unresolved_dependencies",
+          "unit": "edges",
+          "kind": "relation",
+          "aggregation": "report unresolved modules separately",
+          "nominal_direction": "lower",
+          "meaning": "Missing resolution can invalidate coverage"
+        }
+      ],
+      "official_reference": "https://github.com/sverweij/dependency-cruiser/blob/main/doc/rules-reference.md",
+      "limitations": "A dependency graph alone cannot establish semantic responsibilities. Missing rules are not a clean result.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "jscpd",
+      "display_name": "jscpd",
+      "role": "Token/clone duplication detector",
+      "applicable_languages": [
+        "python",
+        "php",
+        "javascript",
+        "typescript"
+      ],
+      "provider_version": "operator_pin_per_run",
+      "configuration_required": [
+        "detection mode, minTokens and minLines",
+        "exclude patterns and file corpus",
+        "output format JSON/SARIF and schema version"
+      ],
+      "requires_external_service": false,
+      "metrics": [
+        {
+          "id": "clone_groups",
+          "unit": "groups",
+          "kind": "numeric",
+          "aggregation": "within pinned corpus/mode/thresholds",
+          "nominal_direction": "lower",
+          "meaning": "Provider clone groups under fixed detection mode"
+        },
+        {
+          "id": "duplicated_lines",
+          "unit": "lines",
+          "kind": "numeric",
+          "aggregation": "source-reported whole boundary with denominator",
+          "nominal_direction": "lower",
+          "meaning": "Clone group identities required to interpret moves/renames"
+        },
+        {
+          "id": "duplication_percent",
+          "unit": "percent",
+          "kind": "ratio",
+          "aggregation": "provider corpus and denominator",
+          "nominal_direction": "lower",
+          "meaning": "Different corpus can make ratio incomparable"
+        }
+      ],
+      "official_reference": "https://github.com/kucherenko/jscpd",
+      "limitations": "No clones in an excluded or too-small file is not evidence of no duplication. Token similarity does not prove shared domain meaning.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "ast-grep",
+      "display_name": "ast-grep",
+      "role": "Configured AST structural rule matches",
+      "applicable_languages": [
+        "python",
+        "php",
+        "javascript",
+        "typescript"
+      ],
+      "provider_version": "operator_pin_per_run",
+      "configuration_required": [
+        "committed YAML/JSON AST rule catalogue",
+        "language parsers and paths",
+        "fixed output JSON schema"
+      ],
+      "requires_external_service": false,
+      "metrics": [
+        {
+          "id": "operator_rules",
+          "unit": "rule matches",
+          "kind": "finding",
+          "aggregation": "rule ID and source identity set",
+          "nominal_direction": "lower",
+          "meaning": "Operator-reviewed patterns for nesting, conditional structure, use of forbidden idioms"
+        }
+      ],
+      "official_reference": "https://ast-grep.github.io/guide/project/scan.html",
+      "limitations": "Rule match count is not cognitive complexity or proof of semantic equivalence. Count missing rules as missing capability.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "radon",
+      "display_name": "Radon",
+      "role": "Optional Python complexity and maintainability supplement",
+      "applicable_languages": [
+        "python"
+      ],
+      "provider_version": "operator_approved_optional",
+      "configuration_required": [
+        "Python version and Radon version",
+        "metric mode and excluded files"
+      ],
+      "requires_external_service": false,
+      "metrics": [
+        {
+          "id": "cyclomatic_complexity",
+          "unit": "paths",
+          "kind": "numeric",
+          "aggregation": "per function distribution, no arbitrary averaging",
+          "nominal_direction": "lower",
+          "meaning": "Independent Python CC definition"
+        },
+        {
+          "id": "maintainability_index",
+          "unit": "provider index",
+          "kind": "numeric",
+          "aggregation": "provider-defined granularity only",
+          "nominal_direction": "higher",
+          "meaning": "Not comparable to CodeScene Code Health"
+        }
+      ],
+      "official_reference": "https://radon.readthedocs.io/en/latest/",
+      "limitations": "Optional operator-approved only; cannot silently replace missing Sonar/CodeScene.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "ruff",
+      "display_name": "Ruff",
+      "role": "Optional Python lint/structural rules",
+      "applicable_languages": [
+        "python"
+      ],
+      "provider_version": "operator_approved_optional",
+      "configuration_required": [
+        "selected rules and version",
+        "exclude/ignore settings"
+      ],
+      "requires_external_service": false,
+      "metrics": [
+        {
+          "id": "lint_violations",
+          "unit": "located findings",
+          "kind": "finding",
+          "aggregation": "rule ID and file/line identity",
+          "nominal_direction": "lower",
+          "meaning": "Source errors and rule violations under pinned selection"
+        }
+      ],
+      "official_reference": "https://docs.astral.sh/ruff/",
+      "limitations": "Optional operator-approved; lint success is not a Code Health or architecture measurement.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "phpstan",
+      "display_name": "PHPStan",
+      "role": "Optional PHP static type/issue analysis",
+      "applicable_languages": [
+        "php"
+      ],
+      "provider_version": "operator_approved_optional",
+      "configuration_required": [
+        "phpstan.neon or project config",
+        "analysis level and baseline"
+      ],
+      "requires_external_service": false,
+      "metrics": [
+        {
+          "id": "static_issues",
+          "unit": "located findings",
+          "kind": "finding",
+          "aggregation": "rule ID and source location",
+          "nominal_direction": "lower",
+          "meaning": "Type/analysis issues, not architecture layer violation by themselves"
+        }
+      ],
+      "official_reference": "https://phpstan.org/user-guide/getting-started",
+      "limitations": "Optional operator-approved; reuses project config and preserves historic baselines.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    },
+    {
+      "id": "eslint",
+      "display_name": "ESLint",
+      "role": "Optional JS/TS lint analysis",
+      "applicable_languages": [
+        "javascript",
+        "typescript"
+      ],
+      "provider_version": "operator_approved_optional",
+      "configuration_required": [
+        "eslint config and package dependencies",
+        "parser and parserOptions"
+      ],
+      "requires_external_service": false,
+      "metrics": [
+        {
+          "id": "lint_violations",
+          "unit": "located findings",
+          "kind": "finding",
+          "aggregation": "rule and source location",
+          "nominal_direction": "lower",
+          "meaning": "Configured source-rule matches"
+        }
+      ],
+      "official_reference": "https://eslint.org/docs/latest/use/getting-started",
+      "limitations": "Optional operator-approved; not a substitute for dependency-cruiser.",
+      "evidence_requirements": [
+        "analyzer_executable_or_service_identity",
+        "actual_version",
+        "configuration_or_ruleset_sha256",
+        "source_revision_and_complete_boundary",
+        "raw_report_and_sha256",
+        "coverage_and_exclusions",
+        "per_side_status_and_exit_code"
+      ],
+      "can_issue_acceptance": false
+    }
+  ],
+  "non_provider_inputs": [
+    "VCS diff/rename/addition/deletion",
+    "original behavior/preservation tests",
+    "source snapshots",
+    "actual model-usage telemetry if token-efficiency is claimed"
+  ],
+  "decision_constraints": [
+    "No analyzer output means no numeric provider metric; never infer zero",
+    "Same provider/config/schema/source identity required before comparing",
+    "Whole affected boundary, including helper files, required",
+    "Missing required metric => undetermined, unless separately authorized change to original obligation",
+    "Mechanical architecture violation not compensated by favorable score",
+    "Individual warnings are not automatically Twill Findings",
+    "Mechanical tool does not issue semantic improvement or independent Reviewer Acceptance"
+  ]
+}

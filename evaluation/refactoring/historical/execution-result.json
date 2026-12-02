@@ -1,0 +1,52 @@
+{
+  "at": "2026-11-13T17:50:23.014173+00:00",
+  "record_status": "proposed",
+  "experiment_mode": "assisted_laboratory_execution",
+  "address": {
+    "task_id": "SUBTRACTION-001",
+    "activity_id": "A06",
+    "phase": "Execution",
+    "operation": "Work",
+    "role": "Executor"
+  },
+  "contract_ref": {
+    "id": "activities/A06/preparation-plan.json",
+    "uri": "activities/A06/preparation-plan.json",
+    "revision": "ebac7b0ae1c4f0396e7968775c7c949ef8831845ec0059d3b38f8f345ff4a71a",
+    "sha256": "ebac7b0ae1c4f0396e7968775c7c949ef8831845ec0059d3b38f8f345ff4a71a"
+  },
+  "summary": "No justified further improvement found in the touched shared numeric path; original GREEN source retained.",
+  "result_disposition": "unchanged_no_justified_improvement",
+  "artifacts": [
+    {
+      "id": "activities/A06/improvement-assessment.json",
+      "uri": "activities/A06/improvement-assessment.json",
+      "revision": "0a58226a4187f6bafbd660e83f5218de873e87d6f5d3754d1c26687a4d2c39d5",
+      "sha256": "0a58226a4187f6bafbd660e83f5218de873e87d6f5d3754d1c26687a4d2c39d5"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "id": "evidence/a05-green.json",
+      "uri": "evidence/a05-green.json",
+      "revision": "423c1dce16c9c2dd8ab105e5629dd9df392f4d45b2f42eea7b7da75b080f7294",
+      "sha256": "423c1dce16c9c2dd8ab105e5629dd9df392f4d45b2f42eea7b7da75b080f7294"
+    }
+  ],
+  "subject_check_results": {
+    "A06-OUT1": "Unchanged branch grounded in shared parser/arithmetic/formatting",
+    "A06-OUT2": "Effective commit/hash identical to A05",
+    "A06-OUT3": "0 improvement attempts, no fabricated speedup",
+    "A06-OUT4": "GREEN evidence still applies; no pointless repeated suite"
+  },
+  "question_answers": {
+    "A06-Q1": "No demonstrated additional duplication worth changing",
+    "A06-Q2": "Current source already shares required numeric mechanism",
+    "A06-Q3": "Behavior must remain identical; no code changed",
+    "A06-Q4": "Quantitative measurement not applicable",
+    "A06-Q5": "Unchanged current source passed forward, not missing output"
+  },
+  "submission_receipt_ref": null,
+  "formal_admission": false,
+  "formal_acceptance": false
+}

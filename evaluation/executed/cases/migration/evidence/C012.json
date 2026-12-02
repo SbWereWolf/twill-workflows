@@ -1,0 +1,18 @@
+{
+  "id": "C012",
+  "started_at": "2026-11-14T04:22:41.439662+00:00",
+  "duration_seconds": 0.003912722999984908,
+  "argv": [
+    "sh",
+    "-c",
+    "tail -n +2 data/target.csv | cut -d, -f1 | sort | uniq -d"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

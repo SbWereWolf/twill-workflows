@@ -1,0 +1,4 @@
+{
+  "calculator/tests/test_task.py": true,
+  "calculator/tests/support.py": true
+}

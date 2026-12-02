@@ -1,0 +1,78 @@
+{
+  "id": "design",
+  "name": "twill-design-solution",
+  "name_ru": "Самостоятельное проектирование решения",
+  "goal": "Produce a technical design/architecture/contract without production implementation.",
+  "result": "Selected, justified and verified SolutionDesign with real alternatives and authority.",
+  "initial_inputs": {
+    "design_brief": "Accepted design Goal, obligations and conditions",
+    "context": "Supplied current-state/greenfield facts with sources",
+    "design_rules": "Relevant constraints and decision authority"
+  },
+  "steps": [
+    {
+      "id": "design",
+      "subject": "twill-solution-planning",
+      "activity_goal": "Choose and detail a feasible design",
+      "requires": [
+        "design_brief",
+        "context",
+        "design_rules"
+      ],
+      "provides": [
+        "design_result"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-solution-planning/SKILL.md",
+      "subject_sha256": "52e007b19c248b6242af19d1ea0159d5d8737c92b23d10267b10ca22f42c0c11",
+      "activity_template_ref": "bindings/design.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "alternatives_compared",
+    "selection_authorized",
+    "design_covers_obligations",
+    "design_verification_supported",
+    "no_product_implementation",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "No mandatory TO-BE/AS-IS Activities when required inputs already exist; no development or publication implied.",
+  "source_ids": [
+    "POISE:design"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "design_result"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

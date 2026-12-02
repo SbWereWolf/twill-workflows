@@ -1,0 +1,17 @@
+{
+  "id": "C002",
+  "started_at": "2026-11-14T05:52:57.794933+00:00",
+  "duration_seconds": 0.001298852999752853,
+  "argv": [
+    "uname",
+    "-srm"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "Linux 6.18.57 x86_64\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

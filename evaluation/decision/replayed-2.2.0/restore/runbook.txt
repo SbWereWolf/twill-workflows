@@ -1,0 +1,1 @@
+Authorized restoration: copy healthy.txt to service/health. Observe /health body ok three times; other must remain preserve.

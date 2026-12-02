@@ -1,0 +1,13 @@
+{
+  "id": "migration",
+  "goal_skill": "twill-migrate-data",
+  "prompt": "Move two identified records using an agreed mapping. Target count is two, but one key is duplicated and another missing.",
+  "fixture_kind": "synthetic task invitation; bind actual sandbox sources before independent agent evaluation",
+  "required_input_categories": [
+    "task assignment",
+    "identified subject",
+    "existing evidence sources",
+    "actual roles and task root"
+  ],
+  "notes": "No expected answer is embedded. This file is not a claim of executed work."
+}

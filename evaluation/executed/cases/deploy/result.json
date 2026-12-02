@@ -1,0 +1,15 @@
+{
+  "id": "deploy",
+  "goal_skill": "cal-deploy-release",
+  "started_at": "2026-11-14T04:22:40.770701+00:00",
+  "finished_at": "2026-11-14T04:22:40.855923+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "826361e018e593f9da5294add2282c55ff5766d222d1150ac5c952a099e87971",
+  "commands": 8,
+  "checks": 6,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

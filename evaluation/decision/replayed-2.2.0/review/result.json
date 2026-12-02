@@ -1,0 +1,15 @@
+{
+  "id": "review",
+  "goal_skill": "cal-review-result",
+  "started_at": "2026-11-14T05:52:57.632141+00:00",
+  "finished_at": "2026-11-14T05:52:57.678495+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "5b189ea0e671a4b21173395d9bc31a34ed569a4bc311e5aef12fe761adbd5721",
+  "commands": 5,
+  "checks": 5,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

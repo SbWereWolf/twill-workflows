@@ -1,0 +1,15 @@
+{
+  "archive_name": "calculator-subtraction-skill-study.zip",
+  "archive_sha256": "bbc43d7eb627740c1092e020ff401cffd4972d71684d3fc0f8866a9605f27f08",
+  "source_members": {
+    "subtraction-field-study/activities/A06/execution-result.json": "6a2cff9255786bdff1d3fb71baf098798d8623c5e71c8bccaf423db285be3ec4",
+    "subtraction-field-study/activities/A06/execution-self-inspection.json": "b6c42b9d84f6f6caa62e9b7d8c63614948207a52682e26939da5fe8de49b87c9",
+    "subtraction-field-study/activities/A06/findings-observation.json": "e52c9a37f0cb9ec8f43453c2a8f42c2a364608b82ed52ad7e635a9c6283435b2",
+    "subtraction-field-study/activities/A06/handoff-proposed.json": "407ab7f6e41dc3b74a6a4b7f599ab0f0a9533ad36b4a1299c3b83660bb7bfc3d",
+    "subtraction-field-study/activities/A06/improvement-assessment.json": "0a58226a4187f6bafbd660e83f5218de873e87d6f5d3754d1c26687a4d2c39d5",
+    "subtraction-field-study/activities/A06/preparation-plan.json": "ebac7b0ae1c4f0396e7968775c7c949ef8831845ec0059d3b38f8f345ff4a71a",
+    "subtraction-field-study/activities/A06/preparation-self-inspection.json": "c8b6d9843d5af26ecfdfd79cf90c2bdfc4a37afee7ec21e3313c632ac2c17aee",
+    "subtraction-field-study/activities/A06/question-answer-correction.json": "1cf0b8fb360e775616b7f66dd9fa553ef8ec522d21c16d9e99b4e82352a18a35"
+  },
+  "status": "Historical same-assistant observations; not newly performed Reviewer decisions"
+}

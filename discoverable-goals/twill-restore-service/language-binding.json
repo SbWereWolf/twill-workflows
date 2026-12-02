@@ -1,0 +1,22 @@
+{
+  "skill": "twill-restore-service",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "d4a3b896918ad1d275137b2f2e0c8bce9fb51c5e90790f4297b17f2495c141cf"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "84e0408f177634039053162202cb175ab8782f79ea071bcef371883d9b28eccf"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "a469f12102a244b9357c3cc134373ea598a06419eca451f8b211b48a776b18f9"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

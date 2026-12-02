@@ -1,0 +1,19 @@
+{
+  "id": "C012",
+  "started_at": "2026-11-14T05:52:59.861516+00:00",
+  "duration_seconds": 0.002838237999640114,
+  "argv": [
+    "git",
+    "checkout",
+    "-b",
+    "feature/name"
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "Switched to a new branch 'feature/name'\n",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

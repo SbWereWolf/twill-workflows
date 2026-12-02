@@ -1,0 +1,19 @@
+{
+  "id": "C015",
+  "started_at": "2026-11-15T03:24:43.206787+00:00",
+  "duration_seconds": 0.00994588699995802,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "greet.py",
+    "Ada"
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "Hello, Ada!\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "C004",
+  "started_at": "2026-11-14T04:22:40.218769+00:00",
+  "duration_seconds": 0.007091181999953733,
+  "argv": [
+    "curl",
+    "--noproxy",
+    "*",
+    "--max-time",
+    "2",
+    "-sS",
+    "http://127.0.0.1:1/health"
+  ],
+  "cwd": ".",
+  "exit_code": 7,
+  "stdout": "",
+  "stderr": "curl: (7) Failed to connect to 127.0.0.1 port 1 after 0 ms: Could not connect to server\n",
+  "allowed_exit_codes": [
+    7
+  ],
+  "source": "real subprocess in local sandbox"
+}

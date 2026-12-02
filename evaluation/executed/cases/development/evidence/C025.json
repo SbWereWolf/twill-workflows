@@ -1,0 +1,20 @@
+{
+  "id": "C025",
+  "started_at": "2026-11-14T04:22:42.421965+00:00",
+  "duration_seconds": 0.005826581000064834,
+  "argv": [
+    "git",
+    "bundle",
+    "create",
+    "/mnt/data/cal-scenario-run-03/development/target-history.bundle",
+    "--all"
+  ],
+  "cwd": "customer-repository",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

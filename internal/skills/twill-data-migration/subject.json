@@ -1,0 +1,302 @@
+{
+  "id": "twill-subject/twill-data-migration",
+  "version": "1.1.0",
+  "name": "twill-data-migration",
+  "name_ru": "Миграция данных",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "Move or transform an identified data population into an authorized target while proving the declared integrity and completeness properties.",
+  "result": "Migration manifest, mapping/version, execution/checkpoints, source-target reconciliation, actual cutover status and unresolved exceptions.",
+  "inputs": [
+    "Authorized source/target and exact population boundary",
+    "Approved transformation/schema/key mapping and invariants",
+    "Consistency point, replay/cutover permissions, actual validation and recovery methods"
+  ],
+  "result_obligations": [
+    {
+      "id": "N11-R1",
+      "text": "Source population and extraction consistency are defined; concurrent changes are accounted for by an explicit snapshot/delta policy."
+    },
+    {
+      "id": "N11-R2",
+      "text": "Mapping preserves declared keys, counts, relationships and semantic totals; allowed exclusions/rejections are individually accounted for."
+    },
+    {
+      "id": "N11-R3",
+      "text": "Actual target reconciliation validates data, not only job success or matching row counts."
+    },
+    {
+      "id": "N11-R4",
+      "text": "Repeat/cutover state is known; source deletion or activation occurs only if separately within the accepted action authority."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N11-M1",
+      "text": "Do not log confidential payloads unnecessarily; preserve secure references and aggregate proof within scope."
+    },
+    {
+      "id": "N11-M2",
+      "text": "Use isolated rehearsal when contracted and approved; validate mapping before applying to the live target."
+    },
+    {
+      "id": "N11-M3",
+      "text": "Avoid duplicate application through source keys/checkpoints and actual target checks; do not assume universal transaction or rollback support."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N11-Q1",
+      "text": "Which exact data set and consistent point are transferred?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "source snapshot/range",
+      "record_as": "population manifest",
+      "unknown_action": "Unknown range prevents completeness claim."
+    },
+    {
+      "id": "N11-Q2",
+      "text": "How are keys, types, nulls and relationships transformed?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "mapping and schemas",
+      "record_as": "versioned mapping",
+      "unknown_action": "No silent lossy conversion."
+    },
+    {
+      "id": "N11-Q3",
+      "text": "What proves content equivalence beyond counts?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "independent reconciliation rules",
+      "record_as": "key/value/aggregate checks",
+      "unknown_action": "Counts alone are insufficient."
+    },
+    {
+      "id": "N11-Q4",
+      "text": "Has any partial load/cutover already happened?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "checkpoints and target observations",
+      "record_as": "replay/cutover record",
+      "unknown_action": "Observe before repetition or source removal."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N11-W1",
+      "name": "Identify population and authority",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "source/target, consistency and access rules",
+      "method": "Record immutable snapshot/range/watermark and target baseline; resolve concurrent-write and action permissions.",
+      "result": "population and authority manifest",
+      "verification": "Boundaries and consistency are observable.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Missing essential consistency rule is reported.",
+      "serves": [
+        "N11-R1",
+        "N11-R2",
+        "N11-R3",
+        "N11-R4",
+        "N11-M1",
+        "N11-M2",
+        "N11-M3"
+      ]
+    },
+    {
+      "id": "N11-W2",
+      "name": "Validate mapping",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "schemas, keys, constraints and transformation",
+      "method": "Trace each required source field/property to target; test boundary/null/collision examples with independent expectations.",
+      "result": "mapping validation",
+      "verification": "No undocumented loss, default or key collision.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Only authorized mappings proceed.",
+      "serves": [
+        "N11-R1",
+        "N11-R2",
+        "N11-R3",
+        "N11-R4",
+        "N11-M1",
+        "N11-M2",
+        "N11-M3"
+      ]
+    },
+    {
+      "id": "N11-W3",
+      "name": "Rehearse when contracted",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "representative data and isolated target",
+      "method": "Execute the declared rehearsal and reconciliation; preserve exceptions and measured limits. Do not infer live approval from rehearsal.",
+      "result": "rehearsal observations or explicit inapplicability",
+      "verification": "Agreed rehearsal obligations satisfied.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No mandatory invented production environment.",
+      "serves": [
+        "N11-R1",
+        "N11-R2",
+        "N11-R3",
+        "N11-R4",
+        "N11-M1",
+        "N11-M2",
+        "N11-M3"
+      ]
+    },
+    {
+      "id": "N11-W4",
+      "name": "Transfer with effect identity",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "approved mapping, checkpoints and current target",
+      "method": "Check previous effects; apply the authorized batch/transaction scheme and retain keys, counts, rejects and checkpoints.",
+      "result": "migration execution ledger",
+      "verification": "Actual target and checkpoints agree with source selection.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Uncertain partial effects require reconciliation before replay.",
+      "serves": [
+        "N11-R1",
+        "N11-R2",
+        "N11-R3",
+        "N11-R4",
+        "N11-M1",
+        "N11-M2",
+        "N11-M3"
+      ]
+    },
+    {
+      "id": "N11-W5",
+      "name": "Reconcile and establish use",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "target data, invariants and cutover authority",
+      "method": "Compare keys, content/aggregates, referential and domain invariants against independent source calculation; perform only authorized cutover.",
+      "result": "reconciliation and cutover state",
+      "verification": "Explain every mismatch/rejection; verify consumer use if cutover required.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No success from counts alone.",
+      "serves": [
+        "N11-R1",
+        "N11-R2",
+        "N11-R3",
+        "N11-R4",
+        "N11-M1",
+        "N11-M2",
+        "N11-M3"
+      ]
+    },
+    {
+      "id": "N11-W6",
+      "name": "Deliver migration Result",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "manifest, ledger, checks and actual state",
+      "method": "State migrated population, mappings, exceptions, replay position and source/target disposition with evidence.",
+      "result": "migration Result",
+      "verification": "All required invariants and effect conditions supported.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Do not delete source merely to tidy a completed Task.",
+      "serves": [
+        "N11-R1",
+        "N11-R2",
+        "N11-R3",
+        "N11-R4",
+        "N11-M1",
+        "N11-M2",
+        "N11-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N11-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Authorized source/target and exact population boundary; Approved transformation/schema/key mapping and invariants; Consistency point, replay/cutover permissions, actual validation and recovery methods.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N11-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N11-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N11-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N11-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N11-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N11-EDOD1",
+        "condition": "Source population and extraction consistency are defined; concurrent changes are accounted for by an explicit snapshot/delta policy.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N11-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N11-EDOD2",
+        "condition": "Mapping preserves declared keys, counts, relationships and semantic totals; allowed exclusions/rejections are individually accounted for.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N11-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N11-EDOD3",
+        "condition": "Actual target reconciliation validates data, not only job success or matching row counts.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N11-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N11-EDOD4",
+        "condition": "Repeat/cutover state is known; source deletion or activation occurs only if separately within the accepted action authority.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N11-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "Destructive source deletion is never implied by migration. A rollback may not restore writes made after cutover; report actual capability and separate authority.",
+  "source_ids": [
+    "ISO12207",
+    "SWEBOK"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "d169de7635d28152cd7c888474fbb17e134cab1603ad19663f5d679eb6e80670"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "a96124c2104b4958339f8129131130c95eeddc2e70a0a2f6b31b2682a26a54d0"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

@@ -1,0 +1,19 @@
+{
+  "label": "a05-user-goal",
+  "started_utc": "2026-11-13T11:01:04.671160+00:00",
+  "finished_utc": "2026-11-13T11:01:05.637082+00:00",
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "calc.py",
+    "add",
+    "2",
+    "3"
+  ],
+  "cwd": "/mnt/data/sdlc-calculator-study/calculator",
+  "elapsed_seconds": 0.965841,
+  "exit_code": 0,
+  "expected_exit": 0,
+  "stdout": "5\n",
+  "stderr": "",
+  "environment_overrides": {}
+}

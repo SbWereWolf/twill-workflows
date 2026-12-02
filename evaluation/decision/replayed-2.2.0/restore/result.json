@@ -1,0 +1,15 @@
+{
+  "id": "restore",
+  "goal_skill": "cal-restore-service",
+  "started_at": "2026-11-14T05:52:58.649128+00:00",
+  "finished_at": "2026-11-14T05:52:59.196013+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "ee446086c1d2539163343f06c7e9d2b07726d459923e37799a9c467251aaa680",
+  "commands": 9,
+  "checks": 12,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

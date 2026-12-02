@@ -1,0 +1,404 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "kind": "decision_semantics",
+      "source": "decision/decision-classes.json",
+      "current": "language/decisions/decision-classes.json",
+      "equal": true
+    },
+    {
+      "kind": "decision_semantics",
+      "source": "decision/action-types.json",
+      "current": "language/decisions/action-types.json",
+      "equal": true
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-adoption",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-as-is",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-codebase-familiarization",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-data-migration",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-documentation",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-environment-change",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-evidence-analysis",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-external-assessment",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-failure-diagnostics",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-green-implementation",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-integration",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-profiling",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-publication",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-red-tests",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-refactoring",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-service-restoration",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-software-retirement",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-solution-planning",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-sprint-composition",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-task-contract-authoring",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-test-package-development",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "subject_algorithm",
+      "skill": "twill-to-be",
+      "equal": true,
+      "checked_fields": [
+        "gates",
+        "work_steps",
+        "questions",
+        "result_obligations",
+        "method_obligations",
+        "verification_methods"
+      ]
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-change-environment",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-code-development",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-deploy-release",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-design-solution",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-develop-tests",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-diagnose-environment",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-evaluate-technology",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-integrate-results",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-maintain-software",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-migrate-data",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-profile-software",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-research",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-restore-service",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-retire-software",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-review-result",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-specify-sprint",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-specify-task",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-understand-software",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-verify-result",
+      "equal": true
+    },
+    {
+      "kind": "goal_route",
+      "goal": "twill-write-documentation",
+      "equal": true
+    }
+  ],
+  "scope": "Data equality for retained algorithms/route outcomes and closed decisions, not a natural-language proof"
+}

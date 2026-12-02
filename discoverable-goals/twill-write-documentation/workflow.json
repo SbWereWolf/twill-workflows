@@ -1,0 +1,78 @@
+{
+  "id": "documentation",
+  "name": "twill-write-documentation",
+  "name_ru": "Самостоятельная разработка документации",
+  "goal": "Create or update the requested document as the primary Task Result, including when no code changes occur.",
+  "result": "Verified document, content coverage, sources, observed examples and delivery record.",
+  "initial_inputs": {
+    "content_brief": "Accepted content Goal/requirements, audience, language and canonical ownership",
+    "sources": "Identified documented object and factual evidence",
+    "destination": "Authorized document locations and intended recipient"
+  },
+  "steps": [
+    {
+      "id": "documentation",
+      "subject": "twill-documentation",
+      "activity_goal": "Produce and validate the requested document",
+      "requires": [
+        "content_brief",
+        "sources",
+        "destination"
+      ],
+      "provides": [
+        "document_result"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-documentation/SKILL.md",
+      "subject_sha256": "eb7fa728eae0a2a2115f34231131465ffdf5c4b6140f185b7b72aae3dafb9991",
+      "activity_template_ref": "bindings/documentation.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "document_obligations_covered",
+    "facts_and_examples_supported",
+    "links_resolve",
+    "source_identity_bound",
+    "document_delivered",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "No required code change; do not run RED/GREEN or skip based on code delta.",
+  "source_ids": [
+    "POISE:documentation"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "document_result"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

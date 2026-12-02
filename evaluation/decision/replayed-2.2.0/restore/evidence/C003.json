@@ -1,0 +1,18 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-14T05:52:58.664528+00:00",
+  "duration_seconds": 0.0030770890002713713,
+  "argv": [
+    "cp",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/restore/healthy.txt",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/restore/service/health"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

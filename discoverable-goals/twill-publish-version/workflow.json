@@ -1,0 +1,77 @@
+{
+  "id": "version_publication",
+  "name": "twill-publish-version",
+  "name_ru": "Публикация готовой версии",
+  "goal": "Publish a verified repository commit as an installable library, application or tool version.",
+  "result": "The agreed version is obtainable for installation through the intended publication channel.",
+  "initial_inputs": {
+    "verified_source": "Exact repository commit and applicable product acceptance",
+    "release_context": "Version, native release metadata/tool and real channel/access authority"
+  },
+  "steps": [
+    {
+      "id": "publish",
+      "subject": "twill-publication",
+      "activity_goal": "Package and publish the verified source version",
+      "requires": [
+        "verified_source",
+        "release_context"
+      ],
+      "provides": [
+        "published_version"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-publication/SKILL.md",
+      "subject_sha256": "b570856fe84a7be3dd7f35614db0fea992493ee2d79015b9762e901d3128c935",
+      "activity_template_ref": "bindings/publish.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "metadata_agreed",
+    "verified_commit_packaged",
+    "version_available_for_installation",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "No product development, automatic product-test rerun, independent selection of internal skills, target installation or deployment.",
+  "source_ids": [
+    "CUSTOMER:verified-commit",
+    "CUSTOMER:native-release-tool",
+    "CUSTOMER:installable-version",
+    "TWILL:A09"
+  ],
+  "notes": "One administrative publication Activity. Preparation review agrees metadata; Execution review establishes consumer availability. Packaging is an explicit Goal binding, not a development prerequisite.",
+  "version": "1.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "published_version"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

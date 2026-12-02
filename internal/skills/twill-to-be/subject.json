@@ -1,0 +1,104 @@
+{
+  "id": "A01",
+  "name_ru": "Анализ идеи и условий — TO-BE",
+  "name_en": "Intent and requirements analysis",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A01-PDOR1",
+        "A01-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A01-PDOD1",
+        "A01-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A01-EDOR1",
+        "A01-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A01-EDOD1",
+        "A01-EDOD2",
+        "A01-EDOD3",
+        "A01-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A01-R1",
+    "A01-R2",
+    "A01-R3",
+    "A01-R4"
+  ],
+  "method_obligations": [
+    "A01-M1",
+    "A01-M2",
+    "A01-M3"
+  ],
+  "questions": [
+    "A01-Q1",
+    "A01-Q2",
+    "A01-Q3",
+    "A01-Q4",
+    "A01-Q5"
+  ],
+  "work_steps": [
+    "A01-W1",
+    "A01-W2",
+    "A01-W3",
+    "A01-W4",
+    "A01-W5",
+    "A01-W6"
+  ],
+  "verification_methods": [
+    "A01-V1",
+    "A01-V2",
+    "A01-V3",
+    "A01-V4"
+  ],
+  "output_id": "A01-O1",
+  "unchanged_branch_permitted": false,
+  "skill": "twill-to-be",
+  "version": "1.1.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A01",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "5d138d342e9bfab4f58135ca6de5c4ec979d8cb1e9abcec5e56504906d2d655f"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "a43b63fa7de393196917544deab658e77a27d5ecabc8983b9f65ab95a00bbd96"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/01-to-be.en.md",
+  "source_template_sha256": "e0f604f06ff868ddc586d9275744087a5809acea71b7bb8ce30f2ba67995bc74",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "A",
+  "sprint_id": "SPR-001",
+  "goal": "Specify agreed source/target schema",
+  "status": "draft",
+  "depends_on": [],
+  "DoR": [
+    "assigned inputs available"
+  ],
+  "DoD": [
+    "named output produced",
+    "criterion evidence supplied",
+    "delivered to requested destination"
+  ],
+  "detail_policy": "coarse contract only; imminent phase designed when assigned"
+}

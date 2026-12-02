@@ -1,0 +1,302 @@
+{
+  "id": "twill-subject/twill-test-package-development",
+  "version": "1.1.0",
+  "name": "twill-test-package-development",
+  "name_ru": "Создание самостоятельного тестового пакета",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "Produce useful tests and fixtures for specified existing or proposed behavior, with trustworthy oracles and sensitivity evidence; not necessarily RED.",
+  "result": "Executable test package, coverage map, fixture plan, run evidence and sensitivity controls on identified revisions.",
+  "inputs": [
+    "Required properties and target revision",
+    "Existing checks, authorized test environment and fixture constraints",
+    "Independent expected outcomes and allowed sensitivity controls"
+  ],
+  "result_obligations": [
+    {
+      "id": "N07-R1",
+      "text": "Every contracted property is covered by a runnable check or an explicitly authorized exclusion."
+    },
+    {
+      "id": "N07-R2",
+      "text": "Expected outcomes are independent of the implementation under test; fixture identity/setup and restoration are documented."
+    },
+    {
+      "id": "N07-R3",
+      "text": "The package demonstrates detection of plausible wrong behavior under approved controls without changing production behavior."
+    },
+    {
+      "id": "N07-R4",
+      "text": "Runs distinguish passing coverage, observed defects, setup failure and incomplete capture; a test package is not accepted by test count alone."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N07-M1",
+      "text": "Write only tests/fixtures and authorized test-owned helpers; mutate only disposable copies or explicit test-owned controls for sensitivity."
+    },
+    {
+      "id": "N07-M2",
+      "text": "Do not force every existing compliant behavior to fail; RED for new missing behavior is a different selected subject policy."
+    },
+    {
+      "id": "N07-M3",
+      "text": "Restore controlled stimuli and bind results to exact test/product revisions; do not weaken an oracle to satisfy tests."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N07-Q1",
+      "text": "Which contracted property lacks valid proof?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "requirements and current tests",
+      "record_as": "coverage gaps",
+      "unknown_action": "Do not duplicate equivalent accepted proof without cause."
+    },
+    {
+      "id": "N07-Q2",
+      "text": "Where does each expected result come from?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "specification, examples, independent computation",
+      "record_as": "oracle sources",
+      "unknown_action": "Do not call tested production logic for expectations."
+    },
+    {
+      "id": "N07-Q3",
+      "text": "Which realistic wrong implementation would the test detect?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "risk/behavior examples",
+      "record_as": "sensitivity plan",
+      "unknown_action": "A check with no discriminating condition needs design work."
+    },
+    {
+      "id": "N07-Q4",
+      "text": "Were controlled stimuli restored and errors classified?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "actual run logs and test environment",
+      "record_as": "sensitivity/run report",
+      "unknown_action": "Unavailable capture is not positive sensitivity."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N07-W1",
+      "name": "Map coverage and baseline",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "properties, target identity and existing tests",
+      "method": "Read relevant behavior and existing proof; distinguish new test needs from already adequate coverage.",
+      "result": "coverage/baseline table",
+      "verification": "Each property has proof or an identified gap.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No production modification.",
+      "serves": [
+        "N07-R1",
+        "N07-R2",
+        "N07-R3",
+        "N07-R4",
+        "N07-M1",
+        "N07-M2",
+        "N07-M3"
+      ]
+    },
+    {
+      "id": "N07-W2",
+      "name": "Design oracles and fixtures",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "coverage gaps and environment",
+      "method": "Define independent predicates, fixture setup, positive/negative controls and restoration; resolve real commands when files exist.",
+      "result": "test-package design",
+      "verification": "Walk plausible correct and wrong outputs against each oracle.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Only accepted design goes to implementation.",
+      "serves": [
+        "N07-R1",
+        "N07-R2",
+        "N07-R3",
+        "N07-R4",
+        "N07-M1",
+        "N07-M2",
+        "N07-M3"
+      ]
+    },
+    {
+      "id": "N07-W3",
+      "name": "Build the package",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "test design and permitted paths",
+      "method": "Implement tests/fixtures with independent expectations and registered runnable methods; no production fix.",
+      "result": "test and fixture revision",
+      "verification": "Static/loader checks and exact method identities.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Proceed with actual runnable checks.",
+      "serves": [
+        "N07-R1",
+        "N07-R2",
+        "N07-R3",
+        "N07-R4",
+        "N07-M1",
+        "N07-M2",
+        "N07-M3"
+      ]
+    },
+    {
+      "id": "N07-W4",
+      "name": "Execute and classify",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "test package and baseline",
+      "method": "Run checks, retain complete output and classify subject failures separately from environment/test failures.",
+      "result": "test run evidence",
+      "verification": "Actual exit, coverage and revision are recorded.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Negative product result need not invalidate a correct test.",
+      "serves": [
+        "N07-R1",
+        "N07-R2",
+        "N07-R3",
+        "N07-R4",
+        "N07-M1",
+        "N07-M2",
+        "N07-M3"
+      ]
+    },
+    {
+      "id": "N07-W5",
+      "name": "Prove sensitivity",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "approved disposable controls",
+      "method": "Inject the specific wrong behavior in test-owned copies/stimuli; verify the intended check detects it and verify restoration.",
+      "result": "sensitivity and restoration evidence",
+      "verification": "Detection is for the intended predicate, not an incidental crash.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Failure remains a package defect; no unrelated product repair.",
+      "serves": [
+        "N07-R1",
+        "N07-R2",
+        "N07-R3",
+        "N07-R4",
+        "N07-M1",
+        "N07-M2",
+        "N07-M3"
+      ]
+    },
+    {
+      "id": "N07-W6",
+      "name": "Deliver package",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "tests, coverage and runs",
+      "method": "Assemble commands, fixtures, coverage, oracles, controls and known limits for reuse.",
+      "result": "test-package Result",
+      "verification": "Reviewer can reproduce normal and sensitivity checks.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Return to Twill.",
+      "serves": [
+        "N07-R1",
+        "N07-R2",
+        "N07-R3",
+        "N07-R4",
+        "N07-M1",
+        "N07-M2",
+        "N07-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N07-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Required properties and target revision; Existing checks, authorized test environment and fixture constraints; Independent expected outcomes and allowed sensitivity controls.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N07-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N07-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N07-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N07-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N07-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N07-EDOD1",
+        "condition": "Every contracted property is covered by a runnable check or an explicitly authorized exclusion.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N07-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N07-EDOD2",
+        "condition": "Expected outcomes are independent of the implementation under test; fixture identity/setup and restoration are documented.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N07-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N07-EDOD3",
+        "condition": "The package demonstrates detection of plausible wrong behavior under approved controls without changing production behavior.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N07-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N07-EDOD4",
+        "condition": "Runs distinguish passing coverage, observed defects, setup failure and incomplete capture; a test package is not accepted by test count alone.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N07-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "A standalone suite can correctly pass against the existing product. Accepted coverage cannot be inferred from green results without valid oracles and sensitivity.",
+  "source_ids": [
+    "POISE:test_development",
+    "SSDF"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "8b47cc83adb218ba2b06d881d8009a231c41f51286abd0b3a22a1d48211bf809"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "2cd51b08ba660f82b0d3a7d3151556353867da341b7d592fe44f82afa7471fcc"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "A08",
+  "name_ru": "Интеграция решения",
+  "name_en": "Solution integration",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A08-PDOR1",
+        "A08-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A08-PDOD1",
+        "A08-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A08-EDOR1",
+        "A08-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A08-EDOD1",
+        "A08-EDOD2",
+        "A08-EDOD3",
+        "A08-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A08-R1",
+    "A08-R2",
+    "A08-R3",
+    "A08-R4"
+  ],
+  "method_obligations": [
+    "A08-M1",
+    "A08-M2",
+    "A08-M3"
+  ],
+  "questions": [
+    "A08-Q1",
+    "A08-Q2",
+    "A08-Q3",
+    "A08-Q4",
+    "A08-Q5"
+  ],
+  "work_steps": [
+    "A08-W1",
+    "A08-W2",
+    "A08-W3",
+    "A08-W4",
+    "A08-W5",
+    "A08-W6"
+  ],
+  "verification_methods": [
+    "A08-V1",
+    "A08-V2",
+    "A08-V3",
+    "A08-V4"
+  ],
+  "output_id": "A08-O1",
+  "unchanged_branch_permitted": false,
+  "skill": "twill-integration",
+  "version": "1.1.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A08",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "04de1d50bbd9e9e9c99f7b55ca837c9e9674eea1aa9ea40ea92b7604ec3c5ec3"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "c1e267ca41617464ec0c4c3741b9b1c18895573aaa351f4af831a5f0a858780c"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/08-integration.en.md",
+  "source_template_sha256": "c11d5f3392afa5c2c0cc2642493e4743fe51db969aac9bc1e629e54d9cd6eb7b",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

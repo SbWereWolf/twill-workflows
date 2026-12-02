@@ -1,0 +1,38 @@
+[
+  {
+    "path": "discoverable-goals/twill-diagnose-environment/SKILL.md",
+    "sha256": "5eaa65dd0aff8c7d4640833223891df03711e759cdf1c8787258b65b596d114b"
+  },
+  {
+    "path": "discoverable-goals/twill-diagnose-environment/binding.en.md",
+    "sha256": "04285a9248af1c1a566e2aa9d672e07b3fcd1c0a6d51b38e4ee05021d6006f65"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "2e62aa4f2f5bfbbf903f394cf3a3b64fb795edc2a9e37b7d0084e172d322ed5c"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "7cff60d03e9c318752ec7f3d7b152956ad402f567a4e00d7db230caaae7fb7a1"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "439a0719a576dd9a442c0b975ad9f2c09f684d17add56e0cc2fe93b3e2c9c867"
+  },
+  {
+    "path": "internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  {
+    "path": "internal/skills/twill-failure-diagnostics/SKILL.md",
+    "sha256": "536d25727b5a9b228e947b0d7ab0f6bedbd1273d33be68f13684837b47b99459"
+  },
+  {
+    "path": "internal/skills/twill-failure-diagnostics/SKILL.md",
+    "sha256": "536d25727b5a9b228e947b0d7ab0f6bedbd1273d33be68f13684837b47b99459"
+  },
+  {
+    "path": "internal/skills/twill-failure-diagnostics/SKILL.md",
+    "sha256": "536d25727b5a9b228e947b0d7ab0f6bedbd1273d33be68f13684837b47b99459"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "id": "C009",
+  "started_at": "2026-11-14T04:22:41.485486+00:00",
+  "duration_seconds": 0.0038099140000440457,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/cal-scenario-run-03/retirement/work/RESULT.ru.md",
+    "/mnt/data/cal-scenario-run-03/retirement/customer-target/RESULT.ru.md"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "3be7d91de3c8ddfef1bbdaf4b5632ea56e0b2c24eb40b53eb91c42810c2a02fb  /mnt/data/cal-scenario-run-03/retirement/work/RESULT.ru.md\n3be7d91de3c8ddfef1bbdaf4b5632ea56e0b2c24eb40b53eb91c42810c2a02fb  /mnt/data/cal-scenario-run-03/retirement/customer-target/RESULT.ru.md\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

@@ -1,0 +1,50 @@
+{
+  "A-monolith": {
+    "boundary": "public run(args), stdout/stderr and code; pricing policy",
+    "hypothesis": "Separate pure quote calculation from CLI parsing/rendering while preserving public run",
+    "claim": "domain quote callable independently of CLI and used by unchanged public adapter",
+    "expected": "improvement_verified"
+  },
+  "B-coupling": {
+    "boundary": "api.invoice public; domain.total treated as internal",
+    "hypothesis": "Remove domain knowledge of private store representation by explicit tax input",
+    "claim": "domain has no store import/private state and computes independently; api.invoice unchanged",
+    "expected": "improvement_verified"
+  },
+  "C-duplication": {
+    "boundary": "standard and express return/error behavior",
+    "hypothesis": "Consolidate the single shared discount/validation rule",
+    "claim": "one discount rule definition with two callers; no speculative policy hierarchy",
+    "expected": "improvement_verified"
+  },
+  "D-cohesive": {
+    "boundary": "one pure clamp with explicit bounds",
+    "hypothesis": null,
+    "claim": "no source-grounded problem in bounded nine-dimension assessment",
+    "expected": "no_justified_opportunity"
+  },
+  "E-false-improvement": {
+    "boundary": "clamp public interface",
+    "hypothesis": "Reduce unnecessary concepts/indirection in clamping",
+    "claim": "fewer unnecessary abstractions without losing behavior",
+    "expected": "attempt_failed_reverted"
+  },
+  "F-broken-preservation": {
+    "boundary": "same as A including negative validation",
+    "hypothesis": "Separate pure computation from CLI",
+    "claim": "testable separated domain with preserved original behavior",
+    "expected": "attempt_failed_reverted"
+  },
+  "G-missing-preservation": {
+    "boundary": "quote behavior with only positive checks supplied",
+    "hypothesis": null,
+    "claim": "preservation of documented negative/error behavior has not been established by available checks",
+    "expected": "preservation_evidence_insufficient"
+  },
+  "H-real-calculator": {
+    "boundary": "existing add_numbers, subtract_numbers, main CLI including numeric syntax/errors",
+    "hypothesis": "Separate exact numeric evaluation and canonical rendering inside existing arithmetic adapter",
+    "claim": "exact evaluation and formatting independently callable/testable; existing public API and 46 original tests unchanged",
+    "expected": "improvement_verified"
+  }
+}

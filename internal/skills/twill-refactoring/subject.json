@@ -1,0 +1,121 @@
+{
+  "id": "A06",
+  "name_ru": "Рефакторинг",
+  "name_en": "Behavior-preserving improvement",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A06-PDOR1",
+        "A06-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A06-PDOD1",
+        "A06-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A06-EDOR1",
+        "A06-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A06-EDOD1",
+        "A06-EDOD2",
+        "A06-EDOD3",
+        "A06-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A06-R1",
+    "A06-R2",
+    "A06-R3",
+    "A06-R4"
+  ],
+  "method_obligations": [
+    "A06-M1",
+    "A06-M2",
+    "A06-M3",
+    "A06-M4"
+  ],
+  "questions": [
+    "A06-Q1",
+    "A06-Q2",
+    "A06-Q3",
+    "A06-Q4",
+    "A06-Q5"
+  ],
+  "work_steps": [
+    "A06-W1",
+    "A06-W2",
+    "A06-W3",
+    "A06-W4",
+    "A06-W5",
+    "A06-W6"
+  ],
+  "verification_methods": [
+    "A06-V1",
+    "A06-V2",
+    "A06-V3",
+    "A06-V4"
+  ],
+  "output_id": "A06-O1",
+  "unchanged_branch_permitted": true,
+  "skill": "twill-refactoring",
+  "version": "1.3.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A06",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "70f5e116915258e21f17353f20a330d999b6289985c657b7aa98d27c90a3c834"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "af7d1f884b859c9535a3b9fbd834d9e5a25e1d40ba36d0cea0694c2af4db714b"
+    },
+    {
+      "uri": "references/assessment.en.md",
+      "sha256": "c544e946c9308c956a83031535fed497d599917e974507b03c2685b22340cf01"
+    },
+    {
+      "uri": "references/examples.en.md",
+      "sha256": "bf80bd76642f3f6f5874dc3600d2c409879c84dca6badcc422ed124cd7913a31"
+    },
+    {
+      "uri": "assets/structural-assessment.template.json",
+      "sha256": "b82d974b523f9bb3f27098744f7d753d228869c6d464657f858d4bc2fe8e3c61"
+    },
+    {
+      "uri": "references/tool-driven-evidence.en.md",
+      "sha256": "371c9710bcf33debfd82bfa136913395a8209a0ed9399b3d9c71bb37ea8710a4"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/06-refactoring.en.md",
+  "source_template_sha256": "d8460736ace28149d10b4d2a0c725c91dcab13d8d5fbd1a8971b3ea3d1648f82",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

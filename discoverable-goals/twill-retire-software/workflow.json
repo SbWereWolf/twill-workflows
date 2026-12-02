@@ -1,0 +1,79 @@
+{
+  "id": "software_retirement",
+  "name": "twill-retire-software",
+  "name_ru": "Вывод ПО из эксплуатации",
+  "goal": "End use of the identified software while satisfying required data, dependency and preservation obligations.",
+  "result": "Verified retirement with accounted consumers, data, access and residual duties.",
+  "initial_inputs": {
+    "retirement_scope": "Identified target and required cessation/preservation",
+    "dependencies": "Actual consumers/data/access obligations and existing dispositions",
+    "retirement_authority": "Supported exact cessation methods and permissions"
+  },
+  "steps": [
+    {
+      "id": "retire",
+      "subject": "twill-software-retirement",
+      "activity_goal": "Retire the software and verify preserved obligations",
+      "requires": [
+        "retirement_scope",
+        "dependencies",
+        "retirement_authority"
+      ],
+      "provides": [
+        "retirement_result"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-software-retirement/SKILL.md",
+      "subject_sha256": "18af5bbb98ec619550cc886f636199a46fd63398989041c35d17c515151bad72",
+      "activity_template_ref": "bindings/retire.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "cessation_observed",
+    "consumers_accounted",
+    "data_obligations_verified",
+    "preserved_services_verified",
+    "residual_owner_notified",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "Not an automatic final stage of every release; no unrequested data deletion or shared-service removal.",
+  "source_ids": [
+    "ISO12207",
+    "ISO14764"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "retirement_result"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

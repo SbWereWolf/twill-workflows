@@ -1,0 +1,18 @@
+{
+  "id": "C006",
+  "started_at": "2026-11-14T04:22:41.470809+00:00",
+  "duration_seconds": 0.0016101390000358151,
+  "argv": [
+    "grep",
+    "^enabled OTHER ",
+    "/mnt/data/cal-scenario-run-03/retirement/schedule.conf"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "enabled OTHER /other\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

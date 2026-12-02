@@ -1,0 +1,17 @@
+{
+  "to": "Scenario Customer (test double)",
+  "task": "SCENARIO-review",
+  "result": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "db2b6e38f48f7f779938c1b03f9929508269aecf92ac9464677b98b635f148cd",
+      "actual_observation_ref": "evidence/C004.json",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "goal_observed_met": true,
+  "notice": "Delivered for inspection. This is not a claim of human acknowledgement."
+}

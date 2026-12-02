@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-13T17:50:23.014734+00:00",
+  "record_status": "proposed",
+  "activity_id": "A06",
+  "register_id": "A06-FR",
+  "actual_findings_windows_opened": 0,
+  "intended_windows": [
+    "Preparation primary Inspection",
+    "Execution primary Inspection"
+  ],
+  "observed_mandatory_findings": [],
+  "remediation_passes_observed": 0,
+  "note": "Ordinary work self-check failures, if any, are not fabricated Reviewer Findings. The two-window protocol is not mechanically executed."
+}

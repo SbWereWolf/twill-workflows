@@ -1,0 +1,62 @@
+[
+  {
+    "path": "discoverable-goals/twill-code-development/binding.en.md",
+    "before": "When both are false, integration completes this workflow.",
+    "after": "When both are false, integration completes the selected subject sequence; Task completion still requires verified delivery at the designated target and an actually sent Customer notification."
+  },
+  {
+    "path": "discoverable-goals/twill-write-documentation/binding.en.md",
+    "before": "It remains unchanged for twill-code-development and twill-code-development.",
+    "after": "It remains applicable to the code-change profile, not to a documentation-only Goal."
+  },
+  {
+    "path": "internal/skills/twill-integration/SKILL.md",
+    "before": "Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement.",
+    "after": "Ask Customer for an actual clarification or decision only within the assigned authority; do not infer agreement. Reserve CustomerDecision (G53/C20/E21) for keep/replace after repeated ScopeDeviation."
+  },
+  {
+    "path": "internal/skills/twill-solution-planning/SKILL.md",
+    "before": "Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement.",
+    "after": "Ask Customer for an actual clarification or decision only within the assigned authority; do not infer agreement. Reserve CustomerDecision (G53/C20/E21) for keep/replace after repeated ScopeDeviation."
+  },
+  {
+    "path": "internal/skills/twill-red-tests/SKILL.md",
+    "before": "Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement.",
+    "after": "Ask Customer for an actual clarification or decision only within the assigned authority; do not infer agreement. Reserve CustomerDecision (G53/C20/E21) for keep/replace after repeated ScopeDeviation."
+  },
+  {
+    "path": "internal/skills/twill-adoption/SKILL.md",
+    "before": "Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement.",
+    "after": "Ask Customer for an actual clarification or decision only within the assigned authority; do not infer agreement. Reserve CustomerDecision (G53/C20/E21) for keep/replace after repeated ScopeDeviation."
+  },
+  {
+    "path": "internal/skills/twill-green-implementation/SKILL.md",
+    "before": "Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement.",
+    "after": "Ask Customer for an actual clarification or decision only within the assigned authority; do not infer agreement. Reserve CustomerDecision (G53/C20/E21) for keep/replace after repeated ScopeDeviation."
+  },
+  {
+    "path": "internal/skills/twill-publication/SKILL.md",
+    "before": "Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement.",
+    "after": "Ask Customer for an actual clarification or decision only within the assigned authority; do not infer agreement. Reserve CustomerDecision (G53/C20/E21) for keep/replace after repeated ScopeDeviation."
+  },
+  {
+    "path": "internal/skills/twill-to-be/SKILL.md",
+    "before": "Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement.",
+    "after": "Ask Customer for an actual clarification or decision only within the assigned authority; do not infer agreement. Reserve CustomerDecision (G53/C20/E21) for keep/replace after repeated ScopeDeviation."
+  },
+  {
+    "path": "internal/skills/twill-as-is/SKILL.md",
+    "before": "Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement.",
+    "after": "Ask Customer for an actual clarification or decision only within the assigned authority; do not infer agreement. Reserve CustomerDecision (G53/C20/E21) for keep/replace after repeated ScopeDeviation."
+  },
+  {
+    "path": "internal/skills/twill-documentation/SKILL.md",
+    "before": "Ask Customer only where an actual CustomerDecision is required by the existing authority; do not infer agreement.",
+    "after": "Ask Customer for an actual clarification or decision only within the assigned authority; do not infer agreement. Reserve CustomerDecision (G53/C20/E21) for keep/replace after repeated ScopeDeviation."
+  },
+  {
+    "path": "internal/references/subject-binding.en.md",
+    "before": "Internal SKILL.md files are deliberately outside automatic discovery roots. Explicit reading from the chosen public goal is permitted; internal metadata is not an access-control or hiding mechanism.",
+    "after": "Internal SKILL.md files have disable-model-invocation: true and remain outside configured public discovery roots. A supporting agent host excludes them from automatic invocation; the selected Goal explicitly reads them as dependencies. This metadata is not an access-control boundary or proof of enforcement in an untested host."
+  }
+]

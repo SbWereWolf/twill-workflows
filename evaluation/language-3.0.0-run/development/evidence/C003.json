@@ -1,0 +1,19 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-15T03:24:42.974899+00:00",
+  "duration_seconds": 0.0021183589999509422,
+  "argv": [
+    "git",
+    "config",
+    "user.name",
+    "Twill scenario"
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

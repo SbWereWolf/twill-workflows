@@ -1,0 +1,30 @@
+[
+  {
+    "path": "discoverable-goals/cal-deploy-release/SKILL.md",
+    "sha256": "717f08ed3686225f793c148822a07abb1bb0a092149776a8465bcedf8c8314e3"
+  },
+  {
+    "path": "discoverable-goals/cal-deploy-release/binding.en.md",
+    "sha256": "fc67c7af34f84785dbb3a5a4dbee0afec217d1ec0a5dd838f16c84b95f78d41d"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "e7dcc3fb5bf521abb718e9fd987d7645f790ef7cdebadf0b6f2abfa0c99a2917"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "04410bfdb19ea8a54d09fdce49238c7beb6c19197d4cb95ac0a0fb707eed3d78"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "f686c5162238cc8e4f888c2730191be9d1b636a78c63bd7fd580e282771c4f38"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "e68b406f7dca55d4eda8169a6cd5be04b5eec410ed8b9a3f7789ddd397bb08bb"
+  },
+  {
+    "path": "internal/skills/cal-adoption/SKILL.md",
+    "sha256": "ba33f28991a02a422a94e734dd93ab2168f79fea35c3c976aa6b78599fa183fb"
+  }
+]

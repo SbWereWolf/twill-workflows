@@ -1,0 +1,22 @@
+{
+  "skill": "twill-profiling",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "90e7885024aa875e7325e0ede25492e3eb5b1ae52d14825e1f63e357a5ef853b"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "0f710514e0947507c5cc1feaf797827095f7d7ded87adf0d4738be0716fd4271"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "5873d3ad6e263b0c37d7590fc7278175620c09fe2e3c603ae4aedb684db49745"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

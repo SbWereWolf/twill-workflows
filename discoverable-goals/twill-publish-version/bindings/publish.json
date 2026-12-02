@@ -1,0 +1,41 @@
+{
+  "kind": "Goal-local ActivityTemplate binding; record convention, not a Twill entity/API",
+  "version": "2.0.0",
+  "goal_id": "version_publication",
+  "node_id": "publish",
+  "activity_goal": "Package and publish the verified source version",
+  "base_subject": {
+    "ref": "../../../internal/skills/twill-publication/subject.json",
+    "sha256": "ed97796761158d0e37d0095bb6a30a39a07ffe699b2e975359b4e93b4a49d329"
+  },
+  "execution_scope": {
+    "steps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "result": "A09-O1"
+  },
+  "required_input_bindings": {
+    "verified_source": "verified_source",
+    "release_context": "release_context"
+  },
+  "output_bindings": [
+    "published_version"
+  ],
+  "goal_rules_ref": "../binding.en.md",
+  "four_gates": {
+    "Preparation.DoR": "Verified product commit, existing release tooling/channel and actual publication authority are identified; no future published package is required.",
+    "Preparation.DoD": "Reviewer agrees native version/metadata, source, channel, executable packaging/publication/acquisition plan and immediate Execution gates.",
+    "Execution.DoR": "Accepted metadata/preparation applies to the actual verified commit and clean packaging source; no duplicate product testing obligation.",
+    "Execution.DoD": "Published version is obtainable through intended consumer access and accepted by Reviewer; concise publication record and Customer notification are delivered."
+  },
+  "policy_precedence": "Latest Customer assignment and explicit Goal binding define subject requirements; inherited method assumptions are not route obligations. Twill rules, current authority and frozen active Contracts remain unchanged.",
+  "twill_invariants_overrides": [],
+  "requires_any": [],
+  "when": "required",
+  "understanding_policy_ref": "../../../language/policies/UNDERSTANDING.en.md"
+}

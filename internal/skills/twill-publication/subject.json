@@ -1,0 +1,104 @@
+{
+  "id": "A09",
+  "name_ru": "Публикация новой версии",
+  "name_en": "Version publication",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A09-PDOR1",
+        "A09-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A09-PDOD1",
+        "A09-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A09-EDOR1",
+        "A09-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A09-EDOD1",
+        "A09-EDOD2",
+        "A09-EDOD3",
+        "A09-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A09-R1",
+    "A09-R2",
+    "A09-R3",
+    "A09-R4"
+  ],
+  "method_obligations": [
+    "A09-M1",
+    "A09-M2",
+    "A09-M3"
+  ],
+  "questions": [
+    "A09-Q1",
+    "A09-Q2",
+    "A09-Q3",
+    "A09-Q4",
+    "A09-Q5"
+  ],
+  "work_steps": [
+    "A09-W1",
+    "A09-W2",
+    "A09-W3",
+    "A09-W4",
+    "A09-W5",
+    "A09-W6"
+  ],
+  "verification_methods": [
+    "A09-V1",
+    "A09-V2",
+    "A09-V3",
+    "A09-V4"
+  ],
+  "output_id": "A09-O1",
+  "unchanged_branch_permitted": false,
+  "skill": "twill-publication",
+  "version": "1.1.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A09",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "b570856fe84a7be3dd7f35614db0fea992493ee2d79015b9762e901d3128c935"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "6597f9be1d0038892b392f8deff0f68506edc26ff5afc28697ec9e6b5603c7e3"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/09-publication.en.md",
+  "source_template_sha256": "b766a70868256ee15aec9598eed3fb3e7565e29972898db016487a6a5f48de7c",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

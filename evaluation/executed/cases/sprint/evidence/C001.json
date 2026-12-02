@@ -1,0 +1,17 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-14T04:22:42.023203+00:00",
+  "duration_seconds": 0.002549627000007604,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/sprint/draft.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"goal\": \"Specify schema, implement converter, document converter\",\n  \"tasks\": [\n    {\n      \"id\": \"A\",\n      \"output\": \"schema\"\n    },\n    {\n      \"id\": \"B\",\n      \"output\": \"converter\"\n    },\n    {\n      \"id\": \"C\",\n      \"output\": \"guide\"\n    }\n  ],\n  \"edges\": [\n    [\n      \"A\",\n      \"B\"\n    ],\n    [\n      \"B\",\n      \"A\"\n    ],\n    [\n      \"B\",\n      \"C\"\n    ]\n  ]\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

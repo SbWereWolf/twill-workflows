@@ -1,0 +1,302 @@
+{
+  "id": "twill-subject/twill-profiling",
+  "version": "1.1.0",
+  "name": "twill-profiling",
+  "name_ru": "Измерение характеристик и ресурсов",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "Produce reproducible measurements and warranted performance/resource conclusions without requiring or performing persistent optimization.",
+  "result": "Identified raw measurements and/or profiling report with workload, environment, units, uncertainty, observer effects and confirmation results.",
+  "inputs": [
+    "Subject revision, workload and required metrics",
+    "Authorized read-only measurement tools and controlled environment",
+    "Comparison/uncertainty method and limits defined for this measurement task"
+  ],
+  "result_obligations": [
+    {
+      "id": "N08-R1",
+      "text": "Measurements retain raw data, units, repetitions and subject/workload/environment identity."
+    },
+    {
+      "id": "N08-R2",
+      "text": "Comparisons account for controlled variables, warm-up, observer effects and actual sampling uncertainty."
+    },
+    {
+      "id": "N08-R3",
+      "text": "Claims are supported by declared calculations and independent/repeated confirmation or are explicitly refuted/unresolved."
+    },
+    {
+      "id": "N08-R4",
+      "text": "Final recommendations agree with confirmation outcomes and remain proposals; missing capture is not measured performance."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N08-M1",
+      "text": "Do not import A06's 3% requirement or single-optimization policy: this Task determines its own measurement requirements."
+    },
+    {
+      "id": "N08-M2",
+      "text": "No persistent code/configuration/instrumentation changes; use existing authorized observation or a separately authorized sandbox."
+    },
+    {
+      "id": "N08-M3",
+      "text": "Do not discard inconvenient samples silently, compare different workloads as equivalent or claim speed from code size."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N08-Q1",
+      "text": "Which workload and metric answer the Goal?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "Goal and measurement contract",
+      "record_as": "metric/workload table",
+      "unknown_action": "Request exact missing workload definition rather than invent it."
+    },
+    {
+      "id": "N08-Q2",
+      "text": "Which factors vary and which must remain comparable?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "environment and measurement method",
+      "record_as": "control matrix",
+      "unknown_action": "Qualify noncomparable observations."
+    },
+    {
+      "id": "N08-Q3",
+      "text": "What do raw values, units and uncertainty actually support?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "samples and declared estimator",
+      "record_as": "calculations and limits",
+      "unknown_action": "No precision claim without method and observations."
+    },
+    {
+      "id": "N08-Q4",
+      "text": "Did confirmation corroborate or refute each claim?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "claim IDs and fresh confirmation",
+      "record_as": "reconciliation",
+      "unknown_action": "Negative confirmation changes conclusions, not raw data."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N08-W1",
+      "name": "Identify measurement conditions",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "subject, workload, methods",
+      "method": "Record exact versions, machine/runtime conditions, metrics, units and acceptable capture policy.",
+      "result": "measurement specification",
+      "verification": "All claims have a defined observation basis.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "A missing tool is an unmet prerequisite, not measured zero.",
+      "serves": [
+        "N08-R1",
+        "N08-R2",
+        "N08-R3",
+        "N08-R4",
+        "N08-M1",
+        "N08-M2",
+        "N08-M3"
+      ]
+    },
+    {
+      "id": "N08-W2",
+      "name": "Capture baseline",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted baseline plan",
+      "method": "Run existing observation commands with controlled workload and record all actual repetitions, warm-up and completion.",
+      "result": "baseline samples",
+      "verification": "Raw data and environment identity match the plan.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Baseline-only binding returns here for Acceptance.",
+      "serves": [
+        "N08-R1",
+        "N08-R2",
+        "N08-R3",
+        "N08-R4",
+        "N08-M1",
+        "N08-M2",
+        "N08-M3"
+      ]
+    },
+    {
+      "id": "N08-W3",
+      "name": "Perform controlled observations",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted baseline and experimental plan",
+      "method": "Change only authorized experimental factors; collect values, repeated measurements, observer effects and interruptions.",
+      "result": "measurement dossier",
+      "verification": "Comparability/control checks and sample completeness.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Measurement-only binding returns before inference if so selected.",
+      "serves": [
+        "N08-R1",
+        "N08-R2",
+        "N08-R3",
+        "N08-R4",
+        "N08-M1",
+        "N08-M2",
+        "N08-M3"
+      ]
+    },
+    {
+      "id": "N08-W4",
+      "name": "Analyze values",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted samples and estimator",
+      "method": "Compute the declared statistics and supported contrasts; link draft claims to exact data and alternative explanations.",
+      "result": "draft profiling claims",
+      "verification": "Recompute statistics and examine assumptions.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No optimization code is produced.",
+      "serves": [
+        "N08-R1",
+        "N08-R2",
+        "N08-R3",
+        "N08-R4",
+        "N08-M1",
+        "N08-M2",
+        "N08-M3"
+      ]
+    },
+    {
+      "id": "N08-W5",
+      "name": "Confirm and reconcile",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "claim selectors and confirmation methods",
+      "method": "Obtain independent/repeated observations and mark confirmed/refuted/unresolved claims; update recommendations and limits consistently.",
+      "result": "confirmation record and final report",
+      "verification": "No unchanged positive conclusion after contrary evidence.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Uncertainty acceptance follows original DoD.",
+      "serves": [
+        "N08-R1",
+        "N08-R2",
+        "N08-R3",
+        "N08-R4",
+        "N08-M1",
+        "N08-M2",
+        "N08-M3"
+      ]
+    },
+    {
+      "id": "N08-W6",
+      "name": "Deliver measurement Result",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "raw data, analysis and methods",
+      "method": "Package reproducible data/commands, units, scope and final conclusions.",
+      "result": "profiling Result",
+      "verification": "All declared obligations and claims have traceable observations.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Return; no automatic optimization task.",
+      "serves": [
+        "N08-R1",
+        "N08-R2",
+        "N08-R3",
+        "N08-R4",
+        "N08-M1",
+        "N08-M2",
+        "N08-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N08-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Subject revision, workload and required metrics; Authorized read-only measurement tools and controlled environment; Comparison/uncertainty method and limits defined for this measurement task.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N08-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N08-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N08-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N08-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N08-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N08-EDOD1",
+        "condition": "Measurements retain raw data, units, repetitions and subject/workload/environment identity.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N08-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N08-EDOD2",
+        "condition": "Comparisons account for controlled variables, warm-up, observer effects and actual sampling uncertainty.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N08-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N08-EDOD3",
+        "condition": "Claims are supported by declared calculations and independent/repeated confirmation or are explicitly refuted/unresolved.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N08-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N08-EDOD4",
+        "condition": "Final recommendations agree with confirmation outcomes and remain proposals; missing capture is not measured performance.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N08-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "Baseline, experiment and report can be separate instances selected by a Goal to preserve just-in-time planning and accepted evidence boundaries.",
+  "source_ids": [
+    "POISE:profiling",
+    "SWEBOK"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "90e7885024aa875e7325e0ede25492e3eb5b1ae52d14825e1f63e357a5ef853b"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "5873d3ad6e263b0c37d7590fc7278175620c09fe2e3c603ae4aedb684db49745"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

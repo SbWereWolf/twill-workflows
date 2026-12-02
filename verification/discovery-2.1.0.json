@@ -1,0 +1,102 @@
+[
+  {
+    "name": "twill-change-environment",
+    "description": "Achieve an explicitly required environment/tool state through authorized changes. Use for the Task Goal 'environment_remediation'. Only perform the contracted outcome; do not add unrelated software development, release or deployment.",
+    "path": "discoverable-goals/twill-change-environment/SKILL.md"
+  },
+  {
+    "name": "twill-code-development",
+    "description": "Implement and integrate the assigned code change, deliver it at the designated target and notify the Customer. Use for Task Goal development; publication and deployment require explicit selection.",
+    "path": "discoverable-goals/twill-code-development/SKILL.md"
+  },
+  {
+    "name": "twill-deploy-release",
+    "description": "Apply an already accepted published release and verify intended use on the authorized target. Use for the Task Goal 'release_adoption'. Use the supplied release; do not redevelop or implicitly republish it.",
+    "path": "discoverable-goals/twill-deploy-release/SKILL.md"
+  },
+  {
+    "name": "twill-design-solution",
+    "description": "Produce a technical design/architecture/contract without production implementation. Use for the Task Goal 'design'. Produce and verify design decisions, not production code. Verify supplied desired/current facts instead of blindly trusting a design brief.",
+    "path": "discoverable-goals/twill-design-solution/SKILL.md"
+  },
+  {
+    "name": "twill-develop-tests",
+    "description": "Create a test/fixture package as the final deliverable without repairing production code. Use for the Task Goal 'test_development'. Only perform the contracted outcome; do not add unrelated software development, release or deployment.",
+    "path": "discoverable-goals/twill-develop-tests/SKILL.md"
+  },
+  {
+    "name": "twill-diagnose-environment",
+    "description": "Establish a supported cause of an environment/tooling failure without permanent repair. Use for the Task Goal 'environment_diagnostics'. Establish a cause or contracted uncertainty; do not permanently repair the environment.",
+    "path": "discoverable-goals/twill-diagnose-environment/SKILL.md"
+  },
+  {
+    "name": "twill-evaluate-technology",
+    "description": "Determine whether an identified third-party product/technology fits the specified use under stated criteria. Use for the Task Goal 'technology_evaluation'. Only perform the contracted outcome; do not add unrelated software development, release or deployment.",
+    "path": "discoverable-goals/twill-evaluate-technology/SKILL.md"
+  },
+  {
+    "name": "twill-integrate-results",
+    "description": "Combine accepted existing changes with the target and substantiate the actual integrated result, without new independent functionality. Use for the Task Goal 'integration'. Only perform the contracted outcome; do not add unrelated software development, release or deployment.",
+    "path": "discoverable-goals/twill-integrate-results/SKILL.md"
+  },
+  {
+    "name": "twill-maintain-software",
+    "description": "Perform the assigned corrective/adaptive maintenance change against known behavior and a defined compatibility objective. Use for the Task Goal 'software_maintenance'. Only perform the contracted outcome; do not add unrelated software development, release or deployment.",
+    "path": "discoverable-goals/twill-maintain-software/SKILL.md"
+  },
+  {
+    "name": "twill-migrate-data",
+    "description": "Move/transform the specified data population and prove the required integrity and cutover state. Use for the Task Goal 'data_migration'. Only perform the contracted outcome; do not add unrelated software development, release or deployment.",
+    "path": "discoverable-goals/twill-migrate-data/SKILL.md"
+  },
+  {
+    "name": "twill-profile-software",
+    "description": "Measure performance/resources and substantiate conclusions without persistent optimization. Use for the Task Goal 'profiling'. Measure and interpret; do not optimize. Unlike refactoring, no faster implementation is required.",
+    "path": "discoverable-goals/twill-profile-software/SKILL.md"
+  },
+  {
+    "name": "twill-research",
+    "description": "Answer a bounded analytical question without altering its subject. Use for the Task Goal 'analysis'. Only perform the contracted outcome; do not add unrelated software development, release or deployment.",
+    "path": "discoverable-goals/twill-research/SKILL.md"
+  },
+  {
+    "name": "twill-restore-service",
+    "description": "Restore the specified consumer-visible service state using existing incident authority. Use for the Task Goal 'service_restoration'. Restore service use; do not require a completed root-cause report before bounded authorized recovery.",
+    "path": "discoverable-goals/twill-restore-service/SKILL.md"
+  },
+  {
+    "name": "twill-retire-software",
+    "description": "End use of the identified software while satisfying required data, dependency and preservation obligations. Use for the Task Goal 'software_retirement'. Only perform the contracted outcome; do not add unrelated software development, release or deployment.",
+    "path": "discoverable-goals/twill-retire-software/SKILL.md"
+  },
+  {
+    "name": "twill-review-result",
+    "description": "Assess an identified external Result without repairing it; produce a warranted defect_discovery report. Use for the Task Goal 'review'. Find substantiated defects in the fixed scope; report, do not repair. Do not confuse subject review with Twill Inspection of its report.",
+    "path": "discoverable-goals/twill-review-result/SKILL.md"
+  },
+  {
+    "name": "twill-specify-sprint",
+    "description": "Publish a coherent Sprint of focused Task Contracts and a valid same-Sprint dependency graph. Use for the Task Goal 'sprint_planning'. Produce child contracts and a dependency graph, not detailed advance implementation of every stage.",
+    "path": "discoverable-goals/twill-specify-sprint/SKILL.md"
+  },
+  {
+    "name": "twill-specify-task",
+    "description": "Publish one complete future/revised Task Contract through the established task mechanism. Use for the Task Goal 'task_planning'. Produce one task contract and required publication, not a fictional Sprint or immediate execution.",
+    "path": "discoverable-goals/twill-specify-task/SKILL.md"
+  },
+  {
+    "name": "twill-understand-software",
+    "description": "Understand a bounded unfamiliar repository without changing it. Use for the Task Goal 'software_familiarization'. Improve verified understanding, not product behavior. TO-BE is the required knowledge; AS-IS includes known evidence and the current software.",
+    "path": "discoverable-goals/twill-understand-software/SKILL.md"
+  },
+  {
+    "name": "twill-verify-result",
+    "description": "Assess an identified external Result without repairing it; produce a warranted conformance report. Use for the Task Goal 'verification'. Return a conformance verdict, not a repaired product. Unlike review, criteria are specified.",
+    "path": "discoverable-goals/twill-verify-result/SKILL.md"
+  },
+  {
+    "name": "twill-write-documentation",
+    "description": "Create or update the requested document as the primary Task Result, including when no code changes occur. Use for the Task Goal 'documentation'. The document is the product even without code edits. No invented code-change prerequisite.",
+    "path": "discoverable-goals/twill-write-documentation/SKILL.md"
+  }
+]

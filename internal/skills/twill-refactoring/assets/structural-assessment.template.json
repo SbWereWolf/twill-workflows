@@ -1,0 +1,94 @@
+{
+  "record_status": "template",
+  "nature": "Subject payload fields, not new Twill entities or independent authority",
+  "baseline_ref": null,
+  "task_delta_ref": null,
+  "boundary": {
+    "included": [],
+    "excluded_with_reason": []
+  },
+  "dimensions": {
+    "responsibility_cohesion": {
+      "status": null,
+      "source_refs": [],
+      "observation": null,
+      "consequence_or_inapplicability": null
+    },
+    "coupling_direction": {
+      "status": null,
+      "source_refs": [],
+      "observation": null,
+      "consequence_or_inapplicability": null
+    },
+    "control_complexity": {
+      "status": null,
+      "source_refs": [],
+      "observation": null,
+      "consequence_or_inapplicability": null
+    },
+    "behavioral_duplication": {
+      "status": null,
+      "source_refs": [],
+      "observation": null,
+      "consequence_or_inapplicability": null
+    },
+    "change_locality": {
+      "status": null,
+      "source_refs": [],
+      "observation": null,
+      "consequence_or_inapplicability": null
+    },
+    "interface_encapsulation": {
+      "status": null,
+      "source_refs": [],
+      "observation": null,
+      "consequence_or_inapplicability": null
+    },
+    "computation_effects": {
+      "status": null,
+      "source_refs": [],
+      "observation": null,
+      "consequence_or_inapplicability": null
+    },
+    "testability_isolation": {
+      "status": null,
+      "source_refs": [],
+      "observation": null,
+      "consequence_or_inapplicability": null
+    },
+    "abstraction_cost": {
+      "status": null,
+      "source_refs": [],
+      "observation": null,
+      "consequence_or_inapplicability": null
+    }
+  },
+  "candidates": [],
+  "selected_hypothesis": null,
+  "preservation": {
+    "behavior_refs": [],
+    "original_expectation_refs": [],
+    "sufficiency_grounds": null,
+    "gaps": []
+  },
+  "decision": {
+    "outcome": null,
+    "grounds": null,
+    "reviewer_decision_ref": null
+  },
+  "attempt": {
+    "hypothesis_ref": null,
+    "changes": [],
+    "candidate_ref": null,
+    "count": 0
+  },
+  "comparison": {
+    "criterion_ref": null,
+    "whole_boundary_observations": [],
+    "tradeoffs": [],
+    "benefit": null,
+    "preservation": null
+  },
+  "effective_source_ref": null,
+  "restoration_evidence_refs": []
+}

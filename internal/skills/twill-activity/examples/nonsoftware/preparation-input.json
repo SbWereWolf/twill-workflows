@@ -1,0 +1,47 @@
+{
+  "fixture_kind": "synthetic_assignment_not_real_authorization",
+  "task_id": "CAT-001",
+  "activity_id": "CAT-SUMMARY",
+  "activity_type": "CatalogueSummary",
+  "phase": "Preparation",
+  "operation": "Work",
+  "role": "Executor",
+  "goal": "Produce a CSV that counts input catalogue rows by category. Preserve the supplied source.",
+  "scope": {
+    "included": [
+      "Plan creation of the count CSV from the one supplied input."
+    ],
+    "excluded": [
+      "Software development lifecycle",
+      "Changing item categories",
+      "Publishing or deploying the summary"
+    ]
+  },
+  "input_ref": {
+    "id": "INPUT1",
+    "revision": "e3cc9a2219e3e2b0a0e9b571908b8c8398a9333d982351e9f60eff7b087e4f0f",
+    "uri": "input-catalogue.csv",
+    "sha256": "e3cc9a2219e3e2b0a0e9b571908b8c8398a9333d982351e9f60eff7b087e4f0f"
+  },
+  "preparation_dor": [
+    {
+      "id": "P-DOR1",
+      "condition": "The input CSV and Goal are available."
+    }
+  ],
+  "preparation_dod": [
+    {
+      "id": "P-DOD1",
+      "condition": "Proposed ExecutionPlan specifies the result, Execution DoR/DoD, necessary steps, methods and SMARFit."
+    }
+  ],
+  "admission_ref": "FIXTURE-AD-P",
+  "assignment_ref": "FIXTURE-ASSIGN-P",
+  "findings_register_id": "FR-CAT",
+  "findings_window_history": [],
+  "host_capabilities": {
+    "read_inputs": true,
+    "record_events": false
+  },
+  "simulation_note": "Admission/assignment references are synthetic givens only. Do not report production registration."
+}

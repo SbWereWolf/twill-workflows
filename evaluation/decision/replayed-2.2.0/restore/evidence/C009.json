@@ -1,0 +1,17 @@
+{
+  "id": "C009",
+  "started_at": "2026-11-14T05:52:58.699596+00:00",
+  "duration_seconds": 0.002077631000247493,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/restore/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-restore\",\n  \"result\": [\n    {\n      \"kind\": \"service_report\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"376e6fce77d4226fe1dd607955facf3ae3138fd7352e2fdca2510a16f9d26fa5\",\n      \"actual_observation_ref\": \"evidence/C008.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"service\",\n      \"target\": \"http://127.0.0.1:41189/health\",\n      \"identity_matches\": true,\n      \"accessible\": true,\n      \"observation_refs\": [\n        \"evidence/C004.json\",\n        \"evidence/C005.json\",\n        \"evidence/C006.json\"\n      ],\n      \"expected_observation\": \"ok\\n\",\n      \"lifetime\": \"real local test server active during observations and transfer; intentionally stopped at fixture teardown\"\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

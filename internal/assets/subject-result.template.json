@@ -1,0 +1,22 @@
+{
+  "record_status": "template",
+  "note": "Optional subject payload index. Attach to the existing Twill Result.artifacts. It neither registers decisions nor replaces actual subject work. Populate the Result payload fields in the selected subject skill contract reference.",
+  "output_id": null,
+  "template_ref": {
+    "id": null,
+    "revision": "1.0.0",
+    "uri": null,
+    "sha256": null
+  },
+  "actual_result_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "input_refs": [],
+  "subject_payload": {},
+  "evidence_refs": [],
+  "reviewer_decision_ref": null,
+  "limitations": []
+}

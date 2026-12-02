@@ -1,0 +1,274 @@
+{
+  "record_status": "proposed",
+  "address": {
+    "task_id": "SUBTRACTION-001",
+    "activity_id": "A06",
+    "phase": "Preparation",
+    "operation": "Work",
+    "role": "Executor"
+  },
+  "plan_status": "proposed",
+  "preparation_contract_ref": {
+    "uri": "input://twill-sdlc-activities/A06",
+    "revision": "1.0.0"
+  },
+  "goal_ref": {
+    "id": "study/assignment.en.md",
+    "uri": "study/assignment.en.md",
+    "revision": "1ad037f35bb5916218f10ab8b4f82837a12c8f457c06dd355c0ec16a8b0ff695",
+    "sha256": "1ad037f35bb5916218f10ab8b4f82837a12c8f457c06dd355c0ec16a8b0ff695"
+  },
+  "scope": {
+    "included": [
+      "Assess one bounded improvement opportunity without inventing refactoring work"
+    ],
+    "excluded": [
+      "modify evaluated skills",
+      "implement a Twill host",
+      "unrelated product features"
+    ]
+  },
+  "applicable_requirement_refs": [],
+  "goal_condition_refs": [],
+  "execution_contract_revision": "A06-v1-proposed",
+  "expected_result": {
+    "description": "Assess one bounded improvement opportunity without inventing refactoring work",
+    "identity_method": "SHA-256 of files and Git commits where applicable"
+  },
+  "execution_dor": {
+    "criteria": [
+      {
+        "id": "A06-IN1",
+        "condition": "GREEN recorded on current source",
+        "method": "local observation + self-inspection"
+      },
+      {
+        "id": "A06-IN2",
+        "condition": "Unchanged source available for comparison",
+        "method": "local observation + self-inspection"
+      }
+    ],
+    "approved_empty_ref": null
+  },
+  "execution_dod": {
+    "criteria": [
+      {
+        "id": "A06-OUT1",
+        "condition": "Either justified improvement or supported unchanged result",
+        "method": "source/diff self-inspection"
+      },
+      {
+        "id": "A06-OUT2",
+        "condition": "Effective source revision explicit",
+        "method": "source-hash comparison"
+      },
+      {
+        "id": "A06-OUT3",
+        "condition": "No second improvement attempt or performance claim without evidence",
+        "method": "reused unchanged GREEN evidence"
+      },
+      {
+        "id": "A06-OUT4",
+        "condition": "Original behavior checks remain applicable",
+        "method": "reused unchanged GREEN evidence"
+      }
+    ],
+    "approved_empty_ref": null
+  },
+  "work_steps": [
+    {
+      "id": "A06-W1",
+      "input_refs": [
+        {
+          "id": "activities/A05/implementation.json",
+          "uri": "activities/A05/implementation.json",
+          "revision": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9",
+          "sha256": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9"
+        },
+        {
+          "id": "activities/A03/solution-design.json",
+          "uri": "activities/A03/solution-design.json",
+          "revision": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776",
+          "sha256": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776"
+        }
+      ],
+      "action": "Pin current GREEN source",
+      "result": "Observable artifact/state described in the current Result and evidence",
+      "verification_method_refs": [
+        "source/diff self-inspection",
+        "source-hash comparison",
+        "reused unchanged GREEN evidence"
+      ]
+    },
+    {
+      "id": "A06-W2",
+      "input_refs": [
+        {
+          "id": "activities/A05/implementation.json",
+          "uri": "activities/A05/implementation.json",
+          "revision": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9",
+          "sha256": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9"
+        },
+        {
+          "id": "activities/A03/solution-design.json",
+          "uri": "activities/A03/solution-design.json",
+          "revision": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776",
+          "sha256": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776"
+        }
+      ],
+      "action": "Assess duplication and reuse in touched numeric path",
+      "result": "Observable artifact/state described in the current Result and evidence",
+      "verification_method_refs": [
+        "source/diff self-inspection",
+        "source-hash comparison",
+        "reused unchanged GREEN evidence"
+      ]
+    },
+    {
+      "id": "A06-W3",
+      "input_refs": [
+        {
+          "id": "activities/A05/implementation.json",
+          "uri": "activities/A05/implementation.json",
+          "revision": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9",
+          "sha256": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9"
+        },
+        {
+          "id": "activities/A03/solution-design.json",
+          "uri": "activities/A03/solution-design.json",
+          "revision": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776",
+          "sha256": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776"
+        }
+      ],
+      "action": "Choose justified improvement or unchanged branch",
+      "result": "Observable artifact/state described in the current Result and evidence",
+      "verification_method_refs": [
+        "source/diff self-inspection",
+        "source-hash comparison",
+        "reused unchanged GREEN evidence"
+      ]
+    },
+    {
+      "id": "A06-W4",
+      "input_refs": [
+        {
+          "id": "activities/A05/implementation.json",
+          "uri": "activities/A05/implementation.json",
+          "revision": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9",
+          "sha256": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9"
+        },
+        {
+          "id": "activities/A03/solution-design.json",
+          "uri": "activities/A03/solution-design.json",
+          "revision": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776",
+          "sha256": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776"
+        }
+      ],
+      "action": "If unchanged, preserve source and recorded GREEN evidence",
+      "result": "Observable artifact/state described in the current Result and evidence",
+      "verification_method_refs": [
+        "source/diff self-inspection",
+        "source-hash comparison",
+        "reused unchanged GREEN evidence"
+      ]
+    },
+    {
+      "id": "A06-W5",
+      "input_refs": [
+        {
+          "id": "activities/A05/implementation.json",
+          "uri": "activities/A05/implementation.json",
+          "revision": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9",
+          "sha256": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9"
+        },
+        {
+          "id": "activities/A03/solution-design.json",
+          "uri": "activities/A03/solution-design.json",
+          "revision": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776",
+          "sha256": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776"
+        }
+      ],
+      "action": "Record any deferred ideas without executing them",
+      "result": "Observable artifact/state described in the current Result and evidence",
+      "verification_method_refs": [
+        "source/diff self-inspection",
+        "source-hash comparison",
+        "reused unchanged GREEN evidence"
+      ]
+    },
+    {
+      "id": "A06-W6",
+      "input_refs": [
+        {
+          "id": "activities/A05/implementation.json",
+          "uri": "activities/A05/implementation.json",
+          "revision": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9",
+          "sha256": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9"
+        },
+        {
+          "id": "activities/A03/solution-design.json",
+          "uri": "activities/A03/solution-design.json",
+          "revision": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776",
+          "sha256": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776"
+        }
+      ],
+      "action": "Self-inspect disposition and draft Handoff",
+      "result": "Observable artifact/state described in the current Result and evidence",
+      "verification_method_refs": [
+        "source/diff self-inspection",
+        "source-hash comparison",
+        "reused unchanged GREEN evidence"
+      ]
+    }
+  ],
+  "verification_methods": [
+    "source/diff self-inspection",
+    "source-hash comparison",
+    "reused unchanged GREEN evidence"
+  ],
+  "smar_fit": {
+    "specific": {
+      "grounds": "Assess one bounded improvement opportunity without inventing refactoring work"
+    },
+    "measurable": {
+      "grounds": "Listed output criteria and attributable evidence"
+    },
+    "achievable": {
+      "grounds": "Files, git, Python and local filesystem available; subject work permitted by experimental brief, Twill authority absent",
+      "conditions": [
+        "laboratory-only continuation"
+      ]
+    },
+    "relevant": {
+      "grounds": "Adds subtraction or verifies/publishes that same change, not broader calculator design"
+    }
+  },
+  "unresolved_conditions": [
+    "No actual Twill Admission, role assignment, freeze, registration or independent Reviewer"
+  ],
+  "deferred_proposal_refs": [],
+  "self_check_evidence_refs": [],
+  "reviewer_decision_ref": null,
+  "at": "2026-11-13T17:50:23.011916+00:00",
+  "experiment_mode": "assisted_laboratory_execution",
+  "formal_admission": false,
+  "formal_acceptance": false,
+  "independent_review": false,
+  "input_refs": [
+    {
+      "id": "activities/A05/implementation.json",
+      "uri": "activities/A05/implementation.json",
+      "revision": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9",
+      "sha256": "4f582cf5adc52bfff1736ba7288696e47e195303d06f31b2e1901ed046a732c9"
+    },
+    {
+      "id": "activities/A03/solution-design.json",
+      "uri": "activities/A03/solution-design.json",
+      "revision": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776",
+      "sha256": "c70ea10688e983d47455e9a9d860b8b3734fbe42f17e6cb1a70cb92220ea9776"
+    }
+  ],
+  "notes": [
+    "No quantitative improvement claim planned; 3% uncertainty protocol is inapplicable to a no-change outcome."
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "A05",
+  "name_ru": "Разработка решения до GREEN",
+  "name_en": "GREEN implementation",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A05-PDOR1",
+        "A05-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A05-PDOD1",
+        "A05-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A05-EDOR1",
+        "A05-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A05-EDOD1",
+        "A05-EDOD2",
+        "A05-EDOD3",
+        "A05-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A05-R1",
+    "A05-R2",
+    "A05-R3",
+    "A05-R4"
+  ],
+  "method_obligations": [
+    "A05-M1",
+    "A05-M2",
+    "A05-M3"
+  ],
+  "questions": [
+    "A05-Q1",
+    "A05-Q2",
+    "A05-Q3",
+    "A05-Q4",
+    "A05-Q5"
+  ],
+  "work_steps": [
+    "A05-W1",
+    "A05-W2",
+    "A05-W3",
+    "A05-W4",
+    "A05-W5",
+    "A05-W6"
+  ],
+  "verification_methods": [
+    "A05-V1",
+    "A05-V2",
+    "A05-V3",
+    "A05-V4"
+  ],
+  "output_id": "A05-O1",
+  "unchanged_branch_permitted": false,
+  "skill": "twill-green-implementation",
+  "version": "1.1.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A05",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "a3a671fe800cc7e567ca1b6044544a8253c1360c5cc9fc06f937e6dacae97ff6"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "8b319218e20af66cb2e94b6abbbc6bd842537868e53f8ba901f19bc1a5a048ab"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/05-green-implementation.en.md",
+  "source_template_sha256": "6151095bcd470102c86b386dbc4efce2847ebdaf64652d95e68851f83eaf590c",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

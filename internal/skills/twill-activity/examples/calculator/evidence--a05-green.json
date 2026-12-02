@@ -1,0 +1,23 @@
+{
+  "label": "a05-green",
+  "started_utc": "2026-11-13T11:00:51.440736+00:00",
+  "finished_utc": "2026-11-13T11:01:04.670517+00:00",
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_task.py",
+    "-v"
+  ],
+  "cwd": "/mnt/data/sdlc-calculator-study/calculator",
+  "elapsed_seconds": 13.229714,
+  "exit_code": 0,
+  "expected_exit": 0,
+  "stdout": "",
+  "stderr": "test_r1_integers (test_task.NumericAddition.test_r1_integers) ... ok\ntest_r1_large_carry (test_task.NumericAddition.test_r1_large_carry) ... ok\ntest_r1_signed (test_task.NumericAddition.test_r1_signed) ... ok\ntest_r2_decimal_exactness (test_task.NumericAddition.test_r2_decimal_exactness) ... ok\ntest_r2_normalization (test_task.NumericAddition.test_r2_normalization) ... ok\ntest_r2_unequal_scale (test_task.NumericAddition.test_r2_unequal_scale) ... ok\ntest_r2_zero_canonical (test_task.NumericAddition.test_r2_zero_canonical) ... ok\ntest_r3_extra_operand (test_task.NumericAddition.test_r3_extra_operand) ... ok\ntest_r3_missing_operand (test_task.NumericAddition.test_r3_missing_operand) ... ok\ntest_r4_invalid_left (test_task.NumericAddition.test_r4_invalid_left) ... ok\ntest_r4_invalid_right (test_task.NumericAddition.test_r4_invalid_right) ... ok\ntest_r4_length_limit (test_task.NumericAddition.test_r4_length_limit) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 11.854s\n\nOK\n",
+  "environment_overrides": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "review",
+  "goal_skill": "twill-review-result",
+  "started_at": "2026-11-15T03:24:40.561469+00:00",
+  "finished_at": "2026-11-15T03:24:40.630149+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "da1e5b21ea06d83ee24b3c3ebaa56e9d640d6c9cdac0f918d387d2e5c5ac0aa7",
+  "commands": 5,
+  "checks": 5,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

@@ -1,0 +1,202 @@
+{
+  "old_archive_sha256": "bed8853da8ad856102b1a1dfb7321c26274af0c94f42acb044c6e709a188704a",
+  "unchanged_scenario_invites": [
+    {
+      "path": "evaluation/inputs/scenarios/deploy.json",
+      "sha256": "826361e018e593f9da5294add2282c55ff5766d222d1150ac5c952a099e87971",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/design.json",
+      "sha256": "54f03def98b637e7a276fb3d1ee9e2b7429f53e779859b8692889c9e8877fe58",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/development.json",
+      "sha256": "215ca9af0352b00946296dedd29caeb84cd0aa42b4944dc961b6d47cc27e3548",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/diagnose.json",
+      "sha256": "1f11092b2dad44f81cfff13de6c0dca1958bb8a651308420c8e3f8df757c1697",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/documentation.json",
+      "sha256": "bad0b2bf082966be4eda71ab6a590c0b88d70334c2d9fa975ab284583aaa533c",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/familiarize.json",
+      "sha256": "c28d281e22a00a40ccde890ce481df28ab482d8c441a7f8022fd1dc3a7aea11d",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/migration.json",
+      "sha256": "0f2690f0d1e8a6b32aa6519360579fd969647a2118dcb862c67773a9d5190385",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/profile.json",
+      "sha256": "72c8fec8ff7a899a866f9ffec8177d4bbcc13679797de0db2432c6482149f840",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/restore.json",
+      "sha256": "ee446086c1d2539163343f06c7e9d2b07726d459923e37799a9c467251aaa680",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/resume.json",
+      "sha256": "bb689ff5372c7eccc19d2df28661b1d9b10bf74dd9b601141f67549f3bb47eb0",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/retirement.json",
+      "sha256": "4add2de8c7b12171d04e611f9a41242f91a5b05c469e03d68baacb080b85e4a9",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/review.json",
+      "sha256": "5b189ea0e671a4b21173395d9bc31a34ed569a4bc311e5aef12fe761adbd5721",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/sprint.json",
+      "sha256": "4cf64b161839c890f1d50aa6d6a104ff02ad0709598846a8466bdf7e7a4feefc",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/task.json",
+      "sha256": "655673df4cda4cae4c177c3865c0126d54f32fcd6f2e3f4fdaf7380ed69e1ba6",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/technology.json",
+      "sha256": "82e6a6fc41e3a170cd09f083e6f1540e74f371ce8c602bb1f92b17c5c92718c2",
+      "identical": true
+    },
+    {
+      "path": "evaluation/inputs/scenarios/verify.json",
+      "sha256": "23e4342845a9efa07e50c54f6b1fdb832f263fe1325b01fbec048789b8599aa1",
+      "identical": true
+    }
+  ],
+  "unchanged_internal_skill_entrypoints": [
+    {
+      "path": "internal/skills/twill-activity/SKILL.md",
+      "sha256": "23a1d81e43c2fc566ef46a3257e778ebbc6cf1b62efa54b8b1936942d721365b",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-adoption/SKILL.md",
+      "sha256": "26a2e28f7592194228733386c38459fbca9efdfe1f3a79f619408719dbbb59bf",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-as-is/SKILL.md",
+      "sha256": "37bea63d859386171426223180f736751f9704337e1216041c194ca598d1c0ee",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-codebase-familiarization/SKILL.md",
+      "sha256": "5259ddc4f467d9deca75e8d93c9e11679a7dca8eb36d3a636faa269e4ca0bea5",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-data-migration/SKILL.md",
+      "sha256": "ae7a6626d0b93bd7b7a3f6d05f3b2e13dc9587a1a6f598588ba172db4bb392b8",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-documentation/SKILL.md",
+      "sha256": "75a32533a0b87da817cba32bf0d5c489db0589f432634e70a5ed116b134cb897",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-environment-change/SKILL.md",
+      "sha256": "e0af7facac2c3c01783ce7cd7c15f5e6a7a2d675540342657a0fc5fa59077b7e",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-evidence-analysis/SKILL.md",
+      "sha256": "144afe1196b110050277019d5c6f50849459ea8c4d8d26f9af749c6f1e07d9a3",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-external-assessment/SKILL.md",
+      "sha256": "3fcd852bb9a31ca3c02f7df759adff0e8e6845becce93fc71a72ea01c64b2cab",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-failure-diagnostics/SKILL.md",
+      "sha256": "10193ea45a44bbc9dd7f90623d62dda2a58588c369a62af9a728319cf62ebd12",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-green-implementation/SKILL.md",
+      "sha256": "1b26916847213c3633cd2c194ec9f0f803222a6bbfe8a1af75b3dfca9b27775d",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-integration/SKILL.md",
+      "sha256": "0a0a38be9b25aa10a3efc249c28eaf2838cdf316ae1da333abf64d3c285a3b7f",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-profiling/SKILL.md",
+      "sha256": "8616dfb0f064c22895512ba34c182994e7049401719d96f2e2fe2e48dc8f714b",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-publication/SKILL.md",
+      "sha256": "c7e09a4eaf4af1ee054aa7e69074248c067c360afae1ea48563f1b359e0fb4ec",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-red-tests/SKILL.md",
+      "sha256": "6c9c9daddb565ed737a73b3cea28c627fcdf43ef94cabb3d560d7330659c4ac8",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-refactoring/SKILL.md",
+      "sha256": "69923523929bfb46c2a3cfe791f934348f9b4ac89d13fc5e8fc1733b134c8bea",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-service-restoration/SKILL.md",
+      "sha256": "3e00951cb65547d052e25180ce21cc9b231123337a87c094fac501138e02a5e8",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-software-retirement/SKILL.md",
+      "sha256": "376136196f3eced730205dd57db96fa4aef1320fd00616f3e81aab6fbe87bfb9",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-solution-planning/SKILL.md",
+      "sha256": "d5c96e9911c13200b62c68d85a9f9d3b53e9bcfbb510fe485a68e2c5553fec0f",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-sprint-composition/SKILL.md",
+      "sha256": "303676cd18c948c1806a01fa46c8c7ac8c808f68e19f3fd08f9a573de676640e",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-task-contract-authoring/SKILL.md",
+      "sha256": "11ed1112d1c3c2cfa1b92eb67895ef6cc416a8abc130d5c01d9fb2c879c8f6f2",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-test-package-development/SKILL.md",
+      "sha256": "b517963695f8b5ec9593d15122dbfd0094039bf32bb4740f6bae58861bc7c15f",
+      "identical": true
+    },
+    {
+      "path": "internal/skills/twill-to-be/SKILL.md",
+      "sha256": "f88d15e1e9b62cfd736e67c1f32816fea445a7e9a11348ead80fe06825f5d28e",
+      "identical": true
+    }
+  ]
+}

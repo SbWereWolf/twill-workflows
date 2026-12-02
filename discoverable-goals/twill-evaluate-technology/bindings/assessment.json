@@ -1,0 +1,41 @@
+{
+  "kind": "Goal-local ActivityTemplate binding; record convention, not a Twill entity/API",
+  "version": "2.0.0",
+  "goal_id": "technology_evaluation",
+  "node_id": "assessment",
+  "activity_goal": "Evaluate criterion coverage on the fixed candidate",
+  "base_subject": {
+    "ref": "../../../internal/skills/twill-external-assessment/subject.json",
+    "sha256": "7e744506e5e735cd1e7345607d15a9cac7c273ade0756ff48730d619d1781086"
+  },
+  "execution_scope": {
+    "steps": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "result": "External assessment report containing criterion verdicts or reproducible subject defects, scope coverage, independence facts and evidence."
+  },
+  "required_input_bindings": {
+    "use_criteria": "use_criteria",
+    "candidate": "candidate",
+    "technology_dossier": "technology_dossier"
+  },
+  "output_bindings": [
+    "suitability_report"
+  ],
+  "goal_rules_ref": "../binding.en.md",
+  "four_gates": {
+    "Preparation.DoR": "Verified understanding for the selected question/result boundary, relevant inputs, roles and task mechanism; no requirement to already own the future result.",
+    "Preparation.DoD": "SMAR immediate plan and concrete execution gates/methods for exactly the selected subject Result, with Reviewer decision.",
+    "Execution.DoR": "Accepted preparation, actual applicable input/evidence revisions and permissions; every relied-on factual premise independently verified or reused from verified Task material.",
+    "Execution.DoD": "External assessment report containing criterion verdicts or reproducible subject defects, scope coverage, independence facts and evidence. Evidence supports the selected original criteria and Goal; Twill acceptance and no outstanding mandatory Findings are required."
+  },
+  "policy_precedence": "Latest Customer assignment and explicit Goal binding define subject requirements; inherited method assumptions are not route obligations. Twill rules, current authority and frozen active Contracts remain unchanged.",
+  "twill_invariants_overrides": [],
+  "requires_any": [],
+  "when": "required",
+  "understanding_policy_ref": "../../../language/policies/UNDERSTANDING.en.md"
+}

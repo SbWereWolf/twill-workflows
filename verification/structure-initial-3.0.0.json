@@ -1,0 +1,20 @@
+{
+  "kind": "structural/source/declared-dependency checks; not AI or installed-host execution",
+  "counts": {
+    "discoverable_goals": 20,
+    "all_skills": 43,
+    "internal_skills": 23,
+    "goals": 20,
+    "original_files_checked": 76,
+    "new_subjects": 12,
+    "new_subject_worksteps": 68,
+    "mapped_poise_nodes": 143,
+    "poise_goals": 13,
+    "local_links": 945
+  },
+  "errors": [
+    "MIGRATION.ru.md: missing provenance/change-manifest-3.0.0.json",
+    "language/SOURCE-PRECEDENCE.en.md: missing ../provenance/change-manifest-3.0.0.json"
+  ],
+  "passed": false
+}

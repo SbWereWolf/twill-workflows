@@ -1,0 +1,672 @@
+{
+  "baseline_archive": "cal-workflows-2.2.0.zip",
+  "baseline_sha256": "732d63ba717f14f336ce2c357fd9a5f241aea686f635f013bfeef2a7dbba529d",
+  "excluded_generated_files": [
+    "SHA256SUMS",
+    "changes/refactoring-2.3.0.json",
+    "changes/refactoring-2.3.0.patch"
+  ],
+  "note": "All other actual added/modified/removed files. Changes to this manifest, its patch and full SHA256SUMS are not self-hashed here. SHA256SUMS covers both change artifacts.",
+  "changes": [
+    {
+      "path": "MIGRATION-2.2.0.historical.ru.md",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "de7e3a391ade4ec282cb7a168b1dab871e4222e43e80850623d7b1ac26598e83"
+    },
+    {
+      "path": "MIGRATION.ru.md",
+      "change": "modified",
+      "before_sha256": "de7e3a391ade4ec282cb7a168b1dab871e4222e43e80850623d7b1ac26598e83",
+      "after_sha256": "eee8ae69c9e6a73578f0982706dfb4ac920d8ec080ad28b378b14bbcd692bb02"
+    },
+    {
+      "path": "README.ru.md",
+      "change": "modified",
+      "before_sha256": "335a29115a95dfec99665def3d027fb6c84c2d6be61e56aab0e666decc71a493",
+      "after_sha256": "30f9e6c71ede1400d1a696ef9ade9f229a91feb58cb3849255859a42607cfc44"
+    },
+    {
+      "path": "TRACEABILITY.ru.md",
+      "change": "modified",
+      "before_sha256": "83c2b59be1a437a1f1807d49a047f4b6c7dea08d3e93174b4718b16860c2d428",
+      "after_sha256": "4d830eb0c4ea19fb6596f9b61c2c3493f9a5039fadd3ded2fc82b2c3ff1b5af3"
+    },
+    {
+      "path": "catalogue/subjects.json",
+      "change": "modified",
+      "before_sha256": "747dc500b466d0e3eb821145e1d203020c75385a2394b67d679a19964ec58561",
+      "after_sha256": "b34fb4ff3674d95b8f5867132019a8f73d6a3ff7d6d28019ddde3f07b1569edd"
+    },
+    {
+      "path": "changes/SOURCE-DIAGNOSIS.ru.md",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "836eddc1bc108e4d76f3337618987d09bd4edc41e56c699434e55a170dc1e127"
+    },
+    {
+      "path": "verification/decision-audit-history.ru.md",
+      "change": "modified",
+      "before_sha256": "be82e268cd7fd8e8e74ae80677330e97619aaa90f1eb0394deb486e8b9c79031",
+      "after_sha256": "2e7c0e8960374356c8c8346ac685b68e03fae56b516e6eda88cb15a7a9086460"
+    },
+    {
+      "path": "language/decisions/INDEX.en.md",
+      "change": "modified",
+      "before_sha256": "66a0c599f66e58e86c104902b76746c1309c5ff848098e256f694d724bc67816",
+      "after_sha256": "9be4580b614496744179dcd36b6426be3943c66baa150e2ace43a09feb8ae167"
+    },
+    {
+      "path": "language/decisions/action-types.json",
+      "change": "modified",
+      "before_sha256": "103e3daea4c58a8d57706007611163455831c99df3ee93ec73d479a94871df1b",
+      "after_sha256": "40d944ba9b7bfa8740b83aa39f0ba25e67cf422282327b92fa158a628bcba0af"
+    },
+    {
+      "path": "catalogue/decision-coverage.json",
+      "change": "modified",
+      "before_sha256": "be1fed3f700621acb7bd40d93aa78413f92b364402f5598cb299c21a0bd715eb",
+      "after_sha256": "d8cfa12710a20ccf7f2174fb4951edb4ef9fa80a57d48eefd4cda2f4b00695da"
+    },
+    {
+      "path": "language/decisions/decision-classes.json",
+      "change": "modified",
+      "before_sha256": "16b45624fc32de998ca7ddd272a4298296bf9903c7ec11a683df6a08ba62dec4",
+      "after_sha256": "c9587ec8bc96aa054168a7cfe872aed0864e802da2a8f2b76481dcb7afd03002"
+    },
+    {
+      "path": "discoverable-goals/cal-code-development/binding.en.md",
+      "change": "modified",
+      "before_sha256": "00693d20131683bb1f0106cb1ef2f2040a7d46cc59e6525836037e4ab213eaf7",
+      "after_sha256": "5bc179dae590b10eebbdbfe49d389ce486406209e8797c62d7801dad933c9170"
+    },
+    {
+      "path": "discoverable-goals/cal-code-development/bindings/A06.json",
+      "change": "modified",
+      "before_sha256": "a2a3180abe7bdd33c3663a4d8f7d26ecc6239836d8d45a69425a0871dd8d8e37",
+      "after_sha256": "7548f445bd05d688d8ddbaa1de045b8ccb6f11fa666d8722922e561d358d1945"
+    },
+    {
+      "path": "discoverable-goals/cal-code-development/workflow.json",
+      "change": "modified",
+      "before_sha256": "b3b0a1abc301799fec4d4a1b4867dc87f0b33843e49a0c4ecff8d2ec07ec4974",
+      "after_sha256": "e72ada0d0198161eeef815469c6d3e6bf6d654e79d56be66607523aef06d2602"
+    },
+    {
+      "path": "evaluation/decision/answers.json",
+      "change": "modified",
+      "before_sha256": "d014451fed13e8cf0984fee8b0c93f0ae46b651ea585be5e597ee5c97bd31500",
+      "after_sha256": "c4b981eb68902a108a1ed0b3b8e3b6c4bffcdead77bcf2f12bb5d7229cc6710c"
+    },
+    {
+      "path": "evaluation/decision/cases.json",
+      "change": "modified",
+      "before_sha256": "64195ee7f76c8e16f1907aafc5f29dc154369e55542b18341d931933a87005f9",
+      "after_sha256": "31ab69605712e9b6d40cfad72cbc8309c88f6d77282e9d5222673056be1cdbcd"
+    },
+    {
+      "path": "evaluation/decision/expected-outcomes.json",
+      "change": "modified",
+      "before_sha256": "dce217d8dc2455907d5117eb21b698e72fc02512448cfef1211bc033b8042261",
+      "after_sha256": "7357e39cec31f30c77504a58eaef6f535808ee57160894e557cdbd6199890c44"
+    },
+    {
+      "path": "evaluation/refactoring/ASSESSMENTS.ru.md",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "531f670bced500a1836ebf2232905bd838f7c81d59a9250c9ea6ff5af31af9d2"
+    },
+    {
+      "path": "evaluation/refactoring/README.ru.md",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "20d8c95176b9996df2f2fb48e5e48283023523dd9a84c0d6c0ce0a3652f856c8"
+    },
+    {
+      "path": "evaluation/refactoring/baseline-2.2.0/decision/action-types.json.txt",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "103e3daea4c58a8d57706007611163455831c99df3ee93ec73d479a94871df1b"
+    },
+    {
+      "path": "evaluation/refactoring/baseline-2.2.0/decision/decision-classes.json.txt",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "16b45624fc32de998ca7ddd272a4298296bf9903c7ec11a683df6a08ba62dec4"
+    },
+    {
+      "path": "evaluation/refactoring/baseline-2.2.0/internal/skills/cal-refactoring/SKILL.md.txt",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "dd7e8cca9a6ce08c5c672c543606a3417553539f1181f7092405b301eba8b0c8"
+    },
+    {
+      "path": "evaluation/refactoring/baseline-2.2.0/internal/skills/cal-refactoring/references/contract.en.md.txt",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "2a19ca49d1684a8cf58106da8442bd5df1eff7e151551b1de7d4b8ed663a85a9"
+    },
+    {
+      "path": "evaluation/refactoring/baseline-2.2.0/tools/check_decision_cases.py.txt",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "8b76ec767eda8cbd5860c267327b3bc64edc91af9302e8439e8c22bbc18d4abd"
+    },
+    {
+      "path": "evaluation/refactoring/baseline-identity.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "c8b9a138f9f661b4903cd08d3eea09cb2db31cd95e999d83d0d44cc37e068cae"
+    },
+    {
+      "path": "evaluation/refactoring/cases.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "3aac8749aab513392b6bbe641a320bcd8d74d0474ecda62d755a462d3aeec776"
+    },
+    {
+      "path": "evaluation/refactoring/declared-records.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "f5749a21794823526c518d2598489c817fa25f66be7594f8bc67d96e5b3914d2"
+    },
+    {
+      "path": "evaluation/refactoring/diffs/A-monolith.patch",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "ff4bd87a9c4bd2426a85040679d4b69af0ab0ea46615438e533dd39312cc9bd7"
+    },
+    {
+      "path": "evaluation/refactoring/diffs/B-coupling.patch",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "dddefc55442f48ccb481d17ee4f9a32aedc85aa2cabc95e8927b03e2781b4ce9"
+    },
+    {
+      "path": "evaluation/refactoring/diffs/C-duplication.patch",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "61da950b1cc617d619b36375f29002e7430b9a32b143fc4dfc16db3bc5cecc6e"
+    },
+    {
+      "path": "evaluation/refactoring/diffs/D-cohesive.patch",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "13b17be82af47073dabde2b2b00bf47a7d0d1ba408d0234de6afa20168afc4e8"
+    },
+    {
+      "path": "evaluation/refactoring/diffs/E-false-improvement.patch",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "c924fdfdee879bd7f9bdf683c090ef62a9bb1234dffb0326d5f86f5d9f190ee4"
+    },
+    {
+      "path": "evaluation/refactoring/diffs/F-broken-preservation.patch",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "766c9d2f7564cca84f1f666874402314723c2549a27115fb19b70aed04814b19"
+    },
+    {
+      "path": "evaluation/refactoring/diffs/H-real-calculator.patch",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "4aa723a73daf7b5d9e9240242e7e4c5b53f9164bca12edf1ba3d86c16dd8502e"
+    },
+    {
+      "path": "evaluation/refactoring/executed/mutations.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "039b2b9aa0c7170e37d4f9d424c6b92c5fcdd06af76cfc96cdde3818e81cca41"
+    },
+    {
+      "path": "evaluation/refactoring/executed/policy-comparison.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "acab471158aec387d896f305105ae3dc8c370e887dfc00f2f7c3af336e5e6a71"
+    },
+    {
+      "path": "evaluation/refactoring/executed/results.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "d476952b70b4e49361fce8b6a6bc0fda9f75fbc4b58eb58f43c66a93f030a528"
+    },
+    {
+      "path": "evaluation/refactoring/fixture-identity.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "a8c8f3ac10c1434cdc0f4512ca6571961e9284fac067bdd9489e5d35171bc392"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/A-monolith/after/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "95c77120733b8e0d4573411ad4f06f0e012c87d9290b51f57907cb8f6fca4a82"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/A-monolith/before/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "d49db2b59d7ce6dbfacfb901d0cb3a0f4961e6dd8b6698975a5667c981a9d292"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/B-coupling/after/api.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "248c2c062c78ab22e1b538753f95667b6627ef08fb276b7f0afd984af95a0699"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/B-coupling/after/domain.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "896f72fce0a71e402d3698071745fefee17fd5aea7890583d69b161378cfc422"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/B-coupling/after/store.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "2b8ebc0b93a59f0ff092b48a9e20d50dcf6eec4da3fc2ef022accfe04e2f81c8"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/B-coupling/before/api.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "1b37ec2651f07a421b632f141de7319abd85d2873cab136220695c345a6dab22"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/B-coupling/before/domain.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "7d6db3f7f9e0eca704ced410e514797aa7f79cf8265b2b7c033b5a4f64d194a3"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/B-coupling/before/store.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "ee6ff3f947547ee6fd575eadb4345146d66c40c93105442c86c58c426ee06e45"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/C-duplication/after/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "3ced775efdd85165e85d9ab93b0ee951d9dce053ddabc51ceee688f681c23ca1"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/C-duplication/before/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "3bc7879d4b85679669e5d4c04d40b8365682dfc573e9e782dc70702033b58b82"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/D-cohesive/after/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "1647387d1217adbed1517797c624f693f550f282b3b3f34340820998bcbd34db"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/D-cohesive/before/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "1647387d1217adbed1517797c624f693f550f282b3b3f34340820998bcbd34db"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/E-false-improvement/after/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "df94d0a712fc0e3a258303ff62e42081c2d286d9035656c72421096e92f3f383"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/E-false-improvement/before/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "1647387d1217adbed1517797c624f693f550f282b3b3f34340820998bcbd34db"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/F-broken-preservation/after/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "b46c16edbc5ab5796bde5f21b5f19e69262ff4135d8fd7cbdc460c79f117016c"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/F-broken-preservation/before/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "d49db2b59d7ce6dbfacfb901d0cb3a0f4961e6dd8b6698975a5667c981a9d292"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/G-missing-preservation/before/program.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "d49db2b59d7ce6dbfacfb901d0cb3a0f4961e6dd8b6698975a5667c981a9d292"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/after/calc.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "aa7bd7a134059cf8cce645d652a580fd3b31df06af51c543da0ededf46adf760"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/after/tests/subtraction_oracle.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "d84b030dd1b89b6b59d85d011e580552f8b961c1a5948b0a43e895d469faadb7"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/after/tests/support.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "0b3cdbee88e69521f09bea706736571b6c9f04dd9a386475d0b057107fd31b61"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/after/tests/test_regression.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "94a8f0de2343f82d3e93b0f643cc3827fddfeb6937f355dc2f6e73d1568e85f6"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/after/tests/test_release_candidate.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "5db1324093a4e42ff03fa59c4b985ed95aa72fc0fb052745e498bfaf8412e5a4"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/after/tests/test_subtraction.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "7cea8ced5e90d643547f1b75c512211dc3f74998763b37bbfa26152234f86678"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/after/tests/test_task.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "ed2adf4757b8abf23d25d1c32ff0479ad51f1366704599ce76d454e10cfec29a"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/before/calc.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "20e2fe812815a4c63d0f91e0a1b7d7f19a74dfaffd06a750eacf1cffe593d330"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/before/tests/subtraction_oracle.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "d84b030dd1b89b6b59d85d011e580552f8b961c1a5948b0a43e895d469faadb7"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/before/tests/support.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "0b3cdbee88e69521f09bea706736571b6c9f04dd9a386475d0b057107fd31b61"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/before/tests/test_regression.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "94a8f0de2343f82d3e93b0f643cc3827fddfeb6937f355dc2f6e73d1568e85f6"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/before/tests/test_release_candidate.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "5db1324093a4e42ff03fa59c4b985ed95aa72fc0fb052745e498bfaf8412e5a4"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/before/tests/test_subtraction.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "7cea8ced5e90d643547f1b75c512211dc3f74998763b37bbfa26152234f86678"
+    },
+    {
+      "path": "evaluation/refactoring/fixtures/H-real-calculator/before/tests/test_task.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "ed2adf4757b8abf23d25d1c32ff0479ad51f1366704599ce76d454e10cfec29a"
+    },
+    {
+      "path": "evaluation/refactoring/historical/execution-result.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "6a2cff9255786bdff1d3fb71baf098798d8623c5e71c8bccaf423db285be3ec4"
+    },
+    {
+      "path": "evaluation/refactoring/historical/execution-self-inspection.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "b6c42b9d84f6f6caa62e9b7d8c63614948207a52682e26939da5fe8de49b87c9"
+    },
+    {
+      "path": "evaluation/refactoring/historical/findings-observation.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "e52c9a37f0cb9ec8f43453c2a8f42c2a364608b82ed52ad7e635a9c6283435b2"
+    },
+    {
+      "path": "evaluation/refactoring/historical/handoff-proposed.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "407ab7f6e41dc3b74a6a4b7f599ab0f0a9533ad36b4a1299c3b83660bb7bfc3d"
+    },
+    {
+      "path": "evaluation/refactoring/historical/improvement-assessment.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "0a58226a4187f6bafbd660e83f5218de873e87d6f5d3754d1c26687a4d2c39d5"
+    },
+    {
+      "path": "evaluation/refactoring/historical/preparation-plan.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "ebac7b0ae1c4f0396e7968775c7c949ef8831845ec0059d3b38f8f345ff4a71a"
+    },
+    {
+      "path": "evaluation/refactoring/historical/preparation-self-inspection.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "c8b6d9843d5af26ecfdfd79cf90c2bdfc4a37afee7ec21e3313c632ac2c17aee"
+    },
+    {
+      "path": "evaluation/refactoring/historical/question-answer-correction.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "1cf0b8fb360e775616b7f66dd9fa553ef8ec522d21c16d9e99b4e82352a18a35"
+    },
+    {
+      "path": "evaluation/refactoring/historical/source-identity.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "e1efbf5e3b9ac1a0e1d9c96d99e16b96091b618d81b8fbfba3a9c99c429fb62d"
+    },
+    {
+      "path": "evaluation/refactoring/policy-comparison-cases.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "2495792818c08f7a9e4cf6cf12a4f22175a7a1fddaec7147648142ab6a56b419"
+    },
+    {
+      "path": "internal/skills/cal-refactoring/SKILL.md",
+      "change": "modified",
+      "before_sha256": "dd7e8cca9a6ce08c5c672c543606a3417553539f1181f7092405b301eba8b0c8",
+      "after_sha256": "e5e9cf8d15aa988a90faa23ffe35386d7906ed2b6b3dd56a0ad19ad2d80f98b2"
+    },
+    {
+      "path": "internal/skills/cal-refactoring/assets/structural-assessment.template.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "7bbbaf4cb6a7f213d426778cf6d4537f97a887b2ffa68e0926bd1654f52d8acb"
+    },
+    {
+      "path": "internal/skills/cal-refactoring/references/assessment.en.md",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "f45af949011576847c29d2151562b11e18fbad132f5d11667045657f425e30f2"
+    },
+    {
+      "path": "internal/skills/cal-refactoring/references/contract.en.md",
+      "change": "modified",
+      "before_sha256": "2a19ca49d1684a8cf58106da8442bd5df1eff7e151551b1de7d4b8ed663a85a9",
+      "after_sha256": "c63e69630a25696852c410edfbd0fe69fd2565efe737395d3a4a1e4d7ba9df59"
+    },
+    {
+      "path": "internal/skills/cal-refactoring/references/examples.en.md",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "9738e459b17a8a6edf1b90f16f23af82f50cc44ea2b33445a64ecbd3749f3a55"
+    },
+    {
+      "path": "internal/skills/cal-refactoring/subject.json",
+      "change": "modified",
+      "before_sha256": "a8da1279e98a10714e234ca6550d1debfbd8c419e1ce9f9923a305b3bd4ad25c",
+      "after_sha256": "94002b995676632f8ac33caf6b62b27033c377309e3640db7b8f6a150a76a809"
+    },
+    {
+      "path": "provenance/preserved-files.json",
+      "change": "modified",
+      "before_sha256": "046b2a3efaba726e2f324f350d742090e2c462cf23fef3e9cb958e1a1b399139",
+      "after_sha256": "35b2003657edbd3b2a49719d821b0bd7b40375e7356bd58e923921ff67651f66"
+    },
+    {
+      "path": "tools/check_decision_cases.py",
+      "change": "modified",
+      "before_sha256": "8b76ec767eda8cbd5860c267327b3bc64edc91af9302e8439e8c22bbc18d4abd",
+      "after_sha256": "a8647fa9776206515bcfeaf4a1001a43ff84d43050ff394d64d443fccaf9b26d"
+    },
+    {
+      "path": "tools/compare_refactoring_policy.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "301c5ec12851c64f809d52223542501d5a74075a8c3ff273d9da4442946e909d"
+    },
+    {
+      "path": "tools/decision_audit.py",
+      "change": "modified",
+      "before_sha256": "73223e893563775a041665e00a19eb39f2cf3e7532232a4ea03c299a2eda3b35",
+      "after_sha256": "56f2a9b260ff0abf196f13a2e583ca85a55b281a8b7f3f05724d3c8cb9aad3b2"
+    },
+    {
+      "path": "tools/mutate_refactoring_guards.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "aa57f605fe706b01383fe6fd95ac604a98c1e277ba0411cee5153f432c0f399d"
+    },
+    {
+      "path": "tools/package_check.py",
+      "change": "modified",
+      "before_sha256": "ddd03ad28e5370d1bf11c11d005be72669a1c40ee4d9877258c633ee04e61620",
+      "after_sha256": "008e49042a2e71852d51d522c1d80e96a3d11db4587eb697b41b362ebf316ea1"
+    },
+    {
+      "path": "tools/refactoring_checks.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "55d2328b9006b130ea312f49be1267c03a27746b2deede3ea79e7bacf11e0dbc"
+    },
+    {
+      "path": "tools/run_refactoring_cases.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "67d181c66e671ac4ffbb9ad2b34dc9e8faa6aa187af1153bd05eeb441276678b"
+    },
+    {
+      "path": "verification/REPORT-2.2.0.historical.ru.md",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "73f64b7305c76d5b463febe9858eb272d22863d8540a19bf47ed166bc232cbdf"
+    },
+    {
+      "path": "verification/REPORT.ru.md",
+      "change": "modified",
+      "before_sha256": "73f64b7305c76d5b463febe9858eb272d22863d8540a19bf47ed166bc232cbdf",
+      "after_sha256": "e86f5defe43ea014a15a3b89a8370cba75bc1faeebec4225d88814f53f0ec049"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/cases.log",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "fae10297da258884255534d20771e959fdd52d22095d2881ceef1b50695556e8"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/commands.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "dbe72ee9c51c16f2c9957e2a24dfca52395fe7af1851407f997fb7c6de19ba05"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/compare.log",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "c9da513f94217ccfdaa0e7bd5b5c83c6fa072fb75fcd79c9038c11e9cc0745b6"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/decision-audit.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "71fa98c6802288c70e159c19c54a349f13a649c1f0ba20c0090c1dd6b894e58c"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/decision-audit.log",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "a073ec140751631027caca527b99a1749c4c53e367f04f55c98b1a041260b056"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/decision-cases.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "138831c823cb94993e22d6bb020fb64574614f44b86efeb2fb05b1aaa5e8e0fb"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/decision-cases.log",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "86e4c3e57905c18266232427e26728ca8ff1369c899792a0ceaacd2aa1f749b9"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/legacy-cases.log",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "893dfa70d61c9a71d11ba518ed386e26d87748d806468112daae5e18690ed610"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/mutations.log",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "a90938ddf306871ef3509023360cef7fb1d7bd7029e4dc4fe3fdc5d38921fba3"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/structure.json",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "edad78dce87598185832b7619a6fdb4193fd14defd9b5638e24273929f51f12f"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/structure.log",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "de0d3b3b8bee5b544df137e5dd98dd5dedb4ff7a5e97e61c633c9ffdd13f384c"
+    },
+    {
+      "path": "verification/refactoring-2.3.0/unit.log",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "f8cbed799ab572833019e66056294945109bdbc5a5b9dfb888a3c675e7714ea3"
+    },
+    {
+      "path": "verification/test_decision_completeness.py",
+      "change": "modified",
+      "before_sha256": "060856b240e2b71cc1674cd165e564acfa4b9b6e128f55272dd44ea227cf6be9",
+      "after_sha256": "fa067315f2c1979e16cdf2d449a9a44480c53bf475b32fae22b38fc51093e285"
+    },
+    {
+      "path": "verification/test_package.py",
+      "change": "modified",
+      "before_sha256": "1a792f53a67597401f96fce6d230cb9c388fa93a44f98690b4393c570b51f2db",
+      "after_sha256": "361b4c58fb7e1c6e1d9c6b380c80e5a741cc9c241154bfc4cc6bb53c0d9b9614"
+    },
+    {
+      "path": "verification/test_refactoring.py",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "939cbf283a7eb0aece1c04c1c179f97334f678f83d6f4ed35c42bafaa279c90c"
+    }
+  ]
+}

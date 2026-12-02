@@ -1,0 +1,15 @@
+{
+  "id": "task",
+  "goal_skill": "cal-specify-task",
+  "started_at": "2026-11-14T04:22:41.982685+00:00",
+  "finished_at": "2026-11-14T04:22:42.020836+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "655673df4cda4cae4c177c3865c0126d54f32fcd6f2e3f4fdaf7380ed69e1ba6",
+  "commands": 6,
+  "checks": 6,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 1,
+  "notes": []
+}

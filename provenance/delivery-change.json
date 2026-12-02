@@ -1,0 +1,9 @@
+{
+  "from": "2.0.0",
+  "to": "2.1.0",
+  "source_archive_sha256": "bed8853da8ad856102b1a1dfb7321c26274af0c94f42acb044c6e709a188704a",
+  "basis": "Latest Customer instruction: every task ends with delivery; service results include report; destination may be determined at creation or in progress. Execute sixteen prepared scenarios.",
+  "independent_agent_runner_available": false,
+  "twill_activity_and_subject_algorithms": "unchanged",
+  "no_new_sdlc_activity": true
+}

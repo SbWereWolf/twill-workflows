@@ -1,0 +1,35 @@
+....F.........................................................................FF...........................................
+======================================================================
+FAIL: test_original_invariants_not_relabelled (test_decision_completeness.DecisionCoverageTests.test_original_invariants_not_relabelled)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/_twill_language_audit/twill-workflows-2.4.0/verification/test_decision_completeness.py", line 47, in test_original_invariants_not_relabelled
+    self.assertEqual(sum(f'| R{i:02} |' in text for i in range(1,30)),29)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 29
+
+======================================================================
+FAIL: test_original_bodies_preserved (test_package.PackageTests.test_original_bodies_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/_twill_language_audit/twill-workflows-2.4.0/verification/test_package.py", line 21, in test_original_bodies_preserved
+    for x in items:self.assertEqual(pc.body_digest(ROOT/x['destination']),x['twill_body_sha256'])
+                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '5a09ad2007eab445153308e17f479360550de2306b57770f33b74a851d5be8bb' != '788e94f9630ffbf37bcb7d404509134f9546246d5f6b13f6adc16c807fc7bcf8'
+- 5a09ad2007eab445153308e17f479360550de2306b57770f33b74a851d5be8bb
++ 788e94f9630ffbf37bcb7d404509134f9546246d5f6b13f6adc16c807fc7bcf8
+
+
+======================================================================
+FAIL: test_structure (test_package.PackageTests.test_structure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/_twill_language_audit/twill-workflows-2.4.0/verification/test_package.py", line 13, in test_structure
+    def test_structure(self):self.assertTrue(pc.validate(ROOT)['passed'])
+                             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 123 tests in 4.123s
+
+FAILED (failures=3)

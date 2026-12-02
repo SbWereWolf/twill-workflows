@@ -1,0 +1,18 @@
+{
+  "id": "C014",
+  "started_at": "2026-11-15T03:24:43.122210+00:00",
+  "duration_seconds": 0.08386550699992767,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "test_greet.py"
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.022s\n\nOK\n",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

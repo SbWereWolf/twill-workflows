@@ -1,0 +1,17 @@
+{
+  "id": "C006",
+  "started_at": "2026-11-14T05:52:59.785751+00:00",
+  "duration_seconds": 0.002112935000241123,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/task/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-task\",\n  \"result\": [\n    {\n      \"kind\": \"file\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"fba8b43f6e25e9cad9c77d36bd0bd162a4f6fb028f61c1bba3307c61e8130a3b\",\n      \"actual_observation_ref\": \"evidence/C005.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"file\",\n      \"target\": \"registry/T-001.json\",\n      \"sha256\": \"65e332e48376655975e3bd7e1073ab84762b0b57d46a9a513a473b7d21dba3ce\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

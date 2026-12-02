@@ -1,0 +1,18 @@
+{
+  "id": "C004",
+  "started_at": "2026-11-14T04:22:42.068153+00:00",
+  "duration_seconds": 0.003314113999977053,
+  "argv": [
+    "git",
+    "add",
+    "."
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

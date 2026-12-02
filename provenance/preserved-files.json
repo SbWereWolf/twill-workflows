@@ -1,0 +1,570 @@
+[
+  {
+    "source": "skills/cal-activity/SKILL.md",
+    "destination": "internal/skills/twill-activity/SKILL.md",
+    "sha256": "718a343b50d04510c6cba1eb60eaa2a68ee1d60d42f6f552a5912de6090c7c3c",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "369547483caa4b0ccc847f75987af243ab67ff3061f410db13058735b5ce07e9",
+    "body_equal": true,
+    "twill_sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108",
+    "twill_body_sha256": "86882572c0901574b94901fb6b605447770659c4fc6e77270abf7c76981126b6"
+  },
+  {
+    "source": "skills/cal-activity/README.ru.md",
+    "destination": "internal/skills/twill-activity/README.ru.md",
+    "sha256": "fce56f19f8aedec9024cb87659f5939287f4c39bfb331785869b9c3cc0cc6088",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "ced22c248a05383a70b9e4c3b3a308ca9fed118d939cb0cf39924f87319ea6b7"
+  },
+  {
+    "source": "skills/cal-activity/SOURCE-PRECEDENCE.ru.md",
+    "destination": "language/SOURCE-PRECEDENCE.ru.md",
+    "sha256": "5e78187e8f49a55d9731cda5edfcecabc9917614f4114f5e0ea80a74fe20264d",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "6251e92dc0e7c73f6841bc94b91627810e248701881c54bac96a99fcdbee9827"
+  },
+  {
+    "source": "skills/cal-activity/references/terms.en.md",
+    "destination": "language/TERMS.en.md",
+    "sha256": "02c317a963fa1d750f6ae24e4c3fc5768277f9177927ef3cc43907fd69f2d2cb",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "319b379026d68f7a877941b85db414539c3915f85dc69c06aa3188fdd05be129"
+  },
+  {
+    "source": "skills/cal-activity/references/commands-events.en.md",
+    "destination": "language/COMMANDS-EVENTS.en.md",
+    "sha256": "066b9a6ef806cf5521ef1cdc388853ad684e095396262a01c113f73ced7ebeb0",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "c7b5a3f0188139e26e663de4aa748aa57cc1cd23fb8cce8f20873925f4d53e10"
+  },
+  {
+    "source": "skills/cal-activity/references/preparation.en.md",
+    "destination": "internal/skills/twill-activity/references/preparation.en.md",
+    "sha256": "1c61a8c736be35cca882efca4edf164b50e4514fac75d3ac1d4167558d588aa0",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "6c13b53d6ade681197fc79880099f706c04797988fd1d3dd5731ad0414fd65f7"
+  },
+  {
+    "source": "skills/cal-activity/references/work-binding.en.md",
+    "destination": "language/RECORDING.en.md",
+    "sha256": "edb7dd7f92ae66e6bcc80b5a7572a581975641f5399daf8f6253a675015cebc9",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "4140d5419caa03e826a68d100be4b93ec6ebfec8c535b0f6a26123a1bf453575"
+  },
+  {
+    "source": "skills/cal-activity/references/rules.en.md",
+    "destination": "language/INVARIANTS.en.md",
+    "sha256": "13e0ee14ed0d5bb2c64cbd19e8eb5b8160e28261c1a894cb079ce319509ed29a",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "9e03ed838b2b657110434ba21933ac36a8c8489f4bca76fdda906d78af958e69"
+  },
+  {
+    "source": "skills/cal-activity/references/records.en.md",
+    "destination": "language/RECORDS.en.md",
+    "sha256": "b7f50eb54a28576ad2b6bcb630c7a8b039531b8185d064d1199f73d1153889d2",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "394a9c0a11924d059884d371c0da710cb29739d584004734e44490acd6d0c317"
+  },
+  {
+    "source": "skills/cal-activity/references/review.en.md",
+    "destination": "internal/skills/twill-activity/references/review.en.md",
+    "sha256": "c1b0ec79572bb9d39fa6744e2028829f77037ea342d150a9fd0c57d991dc8820",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "87ccf87643335aa874a6d457daef7cb81901d97b18727dc85ae64f391116f482"
+  },
+  {
+    "source": "skills/cal-activity/references/remediation.en.md",
+    "destination": "internal/skills/twill-activity/references/remediation.en.md",
+    "sha256": "0a40aef92b1322f32b7c2c245b9e57a450817434b62240ef940a381558736489",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "612505831313446e258eb19c68d0eacdbf0f89ac0821fe0cb67bb3c737d223c2"
+  },
+  {
+    "source": "skills/cal-activity/references/execution.en.md",
+    "destination": "internal/skills/twill-activity/references/execution.en.md",
+    "sha256": "392dda55b38fb4b32ed46afb9da0f695bcf86d0ae87299886b1f375777e869b2",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "29afa61324e63be1c91ab00833005c32229cca46dc5c084e91b3732b41425255"
+  },
+  {
+    "source": "skills/cal-activity/assets/templates/operation-context.json",
+    "destination": "language/records/operation-context.json",
+    "sha256": "30f84c88bc256ff0159e9268dfbb46fefbc3afffd0da825e74c1f5bdc0392c66",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "809b57a76608b3943dc3b3a42f42068d614a0c5dd8630d30718af44a47ffaf87"
+  },
+  {
+    "source": "skills/cal-activity/assets/templates/plan.json",
+    "destination": "language/records/plan.json",
+    "sha256": "afcb67c007a5ea82c5221ef0eff4a8542de1d6f608a1107f81161603e8793398",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "b4532cfe4673eea5bac76e01d77911a707fbace02d9ac714e2e1f53a65d69453"
+  },
+  {
+    "source": "skills/cal-activity/assets/templates/result.json",
+    "destination": "language/records/result.json",
+    "sha256": "2fbf7672cd17943fd390f30ceb0fa5f6dbe1739ffae9bb1d50da00abdc97a1df",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "b98fe0d05595cda16cfdd88476986ba84e73a5e391c0a0402a2db9cb412d510d"
+  },
+  {
+    "source": "skills/cal-activity/assets/templates/review.json",
+    "destination": "language/records/review.json",
+    "sha256": "18d620c7a3230b7a86dc31e01094412fdf6068b8d32c993d7b9fbf9d42d5ecca",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "9c5bb05151713e0767afe906673299799306db4f141d30e5addd4bca74e6292c"
+  },
+  {
+    "source": "skills/cal-activity/assets/templates/handoff.json",
+    "destination": "language/records/handoff.json",
+    "sha256": "20f7f7f5d6e1992a00e3cb2e8482dc3fabf5e4fba40ea56a91369d77bea84d1b",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "95daec0891764ef3e78faabbc73ac5f8dd3ddb2b00507da46f2bcc52cac634d3"
+  },
+  {
+    "source": "skills/cal-activity/assets/templates/findings.json",
+    "destination": "language/records/findings.json",
+    "sha256": "edacd165214d81c1443a19393ca663035c1fdc7515b6df32293da8379d85cce1",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "b9cd62af96db296bfcc16f2b0d06cf4ff9a372c6d239ac003b8797837e44d487"
+  },
+  {
+    "source": "skills/cal-activity/assets/templates/evidence.json",
+    "destination": "language/records/evidence.json",
+    "sha256": "7ac5f5a6b509df351759c6456c7785cd09348cf61852a5deecfcaae357194906",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "f0b3c2d306050dcc8aa8848c1554d054c0087ae4b9b157e4f070fd4ce9580696"
+  },
+  {
+    "source": "skills/cal-activity/history/1.0.0/README.ru.md",
+    "destination": "internal/skills/twill-activity/history/1.0.0/README.ru.md",
+    "sha256": "b11094a20d5ae0693290e3463b3f5d1e0282ea79f26900dbd6b3ad1f2a872511",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "b11094a20d5ae0693290e3463b3f5d1e0282ea79f26900dbd6b3ad1f2a872511"
+  },
+  {
+    "source": "skills/cal-activity/history/1.0.0/SOURCE-PRECEDENCE.ru.md",
+    "destination": "internal/skills/twill-activity/history/1.0.0/SOURCE-PRECEDENCE.ru.md",
+    "sha256": "6750396f5e5fc45fc345a7574d67e1ff9b63d97eab501bf00e54497c2f825aa9",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "6750396f5e5fc45fc345a7574d67e1ff9b63d97eab501bf00e54497c2f825aa9"
+  },
+  {
+    "source": "skills/cal-activity/history/1.0.0/TRACEABILITY.ru.md",
+    "destination": "internal/skills/twill-activity/history/1.0.0/TRACEABILITY.ru.md",
+    "sha256": "849373e7954360ecdf3797b0595d1aefc150171065e79aab2eb41ae6da240b5a",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "849373e7954360ecdf3797b0595d1aefc150171065e79aab2eb41ae6da240b5a"
+  },
+  {
+    "source": "skills/cal-activity/examples/nonsoftware/walkthrough.en.md",
+    "destination": "internal/skills/twill-activity/examples/nonsoftware/walkthrough.en.md",
+    "sha256": "b0e826c1c0ca401c51fee1c2f3d5a3057bda6e5709715378cc125baebb97a845",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "51365789af39164878db0f45f21c9958e347069134202cf02b74c55fb8001299"
+  },
+  {
+    "source": "skills/cal-activity/examples/nonsoftware/preparation-input.json",
+    "destination": "internal/skills/twill-activity/examples/nonsoftware/preparation-input.json",
+    "sha256": "648eabedcdc4733f0f0a782929867ba482ad621b1b78d2d54c7ee832f11ba579",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "648eabedcdc4733f0f0a782929867ba482ad621b1b78d2d54c7ee832f11ba579"
+  },
+  {
+    "source": "skills/cal-activity/examples/nonsoftware/proposed-plan.json",
+    "destination": "internal/skills/twill-activity/examples/nonsoftware/proposed-plan.json",
+    "sha256": "11d1db0c6c57e86a40217077e04f42b71ecf42927cf70bc118699c9df11e2a76",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "11d1db0c6c57e86a40217077e04f42b71ecf42927cf70bc118699c9df11e2a76"
+  },
+  {
+    "source": "skills/cal-activity/examples/nonsoftware/input-catalogue.csv",
+    "destination": "internal/skills/twill-activity/examples/nonsoftware/input-catalogue.csv",
+    "sha256": "e3cc9a2219e3e2b0a0e9b571908b8c8398a9333d982351e9f60eff7b087e4f0f",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "e3cc9a2219e3e2b0a0e9b571908b8c8398a9333d982351e9f60eff7b087e4f0f"
+  },
+  {
+    "source": "skills/cal-activity/examples/nonsoftware/execution-input.json",
+    "destination": "internal/skills/twill-activity/examples/nonsoftware/execution-input.json",
+    "sha256": "c7641b6d529e949da576e9b25189c6489cd1579021a77d587609800123a4ff1e",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "c7641b6d529e949da576e9b25189c6489cd1579021a77d587609800123a4ff1e"
+  },
+  {
+    "source": "skills/cal-activity/examples/task-files/EXAMPLES.en.md",
+    "destination": "language/examples/RECORDING.en.md",
+    "sha256": "698141e980baae9a2fd6c1c3be07ea2be7dbfe585975859a64b14940bb99cd14",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "c288a11f10ba064193733d647f02dc5c0cb42ce92acdff52913f02edc3516616"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/evidence--a05-user-goal.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/evidence--a05-user-goal.json",
+    "sha256": "62978bb3707e1ed57b66e32481570484a31ce4dedbe5188e7b16f8f93751ccac",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "62978bb3707e1ed57b66e32481570484a31ce4dedbe5188e7b16f8f93751ccac"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/contracts--task-requirements.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/contracts--task-requirements.json",
+    "sha256": "bf32ccc55b294fddde49206597b7c8905c0e6234eb44c838e4c6dbf07a49b539",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "bf32ccc55b294fddde49206597b7c8905c0e6234eb44c838e4c6dbf07a49b539"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/evidence--a05-checks-unchanged.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/evidence--a05-checks-unchanged.json",
+    "sha256": "f24decd1326c5d159aab873f6aa42d4f31d279da413c96346cc0b80c99e36871",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "f24decd1326c5d159aab873f6aa42d4f31d279da413c96346cc0b80c99e36871"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/README.en.md",
+    "destination": "internal/skills/twill-activity/examples/calculator/README.en.md",
+    "sha256": "0bcb9b93fe8ed9339de2ec3dfde7f7c14e50da48e68884d23b4a632f4bd5af32",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "0bcb9b93fe8ed9339de2ec3dfde7f7c14e50da48e68884d23b4a632f4bd5af32"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/handoffs--A05.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/handoffs--A05.json",
+    "sha256": "9ef5e82886b7e3eca7327b619111444e1e605fbe45020dd628641e8997154b19",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "9ef5e82886b7e3eca7327b619111444e1e605fbe45020dd628641e8997154b19"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/contracts--A05.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/contracts--A05.json",
+    "sha256": "8493f2ae0bf58f1463b25e54292ce95e626eb09f3c17e3f60296afe6c5b29678",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "8493f2ae0bf58f1463b25e54292ce95e626eb09f3c17e3f60296afe6c5b29678"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/contracts--A06.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/contracts--A06.json",
+    "sha256": "3e31990be2bbe218136f582ffce1389a3b3cb4f69e4d048417287b7b3cae374b",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "3e31990be2bbe218136f582ffce1389a3b3cb4f69e4d048417287b7b3cae374b"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/evidence--a05-green.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/evidence--a05-green.json",
+    "sha256": "80f03ccb5c72372b665e679876a3eefef54e9a6e4623b2b6d9877e4fbab0d011",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "80f03ccb5c72372b665e679876a3eefef54e9a6e4623b2b6d9877e4fbab0d011"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/docs--03-solution-plan.md",
+    "destination": "internal/skills/twill-activity/examples/calculator/docs--03-solution-plan.md",
+    "sha256": "05943ec23a1d8a247f25bf807a756113ebf00878150e29462333c8fc3da6651a",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "05943ec23a1d8a247f25bf807a756113ebf00878150e29462333c8fc3da6651a"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/evidence--a05-accepted-source.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/evidence--a05-accepted-source.json",
+    "sha256": "6bd3ca44280ceb4f132dfc33d63891299f6e2a6b5e24f922edba919a7386b8df",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "6bd3ca44280ceb4f132dfc33d63891299f6e2a6b5e24f922edba919a7386b8df"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/evidence--a04-red.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/evidence--a04-red.json",
+    "sha256": "00f680b4f9e166aac3dff8a4d06fd6ee6858c30b435fafbb0a413dcba6e4c0a5",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "00f680b4f9e166aac3dff8a4d06fd6ee6858c30b435fafbb0a413dcba6e4c0a5"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/evidence--a05-review-diff.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/evidence--a05-review-diff.json",
+    "sha256": "dc4349b4e023f177f2e91e6900a691a0d37836076ea99ae0742a316cfbf07f93",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "dc4349b4e023f177f2e91e6900a691a0d37836076ea99ae0742a316cfbf07f93"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/handoffs--A04.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/handoffs--A04.json",
+    "sha256": "59a631e86744d106ac09c4783c53475ec3302b46dc9b983faafe36f0a6601271",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "59a631e86744d106ac09c4783c53475ec3302b46dc9b983faafe36f0a6601271"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/contracts--frozen-task-checks.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/contracts--frozen-task-checks.json",
+    "sha256": "fc4236e43a8bf16c2248a23cf659a39c4fc3426c26e9799d0331fabfe43f70b1",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "fc4236e43a8bf16c2248a23cf659a39c4fc3426c26e9799d0331fabfe43f70b1"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/resume-input.json",
+    "destination": "internal/skills/twill-activity/examples/calculator/resume-input.json",
+    "sha256": "13ee575373387e739b44ec4023615c2684ecfc1a155b0f7ac10784ac506d0460",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "13ee575373387e739b44ec4023615c2684ecfc1a155b0f7ac10784ac506d0460"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/accepted/calc.py",
+    "destination": "internal/skills/twill-activity/examples/calculator/accepted/calc.py",
+    "sha256": "7ed7648ebf4f0a003e48441352c9bbc748b3f987e03a30a2c069dcc15054b726",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "7ed7648ebf4f0a003e48441352c9bbc748b3f987e03a30a2c069dcc15054b726"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/accepted/tests/test_task.py",
+    "destination": "internal/skills/twill-activity/examples/calculator/accepted/tests/test_task.py",
+    "sha256": "ed2adf4757b8abf23d25d1c32ff0479ad51f1366704599ce76d454e10cfec29a",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "ed2adf4757b8abf23d25d1c32ff0479ad51f1366704599ce76d454e10cfec29a"
+  },
+  {
+    "source": "skills/cal-activity/examples/calculator/accepted/tests/support.py",
+    "destination": "internal/skills/twill-activity/examples/calculator/accepted/tests/support.py",
+    "sha256": "0b3cdbee88e69521f09bea706736571b6c9f04dd9a386475d0b057107fd31b61",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "0b3cdbee88e69521f09bea706736571b6c9f04dd9a386475d0b057107fd31b61"
+  },
+  {
+    "source": "skills/cal-to-be/SKILL.md",
+    "destination": "internal/skills/twill-to-be/SKILL.md",
+    "sha256": "458a327b43172c57688b923e067ac8ec28429bd1fac38e172559f10e3c7b5ab4",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "4731c9e303e1e84cf32852520a008898433c331505ef15023fadc5a00ab73412",
+    "body_equal": true,
+    "twill_sha256": "5d138d342e9bfab4f58135ca6de5c4ec979d8cb1e9abcec5e56504906d2d655f",
+    "twill_body_sha256": "5bede363f43de191f34558fc54d9efc78a05ea2b7dd32defb904c3acbe3bf59f"
+  },
+  {
+    "source": "skills/cal-to-be/subject.json",
+    "destination": "internal/skills/twill-to-be/subject.json",
+    "sha256": "6a2264656c0920bcee13911db0e4863366dd433f7b3b3530fc1ca7237c6cbe96",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "b4f0af180624d1631be73223280b7c5dfbd9ef89656ce8c770b6e67449d3be45"
+  },
+  {
+    "source": "skills/cal-to-be/references/contract.en.md",
+    "destination": "internal/skills/twill-to-be/references/contract.en.md",
+    "sha256": "3e388494b6008bbbce619430d0cb8c439608b5ace8c8a11e82bcd7eb25681c8a",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "a43b63fa7de393196917544deab658e77a27d5ecabc8983b9f65ab95a00bbd96"
+  },
+  {
+    "source": "skills/cal-as-is/SKILL.md",
+    "destination": "internal/skills/twill-as-is/SKILL.md",
+    "sha256": "12ff1cf88da5d10a9fd8cfa41407f4aaed9374c6703240ab94360701f002f3ce",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "2986a431cbf14201b007bfced529ecec688b8e2c7b56b6ed9ab622fb9a9f023c",
+    "body_equal": true,
+    "twill_sha256": "7722d5daa9d8d7ff7a1820b78de20fd2680e9ef99cae6a08db0707e0f972bc90",
+    "twill_body_sha256": "651d9d82c825bec10f631a10387264df69a80987007678c886c0f824bfeb3a8a"
+  },
+  {
+    "source": "skills/cal-as-is/subject.json",
+    "destination": "internal/skills/twill-as-is/subject.json",
+    "sha256": "8d2967cdd9334ef07393f9bd31829d15ad4846afe747925dbc7d5a8d6deabb71",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "5d795be68da697da3039dce5bcc7c79ddfacdcd65f18e9216b1c7e2811d84ba3"
+  },
+  {
+    "source": "skills/cal-as-is/references/contract.en.md",
+    "destination": "internal/skills/twill-as-is/references/contract.en.md",
+    "sha256": "f5c8470df8f71f7be4745e24051182a25109f9ca0c13964e22ab5ebfb8ad43ea",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "8c030e113dbc3dd45a1fdb9559acf69ab6c604dbb30747d72990f67ea5a6b326"
+  },
+  {
+    "source": "skills/cal-solution-planning/SKILL.md",
+    "destination": "internal/skills/twill-solution-planning/SKILL.md",
+    "sha256": "a6f05fb565ba4b1d2421a2795994aaec16c7f3de4aecefc874dce8c39c59ce68",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "268a08cef0b72f54fa007306dbab88a98d373063870018a3510266966cffc313",
+    "body_equal": true,
+    "twill_sha256": "52e007b19c248b6242af19d1ea0159d5d8737c92b23d10267b10ca22f42c0c11",
+    "twill_body_sha256": "f96c0b2bdec02a9b8d4606b2a2ee324dd150d8993049ffd58a1da6a86755e142"
+  },
+  {
+    "source": "skills/cal-solution-planning/subject.json",
+    "destination": "internal/skills/twill-solution-planning/subject.json",
+    "sha256": "aa845512d00cca75a795215528e48200a8a212692deb45632d5fa0ee39f70fea",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "9b8316880498a3c7f5d6b2f8bfe237908afefb403fa276818747c17ccafb6af9"
+  },
+  {
+    "source": "skills/cal-solution-planning/references/contract.en.md",
+    "destination": "internal/skills/twill-solution-planning/references/contract.en.md",
+    "sha256": "49b855aa041daca3887af3f9e37296a662880dc01380400d3ee7703beed7837b",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "5991d53968e31beda8a50105a7f4197b241c1485104d52b9f7fda3db6b6eab4a"
+  },
+  {
+    "source": "skills/cal-red-tests/SKILL.md",
+    "destination": "internal/skills/twill-red-tests/SKILL.md",
+    "sha256": "b28f58cced5b7f97c07379a6ebfe577ac269636ab70e7b58ab27a0ec3cef94c1",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "ce9cd19262c375f9f384ec260f4a793458259f181fbd813570fe109abd12d0f8",
+    "body_equal": true,
+    "twill_sha256": "cbf53fab2615b37c456a4bc468a781df068c02a29225169db9be82c9f299d81b",
+    "twill_body_sha256": "97bc0fe6b1885ffa4750d44e72ed75b3f8899f014d9bbf9d30effe460a4f5253"
+  },
+  {
+    "source": "skills/cal-red-tests/subject.json",
+    "destination": "internal/skills/twill-red-tests/subject.json",
+    "sha256": "e222149b1b1024801a2c05b063560f5f9cf18ec97b56bd631802dec7e0120737",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "7448e40b67fc017e02cb8738b851cbfaa9c462023cb0a223005580495bd09626"
+  },
+  {
+    "source": "skills/cal-red-tests/references/contract.en.md",
+    "destination": "internal/skills/twill-red-tests/references/contract.en.md",
+    "sha256": "30c8ba780b1570c43bd4f7a86af9c4696d9ad1825395ea9dc77a1583167e2f75",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "b3e74f56dc6dcfb40e80a039aabd59203b96d532d53b121a090989c58d02e28a"
+  },
+  {
+    "source": "skills/cal-green-implementation/SKILL.md",
+    "destination": "internal/skills/twill-green-implementation/SKILL.md",
+    "sha256": "7aa88d71e0ac98f4b62227bafeaea774bddd178a24f313b76e05e276d9bcb309",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "3a43bdfaad371d34d46b05998b918e18568a6095d099041ca5955e86a07f004f",
+    "body_equal": true,
+    "twill_sha256": "a3a671fe800cc7e567ca1b6044544a8253c1360c5cc9fc06f937e6dacae97ff6",
+    "twill_body_sha256": "598531649c57ab17013135fcf5a6257588711db938aa14e297e543adc3c94139"
+  },
+  {
+    "source": "skills/cal-green-implementation/subject.json",
+    "destination": "internal/skills/twill-green-implementation/subject.json",
+    "sha256": "22633a09503b2d7a9d1496404b74264b1775bb2c19016b1033521bb5856675cd",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "c4d3693b5540222849e3625e60f940d245aad16679ab9f7406c429f0888a0c7c"
+  },
+  {
+    "source": "skills/cal-green-implementation/references/contract.en.md",
+    "destination": "internal/skills/twill-green-implementation/references/contract.en.md",
+    "sha256": "3d3de3ec87deeeb5eb8f10d54e66abec1a6384718e98c31d343563dfc42a5c62",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "8b319218e20af66cb2e94b6abbbc6bd842537868e53f8ba901f19bc1a5a048ab"
+  },
+  {
+    "source": "skills/cal-refactoring/SKILL.md",
+    "destination": "internal/skills/twill-refactoring/SKILL.md",
+    "sha256": "9fd604908b606ac4f002ef06379a3be5a8e39baef8a635a666f0b83e9f39bc73",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "74385281c3e9c5c672ba67dbc65fcda0043351ec8bde47487f7d3ed5cacf66b4",
+    "body_equal": false,
+    "approved_successor_sha256": "e5e9cf8d15aa988a90faa23ffe35386d7906ed2b6b3dd56a0ad19ad2d80f98b2",
+    "twill_sha256": "70f5e116915258e21f17353f20a330d999b6289985c657b7aa98d27c90a3c834",
+    "twill_body_sha256": "4b11f5b6307e23fd6ab4d5970a21aeb58cd8e1ec76461aad30eb1e8d12621ae3"
+  },
+  {
+    "source": "skills/cal-refactoring/subject.json",
+    "destination": "internal/skills/twill-refactoring/subject.json",
+    "sha256": "df365ea64e68b3e3ce7b509815571747555cec9732bd83e430f72ec0337a00fe",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "approved_successor_sha256": "94002b995676632f8ac33caf6b62b27033c377309e3640db7b8f6a150a76a809",
+    "twill_sha256": "9d6b092b5eba2a907a43fc771f979c948000a9a660f1602ca4d991bff976cdbb"
+  },
+  {
+    "source": "skills/cal-refactoring/references/contract.en.md",
+    "destination": "internal/skills/twill-refactoring/references/contract.en.md",
+    "sha256": "2a19ca49d1684a8cf58106da8442bd5df1eff7e151551b1de7d4b8ed663a85a9",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "approved_successor_sha256": "c63e69630a25696852c410edfbd0fe69fd2565efe737395d3a4a1e4d7ba9df59",
+    "twill_sha256": "af7d1f884b859c9535a3b9fbd834d9e5a25e1d40ba36d0cea0694c2af4db714b"
+  },
+  {
+    "source": "skills/cal-documentation/SKILL.md",
+    "destination": "internal/skills/twill-documentation/SKILL.md",
+    "sha256": "8b36c2921cc651d011059caff44d9a35be419827b9573776834eea8d3beb903b",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "67f0fd75ad3277aaf18120db5eb83f2920ae55ca0d8e56201d5a4f07618237c2",
+    "body_equal": true,
+    "twill_sha256": "eb7fa728eae0a2a2115f34231131465ffdf5c4b6140f185b7b72aae3dafb9991",
+    "twill_body_sha256": "ecbfa489506da9ccf91bfe8fa1eb2174ad79a724f861455593bb3f2722f40f63"
+  },
+  {
+    "source": "skills/cal-documentation/subject.json",
+    "destination": "internal/skills/twill-documentation/subject.json",
+    "sha256": "93795f31fe29214ff679f200f0e94001fd9904454d5179c774341c7322eb36d6",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "3e8e680b1524cb5437148ea9aafa62d2b0ea3fcc3afe53671caafc2feb6e06d5"
+  },
+  {
+    "source": "skills/cal-documentation/references/contract.en.md",
+    "destination": "internal/skills/twill-documentation/references/contract.en.md",
+    "sha256": "86591ccaec90fee6ce25d0172853a4ed9e43971d0fb8553284a47b03439f3574",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "c7ef9b8f0870ad4f733c77402da936bba9a3cd1b81c34e65a9a4fe4382bc5248"
+  },
+  {
+    "source": "skills/cal-integration/SKILL.md",
+    "destination": "internal/skills/twill-integration/SKILL.md",
+    "sha256": "644b57d5c96eb6f48f2a4d22840b991d411e10686a92939ed24543a4ee216ac9",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "8c16580d13353a3df2d010b38e710e9890e5946d6184789df75c2b5cf4bbe24d",
+    "body_equal": true,
+    "twill_sha256": "04de1d50bbd9e9e9c99f7b55ca837c9e9674eea1aa9ea40ea92b7604ec3c5ec3",
+    "twill_body_sha256": "c5e3e3b9fd61af91fbd6ce8d88824afe1f9dbb873a834c7ed7035fc18e98479b"
+  },
+  {
+    "source": "skills/cal-integration/subject.json",
+    "destination": "internal/skills/twill-integration/subject.json",
+    "sha256": "7ab3446789d0125750d0cca1d38f45ff7299f42fd8b774dbfe7da91d2d684cfd",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "281bd6bfec44fe9f295f4b1f64ffef28af1cda3a645de4dc593b63569d5d7d7c"
+  },
+  {
+    "source": "skills/cal-integration/references/contract.en.md",
+    "destination": "internal/skills/twill-integration/references/contract.en.md",
+    "sha256": "0df93b298b8a69edec00f2fad7f046b5e9fa6d80496378380ec40fa41966b1f5",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "c1e267ca41617464ec0c4c3741b9b1c18895573aaa351f4af831a5f0a858780c"
+  },
+  {
+    "source": "skills/cal-publication/SKILL.md",
+    "destination": "internal/skills/twill-publication/SKILL.md",
+    "sha256": "777ce2e62afe2d15312c58daa189d40e3cf7ebe3f72a617b425cec0d64086459",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "67f0754ef73c9f8d4266747eadcf0c7fe5ba0f39cea455019f90c2c053326a4e",
+    "body_equal": true,
+    "twill_sha256": "b570856fe84a7be3dd7f35614db0fea992493ee2d79015b9762e901d3128c935",
+    "twill_body_sha256": "dd443aa478c9788854f45be4b252e44e69b4c80904def6d603222553082e6905"
+  },
+  {
+    "source": "skills/cal-publication/subject.json",
+    "destination": "internal/skills/twill-publication/subject.json",
+    "sha256": "d3a7e468a92aba9424a7558161f93c9d0ebb4c232aa7e71e969c6488eea55911",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "ed97796761158d0e37d0095bb6a30a39a07ffe699b2e975359b4e93b4a49d329"
+  },
+  {
+    "source": "skills/cal-publication/references/contract.en.md",
+    "destination": "internal/skills/twill-publication/references/contract.en.md",
+    "sha256": "87dc8c9d455149ee35ed622caabd3d5413fa920d23b0ab25476f81f14fbc6b18",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "6597f9be1d0038892b392f8deff0f68506edc26ff5afc28697ec9e6b5603c7e3"
+  },
+  {
+    "source": "skills/cal-adoption/SKILL.md",
+    "destination": "internal/skills/twill-adoption/SKILL.md",
+    "sha256": "e4c2eb6320c3de4912edd41b50f6091b93a8315d7cf8daa61a8ee763bc4fd70f",
+    "verification_mode": "body-identical-to-release-3.0.0-pin; not an assertion of 2.4.0 byte identity",
+    "body_sha256": "ab5286feffd8f5e73cb6d5f4a1ef7af50b715bb1de0f39e729672e468fe53c5c",
+    "body_equal": true,
+    "twill_sha256": "48f4181c31167c8c758135c838c6c2d1fa1f9c20b3606680048e5cbe223b8816",
+    "twill_body_sha256": "0cf289ff02064b31f41d1ad3f9bc8191857fa3a80beb2aec47d467f8992c59ef"
+  },
+  {
+    "source": "skills/cal-adoption/subject.json",
+    "destination": "internal/skills/twill-adoption/subject.json",
+    "sha256": "d1ecfc056376b2f9119f489e6bd26179e887975caff66b52de5d2fbeb20fbfb3",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "c0fe1acc7da1f5dcbaaa577b933b43544b24a05cf3dd834e2dfeccb9dec8020d"
+  },
+  {
+    "source": "skills/cal-adoption/references/contract.en.md",
+    "destination": "internal/skills/twill-adoption/references/contract.en.md",
+    "sha256": "abc3bc24d6aa2f31269e6dd583c577bcad40b0e51bad82305271e1c3c7e8c4fb",
+    "verification_mode": "current-pinned-content; source bytes in 2.4.0 archive are historical, not compatibility",
+    "twill_sha256": "4ae872c17e1823da56c31c0f7e050b823cc0a8e8da01c22fb7f1aa50972da220"
+  }
+]

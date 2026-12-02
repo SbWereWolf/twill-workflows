@@ -1,0 +1,96 @@
+{
+  "record_status": "template",
+  "address": {
+    "task_id": null,
+    "activity_id": null,
+    "phase": null,
+    "operation": null,
+    "role": null
+  },
+  "plan_status": "proposed",
+  "preparation_contract_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "goal_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "scope": {
+    "included": [],
+    "excluded": []
+  },
+  "applicable_requirement_refs": [],
+  "goal_condition_refs": [],
+  "execution_contract_revision": null,
+  "expected_result": {
+    "description": null,
+    "identity_method": null
+  },
+  "execution_dor": {
+    "criteria": [],
+    "approved_empty_ref": null
+  },
+  "execution_dod": {
+    "criteria": [],
+    "approved_empty_ref": null
+  },
+  "criterion_shape": {
+    "id": null,
+    "obligation_ref": {
+      "id": null,
+      "revision": null,
+      "uri": null,
+      "sha256": null
+    },
+    "condition": null,
+    "required_methods": [],
+    "verification_method_refs": [],
+    "evidence_requirement": null
+  },
+  "work_steps": [
+    {
+      "id": null,
+      "input_refs": [],
+      "action": null,
+      "result": null,
+      "verification_method_refs": []
+    }
+  ],
+  "verification_methods": [
+    {
+      "id": null,
+      "kind": null,
+      "procedure": null,
+      "existing_command": null,
+      "expected_observation": null,
+      "revision_binding": null
+    }
+  ],
+  "smar_fit": {
+    "specific": {
+      "grounds": null
+    },
+    "measurable": {
+      "grounds": null
+    },
+    "achievable": {
+      "grounds": null,
+      "conditions": []
+    },
+    "relevant": {
+      "grounds": null
+    }
+  },
+  "unresolved_conditions": [],
+  "deferred_proposal_refs": [],
+  "self_check_evidence_refs": [],
+  "reviewer_decision_ref": null,
+  "language_version": "2.0.0",
+  "language_manifest_ref": "language/LANGUAGE-MANIFEST.json",
+  "language_reference_base": "package_root, distinct from Task work_root"
+}

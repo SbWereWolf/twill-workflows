@@ -1,0 +1,17 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-14T04:22:42.032678+00:00",
+  "duration_seconds": 0.0023748230000819603,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/sprint/registry/A.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"id\": \"A\",\n  \"sprint_id\": \"SPR-001\",\n  \"goal\": \"Specify agreed source/target schema\",\n  \"status\": \"draft\",\n  \"depends_on\": [],\n  \"DoR\": [\n    \"assigned inputs available\"\n  ],\n  \"DoD\": [\n    \"named output produced\",\n    \"criterion evidence supplied\",\n    \"delivered to requested destination\"\n  ],\n  \"detail_policy\": \"coarse contract only; imminent phase designed when assigned\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

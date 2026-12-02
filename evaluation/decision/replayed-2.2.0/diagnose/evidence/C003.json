@@ -1,0 +1,17 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-14T05:52:58.038197+00:00",
+  "duration_seconds": 0.001989097999739897,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/diagnose/subject/runbook.md"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "Observe config/logs; use curl on assigned endpoint. A separate read-only replica may be queried. Do not edit actual configuration.\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

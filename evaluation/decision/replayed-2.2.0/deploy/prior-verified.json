@@ -1,0 +1,7 @@
+{
+  "release": "R",
+  "sha256": "a31af9c34cb45c4e095468c254b26f1a4c7d40f7bec3dab52d0a661c18ca84a0",
+  "producer": "synthetic prior task record; applicability is established by actual checks in this run",
+  "verified": true,
+  "basis": "fixed copied known release artifact; actual identity rechecked now"
+}

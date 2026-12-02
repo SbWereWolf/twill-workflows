@@ -1,0 +1,34 @@
+[
+  {
+    "path": "discoverable-goals/cal-specify-task/SKILL.md",
+    "sha256": "4bf124ff37e4b2382da612fd2510842cd29b4a72b6222cc0b87e19cccfa586ae"
+  },
+  {
+    "path": "discoverable-goals/cal-specify-task/binding.en.md",
+    "sha256": "3adf7dafb08c523a71b49b82952f8aa8b193f75f848dcbd0e5add5be08b01d9d"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "d14769ac6fb7fdc072d169962bd42717a2963052fad83afefefbbd690638db97"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "0adfdacc4c4576f91eddefe54aa43a9cc576abae03f33a44998d93d3fb20f2e8"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "3a5f8958e0007fe72a96a86cf070e4bb1e903fdd7cd61132b6dbb526bcc1487b"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "23a1d81e43c2fc566ef46a3257e778ebbc6cf1b62efa54b8b1936942d721365b"
+  },
+  {
+    "path": "internal/skills/cal-task-contract-authoring/SKILL.md",
+    "sha256": "11ed1112d1c3c2cfa1b92eb67895ef6cc416a8abc130d5c01d9fb2c879c8f6f2"
+  },
+  {
+    "path": "internal/skills/cal-task-contract-authoring/SKILL.md",
+    "sha256": "11ed1112d1c3c2cfa1b92eb67895ef6cc416a8abc130d5c01d9fb2c879c8f6f2"
+  }
+]

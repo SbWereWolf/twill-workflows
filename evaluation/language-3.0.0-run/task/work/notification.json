@@ -1,0 +1,24 @@
+{
+  "to": "Scenario Customer (test double)",
+  "task": "SCENARIO-task",
+  "result": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "41157a1a1c6f1460923e3ce9358fd9effff90af89b94927844ca28c07652119d",
+      "actual_observation_ref": "evidence/C005.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "registry/T-001.json",
+      "sha256": "65e332e48376655975e3bd7e1073ab84762b0b57d46a9a513a473b7d21dba3ce",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "goal_observed_met": true,
+  "notice": "Delivered for inspection. This is not a claim of human acknowledgement."
+}

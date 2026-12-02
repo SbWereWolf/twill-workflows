@@ -1,0 +1,104 @@
+{
+  "id": "A10",
+  "name_ru": "Внедрение использования",
+  "name_en": "Adoption into use",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A10-PDOR1",
+        "A10-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A10-PDOD1",
+        "A10-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A10-EDOR1",
+        "A10-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A10-EDOD1",
+        "A10-EDOD2",
+        "A10-EDOD3",
+        "A10-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A10-R1",
+    "A10-R2",
+    "A10-R3",
+    "A10-R4"
+  ],
+  "method_obligations": [
+    "A10-M1",
+    "A10-M2",
+    "A10-M3"
+  ],
+  "questions": [
+    "A10-Q1",
+    "A10-Q2",
+    "A10-Q3",
+    "A10-Q4",
+    "A10-Q5"
+  ],
+  "work_steps": [
+    "A10-W1",
+    "A10-W2",
+    "A10-W3",
+    "A10-W4",
+    "A10-W5",
+    "A10-W6"
+  ],
+  "verification_methods": [
+    "A10-V1",
+    "A10-V2",
+    "A10-V3",
+    "A10-V4"
+  ],
+  "output_id": "A10-O1",
+  "unchanged_branch_permitted": false,
+  "skill": "twill-adoption",
+  "version": "1.1.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A10",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "48f4181c31167c8c758135c838c6c2d1fa1f9c20b3606680048e5cbe223b8816"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "4ae872c17e1823da56c31c0f7e050b823cc0a8e8da01c22fb7f1aa50972da220"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/10-adoption.en.md",
+  "source_template_sha256": "e8027226e491b131aaceb455a6c7f6bf95a0d650722349c362d0e283e99fc6c3",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

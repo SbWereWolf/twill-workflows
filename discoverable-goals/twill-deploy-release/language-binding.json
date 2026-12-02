@@ -1,0 +1,22 @@
+{
+  "skill": "twill-deploy-release",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "92b504f6700a2403161bd2656e8d8d1f1dbbfc4d30d224c841e636191cafc165"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "6c6de952d0774f9fa8cd79a5515078d56d383491ed7d3fd5130a15673a1fd192"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "00cc78c1828622dcba97e21b544a371bc2a31b01ff3f572a79d24cd2a7a131b6"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

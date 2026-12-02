@@ -1,0 +1,18 @@
+{
+  "id": "C004",
+  "started_at": "2026-11-15T03:24:40.435604+00:00",
+  "duration_seconds": 0.0043690869999863935,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/familiarize/work/RESULT.ru.md",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/familiarize/customer-target/RESULT.ru.md"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "82521432a8618c86d9edf3ec0376db071ae1124be1173664c74082ae91dd71e7  /mnt/data/_twill_language_audit/scenarios-3.0.0/familiarize/work/RESULT.ru.md\n82521432a8618c86d9edf3ec0376db071ae1124be1173664c74082ae91dd71e7  /mnt/data/_twill_language_audit/scenarios-3.0.0/familiarize/customer-target/RESULT.ru.md\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

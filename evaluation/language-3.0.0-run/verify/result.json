@@ -1,0 +1,15 @@
+{
+  "id": "verify",
+  "goal_skill": "twill-verify-result",
+  "started_at": "2026-11-15T03:24:40.523059+00:00",
+  "finished_at": "2026-11-15T03:24:40.560898+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "5906df83780482e8a9a5578687b0ed574ef29d97230d4f4f84ad90d7fa0a4468",
+  "commands": 4,
+  "checks": 5,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

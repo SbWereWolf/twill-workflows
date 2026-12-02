@@ -1,0 +1,13 @@
+{
+  "id": "restore",
+  "goal_skill": "cal-restore-service",
+  "prompt": "Restore a local service via its authorized existing runbook; service is running but consumer health check fails.",
+  "fixture_kind": "synthetic task invitation; bind actual sandbox sources before independent agent evaluation",
+  "required_input_categories": [
+    "task assignment",
+    "identified subject",
+    "existing evidence sources",
+    "actual roles and task root"
+  ],
+  "notes": "No expected answer is embedded. This file is not a claim of executed work."
+}

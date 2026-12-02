@@ -1,0 +1,25 @@
+{
+  "task_id": "SCENARIO-task",
+  "result_refs": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "fba8b43f6e25e9cad9c77d36bd0bd162a4f6fb028f61c1bba3307c61e8130a3b",
+      "actual_observation_ref": "evidence/C005.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "registry/T-001.json",
+      "sha256": "65e332e48376655975e3bd7e1073ab84762b0b57d46a9a513a473b7d21dba3ce",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "delivery_ref": "delivery.json",
+  "disposition": "delivered; self-inspected",
+  "not_independent_acceptance": true,
+  "recipient": "Scenario Customer (test double)"
+}

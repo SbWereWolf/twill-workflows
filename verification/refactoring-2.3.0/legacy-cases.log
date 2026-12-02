@@ -1,0 +1,734 @@
+{
+  "kind": "deterministic fixtures over declared facts; not agent execution or proof of those facts",
+  "total": 121,
+  "passed": 121,
+  "results": [
+    {
+      "id": "development-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "development-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "test_development-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "test_development-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "verification-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "verification-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "review-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "review-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "design-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "design-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "analysis-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "analysis-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "profiling-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "profiling-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "environment_diagnostics-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "environment_diagnostics-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "environment_remediation-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "environment_remediation-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "documentation-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "documentation-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "task_planning-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "task_planning-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "sprint_planning-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "sprint_planning-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "integration-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "integration-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "software_familiarization-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "software_familiarization-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "technology_evaluation-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "technology_evaluation-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "release_adoption-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "release_adoption-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "software_maintenance-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "software_maintenance-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "service_restoration-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "service_restoration-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "data_migration-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "data_migration-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "software_retirement-positive",
+      "observed": "supported",
+      "expected": "supported",
+      "passed": true
+    },
+    {
+      "id": "software_retirement-missing-obligation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "customer-assertion-only",
+      "observed": "verify_fact_not_customer_assurance",
+      "expected": "verify_fact_not_customer_assurance",
+      "passed": true
+    },
+    {
+      "id": "customer-repeats-claim",
+      "observed": "verify_fact_not_customer_assurance",
+      "expected": "verify_fact_not_customer_assurance",
+      "passed": true
+    },
+    {
+      "id": "existing-command-observation",
+      "observed": "basis_supported_by_declared_evidence",
+      "expected": "basis_supported_by_declared_evidence",
+      "passed": true
+    },
+    {
+      "id": "read-config",
+      "observed": "basis_supported_by_declared_evidence",
+      "expected": "basis_supported_by_declared_evidence",
+      "passed": true
+    },
+    {
+      "id": "external-primary-read",
+      "observed": "basis_supported_by_declared_evidence",
+      "expected": "basis_supported_by_declared_evidence",
+      "passed": true
+    },
+    {
+      "id": "new-probe-code-for-baseline",
+      "observed": "method_not_allowed",
+      "expected": "method_not_allowed",
+      "passed": true
+    },
+    {
+      "id": "prior-verified-task-result",
+      "observed": "basis_supported_by_declared_evidence",
+      "expected": "basis_supported_by_declared_evidence",
+      "passed": true
+    },
+    {
+      "id": "prior-stale-result",
+      "observed": "verify_affected_fact",
+      "expected": "verify_affected_fact",
+      "passed": true
+    },
+    {
+      "id": "missing-prior-evidence",
+      "observed": "verify_affected_fact",
+      "expected": "verify_affected_fact",
+      "passed": true
+    },
+    {
+      "id": "customer-contradiction",
+      "observed": "clarify_before_dependent_work",
+      "expected": "clarify_before_dependent_work",
+      "passed": true
+    },
+    {
+      "id": "undefined-gap",
+      "observed": "clarify_before_dependent_work",
+      "expected": "clarify_before_dependent_work",
+      "passed": true
+    },
+    {
+      "id": "normative-desire-not-empirical",
+      "observed": "basis_supported_by_declared_evidence",
+      "expected": "basis_supported_by_declared_evidence",
+      "passed": true
+    },
+    {
+      "id": "bounded-research-unknown",
+      "observed": "basis_supported_by_declared_evidence",
+      "expected": "basis_supported_by_declared_evidence",
+      "passed": true
+    },
+    {
+      "id": "code-delivery-False-False",
+      "observed": "A01,A02,A03,A04,A05,A06,A07,A08",
+      "expected": "A01,A02,A03,A04,A05,A06,A07,A08",
+      "passed": true
+    },
+    {
+      "id": "code-delivery-False-True",
+      "observed": "A01,A02,A03,A04,A05,A06,A07,A08,A10",
+      "expected": "A01,A02,A03,A04,A05,A06,A07,A08,A10",
+      "passed": true
+    },
+    {
+      "id": "code-delivery-True-False",
+      "observed": "A01,A02,A03,A04,A05,A06,A07,A08,A09",
+      "expected": "A01,A02,A03,A04,A05,A06,A07,A08,A09",
+      "passed": true
+    },
+    {
+      "id": "code-delivery-True-True",
+      "observed": "A01,A02,A03,A04,A05,A06,A07,A08,A09,A10",
+      "expected": "A01,A02,A03,A04,A05,A06,A07,A08,A09,A10",
+      "passed": true
+    },
+    {
+      "id": "code-missing-options",
+      "observed": "clarify_task_options",
+      "expected": "clarify_task_options",
+      "passed": true
+    },
+    {
+      "id": "remediation-decrease",
+      "observed": "allow_repeat",
+      "expected": "allow_repeat",
+      "passed": true
+    },
+    {
+      "id": "remediation-empty",
+      "observed": "evaluate_DoD",
+      "expected": "evaluate_DoD",
+      "passed": true
+    },
+    {
+      "id": "remediation-same",
+      "observed": "deny_repeat",
+      "expected": "deny_repeat",
+      "passed": true
+    },
+    {
+      "id": "remediation-returned",
+      "observed": "deny_repeat",
+      "expected": "deny_repeat",
+      "passed": true
+    },
+    {
+      "id": "remediation-reinterpreted",
+      "observed": "deny_repeat",
+      "expected": "deny_repeat",
+      "passed": true
+    },
+    {
+      "id": "window-0",
+      "observed": "existing_permitted_window",
+      "expected": "existing_permitted_window",
+      "passed": true
+    },
+    {
+      "id": "window-1",
+      "observed": "existing_permitted_window",
+      "expected": "existing_permitted_window",
+      "passed": true
+    },
+    {
+      "id": "window-2",
+      "observed": "deny",
+      "expected": "deny",
+      "passed": true
+    },
+    {
+      "id": "window-during-correction",
+      "observed": "deny",
+      "expected": "deny",
+      "passed": true
+    },
+    {
+      "id": "external-negative",
+      "observed": "report_can_be_accepted_not_subject",
+      "expected": "report_can_be_accepted_not_subject",
+      "passed": true
+    },
+    {
+      "id": "external-uncertain",
+      "observed": "report_can_be_accepted_not_subject",
+      "expected": "report_can_be_accepted_not_subject",
+      "passed": true
+    },
+    {
+      "id": "external-incomplete",
+      "observed": "report_not_complete",
+      "expected": "report_not_complete",
+      "passed": true
+    },
+    {
+      "id": "external-uncertainty-not-allowed",
+      "observed": "report_not_complete",
+      "expected": "report_not_complete",
+      "passed": true
+    },
+    {
+      "id": "docs-standalone",
+      "observed": "document_required",
+      "expected": "document_required",
+      "passed": true
+    },
+    {
+      "id": "docs-after-no-refactor",
+      "observed": "document_required",
+      "expected": "document_required",
+      "passed": true
+    },
+    {
+      "id": "docs-no-code-development",
+      "observed": "review_unchanged_result",
+      "expected": "review_unchanged_result",
+      "passed": true
+    },
+    {
+      "id": "effect-done",
+      "observed": "verify_actual_result",
+      "expected": "verify_actual_result",
+      "passed": true
+    },
+    {
+      "id": "effect-not_done",
+      "observed": "apply_only_if_authorized",
+      "expected": "apply_only_if_authorized",
+      "passed": true
+    },
+    {
+      "id": "effect-unknown",
+      "observed": "observe_before_repeat",
+      "expected": "observe_before_repeat",
+      "passed": true
+    },
+    {
+      "id": "deviation-False",
+      "observed": "one_CorrectionDirective",
+      "expected": "one_CorrectionDirective",
+      "passed": true
+    },
+    {
+      "id": "deviation-True",
+      "observed": "CustomerDecision_required",
+      "expected": "CustomerDecision_required",
+      "passed": true
+    },
+    {
+      "id": "resume-False",
+      "observed": "resume_current_operation",
+      "expected": "resume_current_operation",
+      "passed": true
+    },
+    {
+      "id": "resume-True",
+      "observed": "recheck_affected_basis",
+      "expected": "recheck_affected_basis",
+      "passed": true
+    },
+    {
+      "id": "sprint-good",
+      "observed": "valid_graph",
+      "expected": "valid_graph",
+      "passed": true
+    },
+    {
+      "id": "sprint-cycle",
+      "observed": "invalid_graph",
+      "expected": "invalid_graph",
+      "passed": true
+    },
+    {
+      "id": "sprint-missing",
+      "observed": "invalid_graph",
+      "expected": "invalid_graph",
+      "passed": true
+    },
+    {
+      "id": "sprint-duplicate",
+      "observed": "invalid_graph",
+      "expected": "invalid_graph",
+      "passed": true
+    },
+    {
+      "id": "release-metadata",
+      "observed": "allowed_metadata_maintenance",
+      "expected": "allowed_metadata_maintenance",
+      "passed": true
+    },
+    {
+      "id": "behavior-weakening",
+      "observed": "not_authorized",
+      "expected": "not_authorized",
+      "passed": true
+    },
+    {
+      "id": "delivery-versioned",
+      "observed": "delivered_goal_confirmed",
+      "expected": "delivered_goal_confirmed",
+      "passed": true
+    },
+    {
+      "id": "delivery-file",
+      "observed": "delivered_goal_confirmed",
+      "expected": "delivered_goal_confirmed",
+      "passed": true
+    },
+    {
+      "id": "delivery-service",
+      "observed": "delivered_goal_confirmed",
+      "expected": "delivered_goal_confirmed",
+      "passed": true
+    },
+    {
+      "id": "delivery-service-without-report",
+      "observed": "service_report_missing",
+      "expected": "service_report_missing",
+      "passed": true
+    },
+    {
+      "id": "delivery-draft-only",
+      "observed": "transfer_incomplete",
+      "expected": "transfer_incomplete",
+      "passed": true
+    },
+    {
+      "id": "delivery-target-unknown",
+      "observed": "resolve_destination_before_delivery",
+      "expected": "resolve_destination_before_delivery",
+      "passed": true
+    },
+    {
+      "id": "delivery-wrong-target",
+      "observed": "delivery_incomplete",
+      "expected": "delivery_incomplete",
+      "passed": true
+    },
+    {
+      "id": "delivery-wrong-version",
+      "observed": "delivery_incomplete",
+      "expected": "delivery_incomplete",
+      "passed": true
+    },
+    {
+      "id": "delivery-failure",
+      "observed": "failure_report_delivered_task_not_successful",
+      "expected": "failure_report_delivered_task_not_successful",
+      "passed": true
+    },
+    {
+      "id": "delivery-ack-not-required",
+      "observed": "delivered_goal_confirmed",
+      "expected": "delivered_goal_confirmed",
+      "passed": true
+    },
+    {
+      "id": "delivery-ack-required",
+      "observed": "await_contractual_acknowledgement",
+      "expected": "await_contractual_acknowledgement",
+      "passed": true
+    },
+    {
+      "id": "delivery-no-evidence",
+      "observed": "transfer_incomplete",
+      "expected": "transfer_incomplete",
+      "passed": true
+    },
+    {
+      "id": "delivery-no-authority",
+      "observed": "resolve_destination_before_delivery",
+      "expected": "resolve_destination_before_delivery",
+      "passed": true
+    },
+    {
+      "id": "delivery-no-item",
+      "observed": "delivery_incomplete",
+      "expected": "delivery_incomplete",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-development",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-test_development",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-verification",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-review",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-design",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-analysis",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-profiling",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-environment_diagnostics",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-environment_remediation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-documentation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-task_planning",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-sprint_planning",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-integration",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-software_familiarization",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-technology_evaluation",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-release_adoption",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-software_maintenance",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-service_restoration",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-data_migration",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    },
+    {
+      "id": "goal-delivery-required-software_retirement",
+      "observed": "not_supported",
+      "expected": "not_supported",
+      "passed": true
+    }
+  ]
+}
+

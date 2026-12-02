@@ -1,0 +1,62 @@
+[
+  {
+    "series": "measurement",
+    "duration_s": 0.02506547899997713,
+    "resource_output": "wall_s=0.02 user_s=0.02 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C004.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.02893984199999977,
+    "resource_output": "wall_s=0.02 user_s=0.02 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C005.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.02531352699998024,
+    "resource_output": "wall_s=0.02 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C006.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.025818497999807732,
+    "resource_output": "wall_s=0.02 user_s=0.02 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C007.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.026468704000080834,
+    "resource_output": "wall_s=0.02 user_s=0.02 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C008.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.026593728000079864,
+    "resource_output": "wall_s=0.02 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C009.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.026008344000047146,
+    "resource_output": "wall_s=0.02 user_s=0.02 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C010.json"
+  },
+  {
+    "series": "confirmation",
+    "duration_s": 0.02800486599994656,
+    "resource_output": "wall_s=0.02 user_s=0.02 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C011.json"
+  },
+  {
+    "series": "confirmation",
+    "duration_s": 0.025404424000043946,
+    "resource_output": "wall_s=0.02 user_s=0.02 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C012.json"
+  },
+  {
+    "series": "confirmation",
+    "duration_s": 0.027098812000076578,
+    "resource_output": "wall_s=0.02 user_s=0.02 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C013.json"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "C004",
+  "started_at": "2026-11-14T04:22:42.010004+00:00",
+  "duration_seconds": 0.0016995390000147381,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/task/registry/T-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"id\": \"T-001\",\n  \"status\": \"draft\",\n  \"goal\": \"Provide integer multiplication command without altering existing operations\",\n  \"requirements\": [\n    {\n      \"id\": \"M1\",\n      \"meaning\": \"mul 3 -4 returns -12; operand order does not affect arithmetic product\"\n    }\n  ],\n  \"DoR\": [\n    \"current verified baseline identified\",\n    \"task execution assigned by owner\"\n  ],\n  \"DoD\": [\n    \"M1 checked on delivered revision\",\n    \"preserved behavior checks pass\",\n    \"change delivered to designated target\"\n  ],\n  \"verification\": [\n    \"existing arithmetic expectations plus independent integer oracle\"\n  ],\n  \"constraints\": [\n    \"no division\",\n    \"no task auto-start\"\n  ],\n  \"activities\": [\n    \"requirements\",\n    \"source study\",\n    \"solution\",\n    \"checks\",\n    \"implementation\",\n    \"integration\"\n  ],\n  \"destination\": \"to be confirmed in future Task Preparation before dependent work\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

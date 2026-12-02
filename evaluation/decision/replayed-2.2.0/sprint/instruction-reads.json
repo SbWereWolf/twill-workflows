@@ -1,0 +1,34 @@
+[
+  {
+    "path": "discoverable-goals/cal-specify-sprint/SKILL.md",
+    "sha256": "4b507e57393d224239dabd2585b86db2fd413aa1618a61c7727f82f7d303cfc1"
+  },
+  {
+    "path": "discoverable-goals/cal-specify-sprint/binding.en.md",
+    "sha256": "f304168e9f4d9a9d56665cdb89e5267f349f1cda2fafce109e507e8f78c9343e"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "e7dcc3fb5bf521abb718e9fd987d7645f790ef7cdebadf0b6f2abfa0c99a2917"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "04410bfdb19ea8a54d09fdce49238c7beb6c19197d4cb95ac0a0fb707eed3d78"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "f686c5162238cc8e4f888c2730191be9d1b636a78c63bd7fd580e282771c4f38"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "e68b406f7dca55d4eda8169a6cd5be04b5eec410ed8b9a3f7789ddd397bb08bb"
+  },
+  {
+    "path": "internal/skills/cal-sprint-composition/SKILL.md",
+    "sha256": "64a09859fc49b198b8a2aa56f2368f4f6a47e83857f258620a275ce5e7017707"
+  },
+  {
+    "path": "internal/skills/cal-sprint-composition/SKILL.md",
+    "sha256": "64a09859fc49b198b8a2aa56f2368f4f6a47e83857f258620a275ce5e7017707"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "id": "verify",
+  "goal_skill": "cal-verify-result",
+  "started_at": "2026-11-14T05:52:57.602813+00:00",
+  "finished_at": "2026-11-14T05:52:57.631547+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "23e4342845a9efa07e50c54f6b1fdb832f263fe1325b01fbec048789b8599aa1",
+  "commands": 4,
+  "checks": 5,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

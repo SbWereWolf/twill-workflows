@@ -1,0 +1,53 @@
+{
+  "at": "2026-11-13T17:50:23.014821+00:00",
+  "record_status": "proposed",
+  "work_root": "../..",
+  "address": {
+    "task_id": "SUBTRACTION-001",
+    "activity_id": "A06",
+    "phase": "Execution",
+    "operation": "Submission",
+    "role": "Executor"
+  },
+  "contract_ref": {
+    "id": "activities/A06/preparation-plan.json",
+    "uri": "activities/A06/preparation-plan.json",
+    "revision": "ebac7b0ae1c4f0396e7968775c7c949ef8831845ec0059d3b38f8f345ff4a71a",
+    "sha256": "ebac7b0ae1c4f0396e7968775c7c949ef8831845ec0059d3b38f8f345ff4a71a"
+  },
+  "result_ref": {
+    "id": "activities/A06/execution-result.json",
+    "uri": "activities/A06/execution-result.json",
+    "revision": "6a2cff9255786bdff1d3fb71baf098798d8623c5e71c8bccaf423db285be3ec4",
+    "sha256": "6a2cff9255786bdff1d3fb71baf098798d8623c5e71c8bccaf423db285be3ec4"
+  },
+  "result_disposition": "proposed submission; subject checks observed",
+  "evidence_refs": [
+    {
+      "id": "evidence/a05-green.json",
+      "uri": "evidence/a05-green.json",
+      "revision": "423c1dce16c9c2dd8ab105e5629dd9df392f4d45b2f42eea7b7da75b080f7294",
+      "sha256": "423c1dce16c9c2dd8ab105e5629dd9df392f4d45b2f42eea7b7da75b080f7294"
+    }
+  ],
+  "decision_refs": [
+    {
+      "id": "activities/A06/execution-self-inspection.json",
+      "uri": "activities/A06/execution-self-inspection.json",
+      "revision": "b6c42b9d84f6f6caa62e9b7d8c63614948207a52682e26939da5fe8de49b87c9",
+      "sha256": "b6c42b9d84f6f6caa62e9b7d8c63614948207a52682e26939da5fe8de49b87c9"
+    }
+  ],
+  "findings_ref": {
+    "id": "activities/A06/findings-observation.json",
+    "uri": "activities/A06/findings-observation.json",
+    "revision": "e52c9a37f0cb9ec8f43453c2a8f42c2a364608b82ed52ad7e635a9c6283435b2",
+    "sha256": "e52c9a37f0cb9ec8f43453c2a8f42c2a364608b82ed52ad7e635a9c6283435b2"
+  },
+  "requested_continuation": "Inspection/Acceptance by actual authority; next Activity only via laboratory authorization in this experiment",
+  "authorized_continuation": null,
+  "registration_receipt_ref": null,
+  "limitations": [
+    "Lab record, not a registered handoff; same retained context"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "twill-specify-task",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "8abeacd711b15f8d633479abe1b1e4bf7f41e14602f12a3a8781db53b1667eed"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "3a6c80ed3ac652e38289cdfa7c7b19ff97ecc4c87b02eb871a80f4c0795f7d7e"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "fb7a9bea134601829f9a58bb7ec2538539f2eeb84b1a0cfc1be975e6e996c2ac"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

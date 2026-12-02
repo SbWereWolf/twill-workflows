@@ -1,0 +1,22 @@
+{
+  "skill": "twill-diagnose-environment",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "5eaa65dd0aff8c7d4640833223891df03711e759cdf1c8787258b65b596d114b"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "4d0a5b7419706415ecad190b7bf5cc478bf9b00a6a9c52aea96459ec4f097d45"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "1323b99671f301c87f0a6cbaa8d7e3d28b18d84890f00d301e11c5e6493324ca"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

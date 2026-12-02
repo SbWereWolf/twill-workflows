@@ -1,0 +1,56 @@
+[
+  {
+    "name": "claimed name capability absent",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "RED is behavior assertion not load error",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "same checks GREEN",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "documentation example",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "delivered target executes requested behavior",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "test oracle stable after integration",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "report exists at designated target and matches",
+    "passed": true,
+    "evidence_refs": [
+      "C026"
+    ]
+  },
+  {
+    "name": "delivered bytes customer-target/RESULT.ru.md",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "delivered bytes customer-repository/main:greet.py",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "addressed notification reached configured sandbox inbox",
+    "passed": true,
+    "evidence_refs": [
+      "C027"
+    ]
+  }
+]

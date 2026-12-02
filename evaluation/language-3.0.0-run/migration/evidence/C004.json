@@ -1,0 +1,19 @@
+{
+  "id": "C004",
+  "started_at": "2026-11-15T03:24:42.319522+00:00",
+  "duration_seconds": 0.0028419880000001285,
+  "argv": [
+    "wc",
+    "-l",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/migration/data/source.csv",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/migration/data/target.csv"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": " 3 /mnt/data/_twill_language_audit/scenarios-3.0.0/migration/data/source.csv\n 3 /mnt/data/_twill_language_audit/scenarios-3.0.0/migration/data/target.csv\n 6 total\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

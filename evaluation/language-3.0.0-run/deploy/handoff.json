@@ -1,0 +1,25 @@
+{
+  "task_id": "SCENARIO-deploy",
+  "result_refs": [
+    {
+      "kind": "service_report",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "86d981452808b10d65b87affec42354e5abde13f7cbdee50bd930a6213d3e507",
+      "actual_observation_ref": "evidence/C007.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "runtime/calc.pyz",
+      "sha256": "a31af9c34cb45c4e095468c254b26f1a4c7d40f7bec3dab52d0a661c18ca84a0",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "delivery_ref": "delivery.json",
+  "disposition": "delivered; self-inspected",
+  "not_independent_acceptance": true,
+  "recipient": "Scenario Customer (test double)"
+}

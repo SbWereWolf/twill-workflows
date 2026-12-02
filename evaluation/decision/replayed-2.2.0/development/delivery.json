@@ -1,0 +1,42 @@
+{
+  "record_kind": "actual local placement + simulated addressed notification",
+  "task_id": "SCENARIO-development",
+  "recipient": "Scenario Customer (test double)",
+  "items": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "0ee56a70d146a6c0cbfa97710808a2369f56aac338a21065d477d8e53cbeb857",
+      "actual_observation_ref": "evidence/C026.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "versioned_file",
+      "target": "customer-repository/main:greet.py",
+      "delivered_file_ref": "customer-repository/greet.py",
+      "repository_bundle_ref": "target-history.bundle",
+      "revision": "020c6fcd1721636772ba6e8710656fe01066e179",
+      "sha256": "bde10e94bf0aaffbf9f6339c1b903d7bc78cafdd86f3c07b4a3137810ffdad27",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "service": false,
+  "goal_observed_met": true,
+  "review_status": "same-assistant self-inspection; no independent Reviewer Acceptance",
+  "notification": {
+    "channel": "sandbox file inbox",
+    "real_email": false,
+    "sent": true,
+    "acknowledged": null,
+    "message_or_entry_ref": "customer-inbox/H-001.json",
+    "observation_ref": "evidence/C027.json"
+  },
+  "handoff_ref": "handoff.json",
+  "limitations": [
+    "Recipient role is simulated; file saves/readback and subject commands are real.",
+    "No independent agent context was invoked."
+  ]
+}

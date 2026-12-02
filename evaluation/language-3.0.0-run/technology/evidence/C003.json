@@ -1,0 +1,19 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-15T03:24:40.452661+00:00",
+  "duration_seconds": 0.02501003799989121,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/technology/subject/p.py",
+    "X"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "supported X\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

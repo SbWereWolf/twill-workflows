@@ -1,0 +1,22 @@
+{
+  "skill": "twill-maintain-software",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "ac8d62805a5d0a6039075d911ed792d662499340f397f92aa3438d441b14a2f3"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "46c2633e62819411bd1607501ed2a372d8b3f90aa04580cb0309def302c9becb"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "c0346d38eaf42078938a7b06bb449a5d553faf843f9ae00554f2205bd885a3f6"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "C002",
+  "started_at": "2026-11-14T05:52:59.793629+00:00",
+  "duration_seconds": 0.001998081999772694,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/sprint/registry/SPR-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"id\": \"SPR-001\",\n  \"status\": \"draft\",\n  \"goal\": \"Specify schema, implement converter, document converter\",\n  \"task_ids\": [\n    \"A\",\n    \"B\",\n    \"C\"\n  ],\n  \"edges\": [\n    [\n      \"A\",\n      \"B\"\n    ],\n    [\n      \"B\",\n      \"C\"\n    ]\n  ]\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

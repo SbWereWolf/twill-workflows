@@ -1,0 +1,326 @@
+{
+  "version": "3.0.0",
+  "subjects": [
+    {
+      "name": "twill-to-be",
+      "name_ru": "Анализ идеи и условий — TO-BE",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-to-be/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-to-be/subject.json",
+      "consumers": [
+        "development",
+        "software_maintenance"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-as-is",
+      "name_ru": "Изучение текущих условий — AS-IS",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-as-is/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-as-is/subject.json",
+      "consumers": [
+        "development",
+        "software_maintenance"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-solution-planning",
+      "name_ru": "Планирование исполнения требований — проект решения",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-solution-planning/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-solution-planning/subject.json",
+      "consumers": [
+        "development",
+        "design",
+        "software_maintenance"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-red-tests",
+      "name_ru": "Разработка красных тестов",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-red-tests/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-red-tests/subject.json",
+      "consumers": [
+        "development"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-green-implementation",
+      "name_ru": "Разработка решения до GREEN",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-green-implementation/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-green-implementation/subject.json",
+      "consumers": [
+        "development",
+        "software_maintenance"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-refactoring",
+      "name_ru": "Рефакторинг",
+      "version": "1.2.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-refactoring/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-refactoring/subject.json",
+      "consumers": [
+        "development"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-documentation",
+      "name_ru": "Разработка документации",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-documentation/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-documentation/subject.json",
+      "consumers": [
+        "development",
+        "documentation",
+        "software_maintenance"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-integration",
+      "name_ru": "Интеграция решения",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-integration/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-integration/subject.json",
+      "consumers": [
+        "development",
+        "integration"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-publication",
+      "name_ru": "Публикация новой версии",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-publication/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-publication/subject.json",
+      "consumers": [
+        "development"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-adoption",
+      "name_ru": "Внедрение использования",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-adoption/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-adoption/subject.json",
+      "consumers": [
+        "development",
+        "release_adoption"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-codebase-familiarization",
+      "name_ru": "Ознакомление с кодовой базой",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-codebase-familiarization/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-codebase-familiarization/subject.json",
+      "consumers": [
+        "software_familiarization"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-evidence-analysis",
+      "name_ru": "Доказательное исследование",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-evidence-analysis/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-evidence-analysis/subject.json",
+      "consumers": [
+        "analysis",
+        "technology_evaluation"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-external-assessment",
+      "name_ru": "Оценка внешнего результата",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-external-assessment/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-external-assessment/subject.json",
+      "consumers": [
+        "verification",
+        "review",
+        "technology_evaluation"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-failure-diagnostics",
+      "name_ru": "Причинная диагностика",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-failure-diagnostics/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-failure-diagnostics/subject.json",
+      "consumers": [
+        "environment_diagnostics"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-task-contract-authoring",
+      "name_ru": "Создание контракта задачи",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-task-contract-authoring/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-task-contract-authoring/subject.json",
+      "consumers": [
+        "task_planning"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-sprint-composition",
+      "name_ru": "Составление спринта",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-sprint-composition/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-sprint-composition/subject.json",
+      "consumers": [
+        "sprint_planning"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-test-package-development",
+      "name_ru": "Создание самостоятельного тестового пакета",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-test-package-development/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-test-package-development/subject.json",
+      "consumers": [
+        "test_development",
+        "software_maintenance"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-profiling",
+      "name_ru": "Измерение характеристик и ресурсов",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-profiling/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-profiling/subject.json",
+      "consumers": [
+        "profiling"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-environment-change",
+      "name_ru": "Изменение состояния среды",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-environment-change/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-environment-change/subject.json",
+      "consumers": [
+        "environment_remediation"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-service-restoration",
+      "name_ru": "Восстановление услуги",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-service-restoration/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-service-restoration/subject.json",
+      "consumers": [
+        "service_restoration"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-data-migration",
+      "name_ru": "Миграция данных",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-data-migration/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-data-migration/subject.json",
+      "consumers": [
+        "data_migration"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    },
+    {
+      "name": "twill-software-retirement",
+      "name_ru": "Вывод программного обеспечения из использования",
+      "version": "1.0.0",
+      "original_preserved": false,
+      "skill_ref": "../internal/skills/twill-software-retirement/SKILL.md",
+      "descriptor_ref": "../internal/skills/twill-software-retirement/subject.json",
+      "consumers": [
+        "software_retirement"
+      ],
+      "automatic_model_invocation": false,
+      "source_method_preserved": true,
+      "language_binding_revised": true
+    }
+  ]
+}

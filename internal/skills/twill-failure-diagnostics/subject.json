@@ -1,0 +1,302 @@
+{
+  "id": "twill-subject/twill-failure-diagnostics",
+  "version": "1.1.0",
+  "name": "twill-failure-diagnostics",
+  "name_ru": "Причинная диагностика",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "Establish an evidence-supported cause of a bounded failure, or an explicitly permitted unresolved diagnosis, without performing permanent repairs.",
+  "result": "Reproduction and experiment dossier and/or causal report with confirmed/refuted hypotheses, limitations and recommendations.",
+  "inputs": [
+    "Reported symptoms with time/environment identity",
+    "Read-only access to relevant logs/config/source; authorized safe reproducer",
+    "Agreed diagnostic boundaries, causal predicates and policy for unresolved outcomes"
+  ],
+  "result_obligations": [
+    {
+      "id": "N04-R1",
+      "text": "Reported symptoms are distinct from reproduced observations; identities and non-reproduction are explicit."
+    },
+    {
+      "id": "N04-R2",
+      "text": "Alternative falsifiable hypotheses predict distinguishable observations; experiments control relevant variables."
+    },
+    {
+      "id": "N04-R3",
+      "text": "Causal claims survive contracted confirmation/counterexamples and are distinguished from correlation."
+    },
+    {
+      "id": "N04-R4",
+      "text": "Recommendations and final cause status reflect all observations; incomplete required capture is not completion."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N04-M1",
+      "text": "No permanent repair, product edits, live data writes or instrumentation changes are implied by a diagnosis Goal."
+    },
+    {
+      "id": "N04-M2",
+      "text": "Use existing read-only mechanisms or isolated replicas explicitly authorized by the Contract; preserve original facts."
+    },
+    {
+      "id": "N04-M3",
+      "text": "Do not create root-cause certainty by editing the report when confirmation fails."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N04-Q1",
+      "text": "What exactly happened and on which version/environment?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "reported symptom, logs, identities",
+      "record_as": "symptom table",
+      "unknown_action": "Separate unverified report from observed fact."
+    },
+    {
+      "id": "N04-Q2",
+      "text": "What observation separates competing causes?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "hypotheses, controls",
+      "record_as": "experiment predictions",
+      "unknown_action": "Record hypotheses that cannot yet be discriminated."
+    },
+    {
+      "id": "N04-Q3",
+      "text": "What could falsify the leading explanation?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "causal claim and counterexample methods",
+      "record_as": "confirmation plan/result",
+      "unknown_action": "Retain unresolved status when evidence is insufficient."
+    },
+    {
+      "id": "N04-Q4",
+      "text": "Did confirmation actually support the cause?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "exact confirmation receipts",
+      "record_as": "causal reconciliation",
+      "unknown_action": "No recommendation execution or invented positive verdict."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N04-W1",
+      "name": "Identify symptoms and target",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "symptom report, source/runtime identity",
+      "method": "Bound the incident, trace actual logs and qualify source status without deciding its cause.",
+      "result": "intake dossier",
+      "verification": "Evidence supports the described symptom/time.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Continue within read authority.",
+      "serves": [
+        "N04-R1",
+        "N04-R2",
+        "N04-R3",
+        "N04-R4",
+        "N04-M1",
+        "N04-M2",
+        "N04-M3"
+      ]
+    },
+    {
+      "id": "N04-W2",
+      "name": "Reproduce or establish non-reproduction",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted reproducer and capture method",
+      "method": "Run safe read-only observations or authorized replica; capture environment, inputs, actual symptom and completeness.",
+      "result": "reproduction evidence",
+      "verification": "Reproduction command and actual result are linked to target identity.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "A reproduction-only binding returns here for Acceptance.",
+      "serves": [
+        "N04-R1",
+        "N04-R2",
+        "N04-R3",
+        "N04-R4",
+        "N04-M1",
+        "N04-M2",
+        "N04-M3"
+      ]
+    },
+    {
+      "id": "N04-W3",
+      "name": "Execute discriminating experiments",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted reproduction; hypotheses and controls",
+      "method": "State competing predictions, vary only authorized test conditions, and collect distinguishable observations. Do not repair the actual target.",
+      "result": "hypothesis/experiment matrix",
+      "verification": "Each result supports, refutes or fails to distinguish a hypothesis.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Experiment-only binding returns here when its DoD is met.",
+      "serves": [
+        "N04-R1",
+        "N04-R2",
+        "N04-R3",
+        "N04-R4",
+        "N04-M1",
+        "N04-M2",
+        "N04-M3"
+      ]
+    },
+    {
+      "id": "N04-W4",
+      "name": "Form causal explanation",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted experiment evidence",
+      "method": "Relate symptoms to mechanisms and alternatives; state concise inference and exact assumptions.",
+      "result": "draft causal report",
+      "verification": "Correlation alone is not named a confirmed cause.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No production changes.",
+      "serves": [
+        "N04-R1",
+        "N04-R2",
+        "N04-R3",
+        "N04-R4",
+        "N04-M1",
+        "N04-M2",
+        "N04-M3"
+      ]
+    },
+    {
+      "id": "N04-W5",
+      "name": "Confirm and reconcile",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "draft claim IDs and accepted confirmation methods",
+      "method": "Attempt the planned falsification or independent repeat; reconcile root-cause status and recommendations to confirmed/refuted/unresolved observations.",
+      "result": "confirmation record and revised report",
+      "verification": "Every affected claim reflects the result.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Unresolved is acceptable only under original criteria.",
+      "serves": [
+        "N04-R1",
+        "N04-R2",
+        "N04-R3",
+        "N04-R4",
+        "N04-M1",
+        "N04-M2",
+        "N04-M3"
+      ]
+    },
+    {
+      "id": "N04-W6",
+      "name": "Deliver diagnosis",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "all applicable dossiers and report",
+      "method": "State the diagnosis, proof boundary and deferred remediation options; keep proposed fixes separate from performed work.",
+      "result": "diagnosis Result",
+      "verification": "Coverage, revision links, causal support and exclusions checked.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Return for Twill Inspection.",
+      "serves": [
+        "N04-R1",
+        "N04-R2",
+        "N04-R3",
+        "N04-R4",
+        "N04-M1",
+        "N04-M2",
+        "N04-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N04-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Reported symptoms with time/environment identity; Read-only access to relevant logs/config/source; authorized safe reproducer; Agreed diagnostic boundaries, causal predicates and policy for unresolved outcomes.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N04-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N04-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N04-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N04-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N04-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N04-EDOD1",
+        "condition": "Reported symptoms are distinct from reproduced observations; identities and non-reproduction are explicit.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N04-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N04-EDOD2",
+        "condition": "Alternative falsifiable hypotheses predict distinguishable observations; experiments control relevant variables.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N04-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N04-EDOD3",
+        "condition": "Causal claims survive contracted confirmation/counterexamples and are distinguished from correlation.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N04-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N04-EDOD4",
+        "condition": "Recommendations and final cause status reflect all observations; incomplete required capture is not completion.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N04-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "An incident-restoration Task is a different Goal. Diagnostic reproductions are not permission to leave the service changed.",
+  "source_ids": [
+    "POISE:environment_diagnostics",
+    "SRE"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "60ea32df8c35a702dcd2c01e9b141dc8f7b5c4da4ff5db03915e8334b8cb1b52"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "150acbf04438ffa90738e9cc96c164d7a3f24d4f9758d75475e416bf6ad4cf87"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

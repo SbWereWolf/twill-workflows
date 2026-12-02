@@ -1,0 +1,17 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-15T03:24:42.317583+00:00",
+  "duration_seconds": 0.0016751559999192978,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/migration/data/target.csv"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "id,value\nA,10\nA,10\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

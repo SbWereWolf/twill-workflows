@@ -1,0 +1,17 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-15T03:24:41.660873+00:00",
+  "duration_seconds": 0.0024296509998293914,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/deploy/prior-verified.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"release\": \"R\",\n  \"sha256\": \"a31af9c34cb45c4e095468c254b26f1a4c7d40f7bec3dab52d0a661c18ca84a0\",\n  \"producer\": \"synthetic prior task record; applicability is established by actual checks in this run\",\n  \"verified\": true,\n  \"basis\": \"fixed copied known release artifact; actual identity rechecked now\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

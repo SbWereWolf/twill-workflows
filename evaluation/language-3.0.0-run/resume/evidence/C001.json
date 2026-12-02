@@ -1,0 +1,17 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-15T03:24:43.372181+00:00",
+  "duration_seconds": 0.0024838279998675716,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/resume/handoff-input.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"task_id\": \"RESUME-T\",\n  \"activity_id\": \"RESUME-T-implementation\",\n  \"phase\": \"Execution\",\n  \"operation\": \"Work\",\n  \"work_step\": \"verify-current\",\n  \"contract_id\": \"CONTRACT-7\",\n  \"window_count\": 1,\n  \"findings_register_id\": \"FR-7\",\n  \"outstanding\": [],\n  \"prior_evidence\": {\n    \"result_sha256\": \"20e2fe812815a4c63d0f91e0a1b7d7f19a74dfaffd06a750eacf1cffe593d330\",\n    \"command\": \"sub 7 2\",\n    \"stdout\": \"5\\n\"\n  },\n  \"source_sha256\": \"ecdfa436561d04c07eb012aadc1414dbe74297d7126b1bffd4f41e114eaac133\",\n  \"accepted_preparation_ref\": \"prior/plan.json\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

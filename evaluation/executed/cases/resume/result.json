@@ -1,0 +1,15 @@
+{
+  "id": "resume",
+  "goal_skill": "cal-code-development",
+  "started_at": "2026-11-14T04:22:42.435776+00:00",
+  "finished_at": "2026-11-14T04:22:42.483112+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "bb689ff5372c7eccc19d2df28661b1d9b10bf74dd9b601141f67549f3bb47eb0",
+  "commands": 6,
+  "checks": 6,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

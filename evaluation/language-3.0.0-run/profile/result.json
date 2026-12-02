@@ -1,0 +1,15 @@
+{
+  "id": "profile",
+  "goal_skill": "twill-profile-software",
+  "started_at": "2026-11-15T03:24:40.783246+00:00",
+  "finished_at": "2026-11-15T03:24:41.097281+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "65780ed042c14da41421e80ae0a53946077a426f3f2ea7d9cc4ef36a3cf251fd",
+  "commands": 16,
+  "checks": 6,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

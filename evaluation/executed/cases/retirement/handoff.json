@@ -1,0 +1,25 @@
+{
+  "task_id": "SCENARIO-retirement",
+  "result_refs": [
+    {
+      "kind": "service_report",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "3be7d91de3c8ddfef1bbdaf4b5632ea56e0b2c24eb40b53eb91c42810c2a02fb",
+      "actual_observation_ref": "evidence/C009.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "schedule.conf",
+      "sha256": "159d02c1a2d0ec31c4d9bff15214d2cfd35107d6892c15baaf74b459fd241532",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "delivery_ref": "delivery.json",
+  "disposition": "delivered; self-inspected",
+  "not_independent_acceptance": true,
+  "recipient": "Scenario Customer (test double)"
+}

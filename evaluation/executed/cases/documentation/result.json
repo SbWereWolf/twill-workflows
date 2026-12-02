@@ -1,0 +1,15 @@
+{
+  "id": "documentation",
+  "goal_skill": "cal-write-documentation",
+  "started_at": "2026-11-14T04:22:39.764906+00:00",
+  "finished_at": "2026-11-14T04:22:39.887688+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "bad0b2bf082966be4eda71ab6a590c0b88d70334c2d9fa975ab284583aaa533c",
+  "commands": 8,
+  "checks": 8,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

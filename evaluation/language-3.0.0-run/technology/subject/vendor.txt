@@ -1,0 +1,1 @@
+Package P version 2 supports X and Y.

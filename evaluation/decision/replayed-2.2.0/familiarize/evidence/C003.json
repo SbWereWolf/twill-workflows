@@ -1,0 +1,21 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-14T05:52:57.523900+00:00",
+  "duration_seconds": 0.015562227999907918,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/familiarize/subject/calc.py",
+    "sub",
+    "7",
+    "2"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "5\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

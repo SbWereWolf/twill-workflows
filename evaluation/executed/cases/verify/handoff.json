@@ -1,0 +1,18 @@
+{
+  "task_id": "SCENARIO-verify",
+  "result_refs": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "9574c1baedabfde7a970f9107e381b6409e3bd7eace2714ae4d69746dc5268b2",
+      "actual_observation_ref": "evidence/C003.json",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "delivery_ref": "delivery.json",
+  "disposition": "delivered; self-inspected",
+  "not_independent_acceptance": true,
+  "recipient": "Scenario Customer (test double)"
+}

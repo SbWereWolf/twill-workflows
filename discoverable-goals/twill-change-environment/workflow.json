@@ -1,0 +1,94 @@
+{
+  "id": "environment_remediation",
+  "name": "twill-change-environment",
+  "name_ru": "Изменение или исправление среды",
+  "goal": "Achieve an explicitly required environment/tool state through authorized changes.",
+  "result": "Actual target state with desired-state/no-regression proof and effect ledger.",
+  "initial_inputs": {
+    "desired_state": "Target predicates and preservation constraints",
+    "target": "Actual environment and change authority"
+  },
+  "steps": [
+    {
+      "id": "baseline",
+      "subject": "twill-environment-change",
+      "activity_goal": "Capture actual baseline without changes",
+      "requires": [
+        "desired_state",
+        "target"
+      ],
+      "provides": [
+        "environment_baseline"
+      ],
+      "segment": "baseline",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-environment-change/SKILL.md",
+      "subject_sha256": "a50ce8b23879cb99bc65ea85d2fe31b363a6712911a3c4f833a6938323c7069b",
+      "activity_template_ref": "bindings/baseline.json"
+    },
+    {
+      "id": "change",
+      "subject": "twill-environment-change",
+      "activity_goal": "Apply and verify the authorized change",
+      "requires": [
+        "desired_state",
+        "target",
+        "environment_baseline"
+      ],
+      "provides": [
+        "environment_result"
+      ],
+      "segment": "change",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-environment-change/SKILL.md",
+      "subject_sha256": "a50ce8b23879cb99bc65ea85d2fe31b363a6712911a3c4f833a6938323c7069b",
+      "activity_template_ref": "bindings/change.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "current_effect_identity",
+    "desired_state_verified",
+    "preservation_verified",
+    "authorized_actions_only",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "Not diagnosis-only, release deployment or Twill finding remediation. Successful rollback is not desired-state success.",
+  "source_ids": [
+    "POISE:environment_remediation"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "environment_baseline",
+      "environment_result"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

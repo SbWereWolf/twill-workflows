@@ -1,0 +1,17 @@
+{
+  "id": "C002",
+  "started_at": "2026-11-14T04:22:39.731698+00:00",
+  "duration_seconds": 0.001593393999996806,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/design/subject/manifest.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"name\": \"calc\",\n  \"version\": \"0.3.0\",\n  \"entry\": \"calc.py:main\",\n  \"commands\": [\n    \"concat\",\n    \"add\",\n    \"sub\"\n  ]\n}",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

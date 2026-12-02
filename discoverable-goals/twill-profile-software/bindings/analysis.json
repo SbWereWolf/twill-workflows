@@ -1,0 +1,40 @@
+{
+  "kind": "Goal-local ActivityTemplate binding; record convention, not a Twill entity/API",
+  "version": "2.0.0",
+  "goal_id": "profiling",
+  "node_id": "analysis",
+  "activity_goal": "Analyze, confirm and reconcile claims",
+  "base_subject": {
+    "ref": "../../../internal/skills/twill-profiling/subject.json",
+    "sha256": "0f710514e0947507c5cc1feaf797827095f7d7ded87adf0d4738be0716fd4271"
+  },
+  "execution_scope": {
+    "steps": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "result": "Analysis, actual confirmation and reconciled profiling report."
+  },
+  "required_input_bindings": {
+    "measurement_goal": "measurement_goal",
+    "profile_baseline": "profile_baseline",
+    "measurements": "measurements"
+  },
+  "output_bindings": [
+    "profile_report"
+  ],
+  "goal_rules_ref": "../binding.en.md",
+  "four_gates": {
+    "Preparation.DoR": "Verified understanding for the selected question/result boundary, relevant inputs, roles and task mechanism; no requirement to already own the future result.",
+    "Preparation.DoD": "SMAR immediate plan and concrete execution gates/methods for exactly the selected subject Result, with Reviewer decision.",
+    "Execution.DoR": "Accepted preparation, actual applicable input/evidence revisions and permissions; every relied-on factual premise independently verified or reused from verified Task material.",
+    "Execution.DoD": "Analysis, actual confirmation and reconciled profiling report. Evidence supports the selected original criteria and Goal; Twill acceptance and no outstanding mandatory Findings are required."
+  },
+  "policy_precedence": "Latest Customer assignment and explicit Goal binding define subject requirements; inherited method assumptions are not route obligations. Twill rules, current authority and frozen active Contracts remain unchanged.",
+  "twill_invariants_overrides": [],
+  "requires_any": [],
+  "when": "required",
+  "understanding_policy_ref": "../../../language/policies/UNDERSTANDING.en.md"
+}

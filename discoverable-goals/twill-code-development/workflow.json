@@ -1,0 +1,294 @@
+{
+  "id": "development",
+  "name": "twill-code-development",
+  "name_ru": "Разработка кода с обязательной интеграцией",
+  "goal": "Implement and integrate the assigned change into the designated target; deliver the verified Result and notify the Customer. Publish/adopt only when explicitly selected.",
+  "result": "Verified integrated change delivered at the designated target with Customer notification; requested release/use outcomes when selected.",
+  "initial_inputs": {
+    "request": "Intent and Customer Goal",
+    "source": "Starting code/repository",
+    "rules": "Applicable rules",
+    "target": "Integration target and permission"
+  },
+  "steps": [
+    {
+      "id": "A01",
+      "subject": "twill-to-be",
+      "activity_goal": "Establish TO-BE",
+      "requires": [
+        "request"
+      ],
+      "provides": [
+        "requirements"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-to-be/SKILL.md",
+      "subject_sha256": "5d138d342e9bfab4f58135ca6de5c4ec979d8cb1e9abcec5e56504906d2d655f",
+      "activity_template_ref": "bindings/A01.json"
+    },
+    {
+      "id": "A02",
+      "subject": "twill-as-is",
+      "activity_goal": "Establish AS-IS",
+      "requires": [
+        "requirements",
+        "source"
+      ],
+      "provides": [
+        "baseline"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-as-is/SKILL.md",
+      "subject_sha256": "7722d5daa9d8d7ff7a1820b78de20fd2680e9ef99cae6a08db0707e0f972bc90",
+      "activity_template_ref": "bindings/A02.json"
+    },
+    {
+      "id": "A03",
+      "subject": "twill-solution-planning",
+      "activity_goal": "Plan the engineering solution",
+      "requires": [
+        "requirements",
+        "baseline",
+        "rules"
+      ],
+      "provides": [
+        "design"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-solution-planning/SKILL.md",
+      "subject_sha256": "52e007b19c248b6242af19d1ea0159d5d8737c92b23d10267b10ca22f42c0c11",
+      "activity_template_ref": "bindings/A03.json"
+    },
+    {
+      "id": "A04",
+      "subject": "twill-red-tests",
+      "activity_goal": "Create meaningful RED",
+      "requires": [
+        "requirements",
+        "baseline",
+        "design"
+      ],
+      "provides": [
+        "tests"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-red-tests/SKILL.md",
+      "subject_sha256": "cbf53fab2615b37c456a4bc468a781df068c02a29225169db9be82c9f299d81b",
+      "activity_template_ref": "bindings/A04.json"
+    },
+    {
+      "id": "A05",
+      "subject": "twill-green-implementation",
+      "activity_goal": "Implement GREEN",
+      "requires": [
+        "requirements",
+        "baseline",
+        "design",
+        "tests"
+      ],
+      "provides": [
+        "implementation"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-green-implementation/SKILL.md",
+      "subject_sha256": "a3a671fe800cc7e567ca1b6044544a8253c1360c5cc9fc06f937e6dacae97ff6",
+      "activity_template_ref": "bindings/A05.json"
+    },
+    {
+      "id": "A06",
+      "subject": "twill-refactoring",
+      "activity_goal": "Establish source-grounded structural improvement or evidenced unchanged/restored GREEN",
+      "requires": [
+        "implementation",
+        "tests"
+      ],
+      "provides": [
+        "effective_source"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-refactoring/SKILL.md",
+      "subject_sha256": "70f5e116915258e21f17353f20a330d999b6289985c657b7aa98d27c90a3c834",
+      "activity_template_ref": "bindings/A06.json"
+    },
+    {
+      "id": "A07",
+      "subject": "twill-documentation",
+      "activity_goal": "Account for whole-Task documentation",
+      "requires": [
+        "requirements",
+        "baseline",
+        "effective_source",
+        "tests"
+      ],
+      "provides": [
+        "documentation"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-documentation/SKILL.md",
+      "subject_sha256": "eb7fa728eae0a2a2115f34231131465ffdf5c4b6140f185b7b72aae3dafb9991",
+      "activity_template_ref": "bindings/A07.json"
+    },
+    {
+      "id": "A08",
+      "subject": "twill-integration",
+      "activity_goal": "Integrate and verify candidate",
+      "requires": [
+        "requirements",
+        "baseline",
+        "effective_source",
+        "documentation",
+        "target"
+      ],
+      "provides": [
+        "candidate"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-integration/SKILL.md",
+      "subject_sha256": "04de1d50bbd9e9e9c99f7b55ca837c9e9674eea1aa9ea40ea92b7604ec3c5ec3",
+      "activity_template_ref": "bindings/A08.json"
+    },
+    {
+      "id": "A09",
+      "subject": "twill-publication",
+      "activity_goal": "Publish exact candidate",
+      "requires": [
+        "candidate",
+        "publication_channel"
+      ],
+      "provides": [
+        "release"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-publication/SKILL.md",
+      "subject_sha256": "b570856fe84a7be3dd7f35614db0fea992493ee2d79015b9762e901d3128c935",
+      "activity_template_ref": "bindings/A09.json",
+      "when": "publish"
+    },
+    {
+      "id": "A10",
+      "subject": "twill-adoption",
+      "activity_goal": "Establish actual use",
+      "requires": [
+        "candidate",
+        "requirements",
+        "documentation",
+        "adoption_target"
+      ],
+      "provides": [
+        "adopted_result"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-adoption/SKILL.md",
+      "subject_sha256": "48f4181c31167c8c758135c838c6c2d1fa1f9c20b3606680048e5cbe223b8816",
+      "activity_template_ref": "bindings/A10.json",
+      "when": "adopt",
+      "requires_any": [
+        [
+          "release"
+        ],
+        [
+          "published_release_ref"
+        ]
+      ]
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "mandatory_selected_results_accounted",
+    "behavior_verified",
+    "integration_target_verified",
+    "all_selected_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "This is the explicitly selected full route, not the default meaning of every coding request. Do not turn deployment-only or documentation-only into this Goal.",
+  "source_ids": [
+    "POISE:development",
+    "CUSTOMER:integration-required",
+    "ORIGINAL:twill-code-development"
+  ],
+  "notes": "A01–A08 mandatory result slots; applicable verified incoming results may be reused. A09/A10 are explicit Task-creation options, not inferred side effects. New facts cannot mutate accepted contracts. No optional action may be inferred from readiness. Final Task delivery is always required; publish/adopt are optional product lifecycle actions, not a delivery opt-out.",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "task_options": {
+    "publish": {
+      "type": "boolean",
+      "required_at_task_creation": true
+    },
+    "adopt": {
+      "type": "boolean",
+      "required_at_task_creation": true
+    },
+    "published_release_ref": {
+      "required_when": "adopt=true and publish=false",
+      "meaning": "Verified accessible artifact identical to the integrated candidate; no automatic publication permission."
+    }
+  },
+  "conditional_inputs": {
+    "publish": [
+      "publication_channel"
+    ],
+    "adopt": [
+      "adoption_target"
+    ],
+    "adopt_without_publish": [
+      "published_release_ref"
+    ]
+  },
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "conditional_completion_predicates": {
+    "publish": [
+      "published_candidate_identity_verified"
+    ],
+    "adopt": [
+      "effective_entrypoint_version_verified",
+      "intended_use_observed"
+    ]
+  },
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "requirements",
+      "baseline",
+      "design",
+      "tests",
+      "implementation",
+      "effective_source",
+      "documentation",
+      "candidate",
+      "release",
+      "adopted_result"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

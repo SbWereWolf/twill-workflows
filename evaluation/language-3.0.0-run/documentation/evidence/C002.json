@@ -1,0 +1,17 @@
+{
+  "id": "C002",
+  "started_at": "2026-11-15T03:24:40.683641+00:00",
+  "duration_seconds": 0.002518193000014435,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/documentation/subject/manifest.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"name\": \"calc\",\n  \"version\": \"0.3.0\",\n  \"entry\": \"calc.py:main\",\n  \"commands\": [\n    \"concat\",\n    \"add\",\n    \"sub\"\n  ]\n}",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

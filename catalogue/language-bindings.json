@@ -1,0 +1,225 @@
+{
+  "language_version": "2.0.0",
+  "bindings": [
+    {
+      "skill": "twill-change-environment",
+      "ref": "discoverable-goals/twill-change-environment/language-binding.json",
+      "sha256": "78ab077f4179253af826278684c7ff687f168d195e8f4243ab2a23dda4569dfd"
+    },
+    {
+      "skill": "twill-code-development",
+      "ref": "discoverable-goals/twill-code-development/language-binding.json",
+      "sha256": "c4010072a3a716ec595559d45fd8f8dc40824a1601e8ce0667c80f5dd665f6a0"
+    },
+    {
+      "skill": "twill-deploy-release",
+      "ref": "discoverable-goals/twill-deploy-release/language-binding.json",
+      "sha256": "27f2e3e3065ae239c3f368f70ce7e1ec174a864e91b929999e25f83cbb757da1"
+    },
+    {
+      "skill": "twill-design-solution",
+      "ref": "discoverable-goals/twill-design-solution/language-binding.json",
+      "sha256": "a864a188f28230bd5992e6a2eef5b1e7cfa9a760cbf0c11a6c7ca61045933003"
+    },
+    {
+      "skill": "twill-develop-tests",
+      "ref": "discoverable-goals/twill-develop-tests/language-binding.json",
+      "sha256": "6ff4f010d742f27bb857e3cc0a99e899628e3a35f0eb231d75a31757baa2db62"
+    },
+    {
+      "skill": "twill-diagnose-environment",
+      "ref": "discoverable-goals/twill-diagnose-environment/language-binding.json",
+      "sha256": "8e73d108f20614b2fc7d5fb3cf33af0042c44a2937af11bec24cb6c8bf00e24f"
+    },
+    {
+      "skill": "twill-evaluate-technology",
+      "ref": "discoverable-goals/twill-evaluate-technology/language-binding.json",
+      "sha256": "a016fe952a3a6329214929717c51852a830e34ce2e9531bc29a1d7047895890b"
+    },
+    {
+      "skill": "twill-integrate-results",
+      "ref": "discoverable-goals/twill-integrate-results/language-binding.json",
+      "sha256": "f5078e753b6150dc815226614f5c331b4ea7c11133130a914e61da7a81fd8cc6"
+    },
+    {
+      "skill": "twill-maintain-software",
+      "ref": "discoverable-goals/twill-maintain-software/language-binding.json",
+      "sha256": "ab88b61b526b247649850e546aedb0381715141a45b38402c6221466bac50cbf"
+    },
+    {
+      "skill": "twill-migrate-data",
+      "ref": "discoverable-goals/twill-migrate-data/language-binding.json",
+      "sha256": "c998ae4c9553ee18778147f7245e2b47b98dd11ec0b7455df7dec505b47d93c0"
+    },
+    {
+      "skill": "twill-profile-software",
+      "ref": "discoverable-goals/twill-profile-software/language-binding.json",
+      "sha256": "5f9e77ceeeff269d8871aa2d82b2c1dae03a2abb1f49373e4f75c9dbcda6dad7"
+    },
+    {
+      "skill": "twill-research",
+      "ref": "discoverable-goals/twill-research/language-binding.json",
+      "sha256": "d7c5ac1fae302993d5fe9eb69836b2dd10be832f1aba926bed7fa2ea5a720d36"
+    },
+    {
+      "skill": "twill-restore-service",
+      "ref": "discoverable-goals/twill-restore-service/language-binding.json",
+      "sha256": "13f35e003b7f0de252eb818b00e1a7b9e11e3c017516a40504b2300985373cd9"
+    },
+    {
+      "skill": "twill-retire-software",
+      "ref": "discoverable-goals/twill-retire-software/language-binding.json",
+      "sha256": "fa74d08ed58453a670e4bf9a6380b93235be852e1e416ff894990be17a2a1148"
+    },
+    {
+      "skill": "twill-review-result",
+      "ref": "discoverable-goals/twill-review-result/language-binding.json",
+      "sha256": "f15fa85ffbf522608223cbfd51598879a8626565ae85853ec71229e36d0d9470"
+    },
+    {
+      "skill": "twill-specify-sprint",
+      "ref": "discoverable-goals/twill-specify-sprint/language-binding.json",
+      "sha256": "7d21cee4ba06e5dbc123b19ea3c1f7b280f60b1a5b8fe9ea0404b3f7f2a81ac1"
+    },
+    {
+      "skill": "twill-specify-task",
+      "ref": "discoverable-goals/twill-specify-task/language-binding.json",
+      "sha256": "ed5a9bc0e580c5dd59600388b51a227feadb12906999e37000a0c634116fedef"
+    },
+    {
+      "skill": "twill-understand-software",
+      "ref": "discoverable-goals/twill-understand-software/language-binding.json",
+      "sha256": "0130dc90e3af95dae39340d9bad287027cfb1920e2325bd922dd935478406451"
+    },
+    {
+      "skill": "twill-verify-result",
+      "ref": "discoverable-goals/twill-verify-result/language-binding.json",
+      "sha256": "299c04d24257b1898da1f5e99953cf3393409c51fdcb3e9d34811aab06ef66d5"
+    },
+    {
+      "skill": "twill-write-documentation",
+      "ref": "discoverable-goals/twill-write-documentation/language-binding.json",
+      "sha256": "92722be06956248aa2c15f62330303d21cee6b74f177c4ce1eab7164b9b577a9"
+    },
+    {
+      "skill": "twill-activity",
+      "ref": "internal/skills/twill-activity/language-binding.json",
+      "sha256": "aede05b52a33f5f4eb2512409ad18e05ddd4f65c2858c0d8529df37b6909d7cb"
+    },
+    {
+      "skill": "twill-adoption",
+      "ref": "internal/skills/twill-adoption/language-binding.json",
+      "sha256": "889e30d3fd41be9f288f274c8fb5f042903eb0fb34ad5848b1c3c1170bea9a1b"
+    },
+    {
+      "skill": "twill-as-is",
+      "ref": "internal/skills/twill-as-is/language-binding.json",
+      "sha256": "89862c7a0c68ff16699e8607bdf90892abeaee9202f0eb1df62b5663c34a47be"
+    },
+    {
+      "skill": "twill-codebase-familiarization",
+      "ref": "internal/skills/twill-codebase-familiarization/language-binding.json",
+      "sha256": "5b4d290f296e889a4698ac0cc5fe69dcb318b25ac687e081e31393a86bacac19"
+    },
+    {
+      "skill": "twill-data-migration",
+      "ref": "internal/skills/twill-data-migration/language-binding.json",
+      "sha256": "1d50c8b2e24a13bc73d2a600f2f68e0b5f5abb95280101b38b456c8a29a910d1"
+    },
+    {
+      "skill": "twill-documentation",
+      "ref": "internal/skills/twill-documentation/language-binding.json",
+      "sha256": "6cc347d804c08f0e7a2b380f5c450ee6e4de0dd1d424a3d1661d4d0e40dc1b6a"
+    },
+    {
+      "skill": "twill-environment-change",
+      "ref": "internal/skills/twill-environment-change/language-binding.json",
+      "sha256": "f5d69ef0b1cb98780490b6bad7f0027885dbb21412204d984b4b8b5882974ea0"
+    },
+    {
+      "skill": "twill-evidence-analysis",
+      "ref": "internal/skills/twill-evidence-analysis/language-binding.json",
+      "sha256": "92fa71024a69c39da5ebf2d9eed0c86df1691774562cbeae9f475ab279ab3665"
+    },
+    {
+      "skill": "twill-external-assessment",
+      "ref": "internal/skills/twill-external-assessment/language-binding.json",
+      "sha256": "0c13714c3ac96e849e4ac098225d68ebcead3a2736f8c28bfcebbb31d9f378aa"
+    },
+    {
+      "skill": "twill-failure-diagnostics",
+      "ref": "internal/skills/twill-failure-diagnostics/language-binding.json",
+      "sha256": "925edf002e2d07b58bc4760ea5aad98af5170b7684859bc45bdecd2ec95cd71d"
+    },
+    {
+      "skill": "twill-green-implementation",
+      "ref": "internal/skills/twill-green-implementation/language-binding.json",
+      "sha256": "d220785b98e7bcbb3072a1ad5c36290cc5c295dbb2a1ebdea41d804413f5851b"
+    },
+    {
+      "skill": "twill-integration",
+      "ref": "internal/skills/twill-integration/language-binding.json",
+      "sha256": "9d95605b06dd6e56a5a55a4887f13c8fd6c7de5f8938c363f0fbc2bcc65a730a"
+    },
+    {
+      "skill": "twill-profiling",
+      "ref": "internal/skills/twill-profiling/language-binding.json",
+      "sha256": "9bf2635ea7fbb301547b5e0c00c1560a8a5e33d428037c006107c3eabd1ceea7"
+    },
+    {
+      "skill": "twill-publication",
+      "ref": "internal/skills/twill-publication/language-binding.json",
+      "sha256": "3877a90895fe44095a4c68f56225485a393d6e194489bddab68d8b0822165568"
+    },
+    {
+      "skill": "twill-red-tests",
+      "ref": "internal/skills/twill-red-tests/language-binding.json",
+      "sha256": "50b7d93e750625d49eed853c4c32b2e33fb67e5d772d553eb78123d72df34866"
+    },
+    {
+      "skill": "twill-refactoring",
+      "ref": "internal/skills/twill-refactoring/language-binding.json",
+      "sha256": "6bc898f39d6a6ffad87541e055ef50af95f3a660675facfbc42d6ff45c67d1dd"
+    },
+    {
+      "skill": "twill-service-restoration",
+      "ref": "internal/skills/twill-service-restoration/language-binding.json",
+      "sha256": "32974d86b76c44eeab28163684b846c4711050c299156a51fb605c0b4b4a4237"
+    },
+    {
+      "skill": "twill-software-retirement",
+      "ref": "internal/skills/twill-software-retirement/language-binding.json",
+      "sha256": "1d3ea7aa5ebd578f8606bfcb91447205a450f67321106712ab3543c17be8e039"
+    },
+    {
+      "skill": "twill-solution-planning",
+      "ref": "internal/skills/twill-solution-planning/language-binding.json",
+      "sha256": "fa0173d73cafa84038bad2b35783e86354694b3bd681b4a6892ec0b3f73f3b53"
+    },
+    {
+      "skill": "twill-sprint-composition",
+      "ref": "internal/skills/twill-sprint-composition/language-binding.json",
+      "sha256": "c9e7990d4a72550c76f5d7544ce34f5f3a3961a97732633464e3ebe7834cf6e9"
+    },
+    {
+      "skill": "twill-task-contract-authoring",
+      "ref": "internal/skills/twill-task-contract-authoring/language-binding.json",
+      "sha256": "2c0faaf62d5c6bd0c926239ee6811af322d0934f3e8f9e1bb1adec8d3ebe89e4"
+    },
+    {
+      "skill": "twill-test-package-development",
+      "ref": "internal/skills/twill-test-package-development/language-binding.json",
+      "sha256": "a508924f9ceef9635c3721aafefe75be6b3ef93a33a4d602be5cd19f1a82d3d8"
+    },
+    {
+      "skill": "twill-to-be",
+      "ref": "internal/skills/twill-to-be/language-binding.json",
+      "sha256": "ad157c6c204a0a36850df7da941804e46a3a1abe00fb053714ef3ae3872964be"
+    },
+    {
+      "skill": "twill-any-work",
+      "ref": "discoverable-goals/twill-any-work/language-binding.json",
+      "sha256": "233865063a565e24d48211a2c48c437cee90f9c9c6084da45a666427d447fa60"
+    }
+  ]
+}

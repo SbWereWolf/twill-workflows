@@ -1,0 +1,1 @@
+{"goal": "Specify a subtraction CLI interface without implementation", "alternatives": ["sub LEFT RIGHT", "calculate --operator minus LEFT RIGHT"], "criteria": ["preserve existing command shape", "explicit operand order", "unambiguous errors"], "decision_authority": "Reviewer selection delegated by synthetic Customer using the stated criteria"}

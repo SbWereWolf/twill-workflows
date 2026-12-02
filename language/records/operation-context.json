@@ -1,0 +1,78 @@
+{
+  "record_status": "template",
+  "record_note": "Portable invocation example. host_capabilities may identify task-files/readback/notification under existing assignment or the mandatory managed owner. No separate Twill API is required. Missing is not approved empty.",
+  "address": {
+    "task_id": null,
+    "activity_id": null,
+    "phase": null,
+    "operation": null,
+    "role": null
+  },
+  "activity_type": null,
+  "state_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "assignment_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "handoff_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "contract_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "activity_template_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "admission_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "input_refs": [],
+  "result_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "findings_register_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "evidence_refs": [],
+  "resume": {
+    "work_step_id": null,
+    "accepted_work_step_refs": []
+  },
+  "host_capabilities": {
+    "state_authority": null,
+    "read_artifact": null,
+    "submit_result": null,
+    "register_handoff": null,
+    "record_decision": null,
+    "transition": null
+  },
+  "approved_empty_refs": [],
+  "language_version": "2.0.0",
+  "language_manifest_ref": "language/LANGUAGE-MANIFEST.json",
+  "language_reference_base": "package_root, distinct from Task work_root"
+}

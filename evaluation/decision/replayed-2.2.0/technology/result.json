@@ -1,0 +1,15 @@
+{
+  "id": "technology",
+  "goal_skill": "cal-evaluate-technology",
+  "started_at": "2026-11-14T05:52:57.547597+00:00",
+  "finished_at": "2026-11-14T05:52:57.602136+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "82e6a6fc41e3a170cd09f083e6f1540e74f371ce8c602bb1f92b17c5c92718c2",
+  "commands": 6,
+  "checks": 5,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

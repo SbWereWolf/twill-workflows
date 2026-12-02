@@ -1,0 +1,179 @@
+{
+  "from_package": "CAL Workflows 2.3.0",
+  "to_package": "Twill Workflows 2.3.1",
+  "source_archive_sha256": "4fb39088a2797c05692f0387398cdb7b2ea5c6fa14a9bf40015b8be6a0efd1f9",
+  "mapping": [
+    {
+      "from": "cal-change-environment",
+      "to": "twill-change-environment"
+    },
+    {
+      "from": "cal-code-development",
+      "to": "twill-code-development"
+    },
+    {
+      "from": "cal-deploy-release",
+      "to": "twill-deploy-release"
+    },
+    {
+      "from": "cal-design-solution",
+      "to": "twill-design-solution"
+    },
+    {
+      "from": "cal-develop-tests",
+      "to": "twill-develop-tests"
+    },
+    {
+      "from": "cal-diagnose-environment",
+      "to": "twill-diagnose-environment"
+    },
+    {
+      "from": "cal-evaluate-technology",
+      "to": "twill-evaluate-technology"
+    },
+    {
+      "from": "cal-integrate-results",
+      "to": "twill-integrate-results"
+    },
+    {
+      "from": "cal-maintain-software",
+      "to": "twill-maintain-software"
+    },
+    {
+      "from": "cal-migrate-data",
+      "to": "twill-migrate-data"
+    },
+    {
+      "from": "cal-profile-software",
+      "to": "twill-profile-software"
+    },
+    {
+      "from": "cal-research",
+      "to": "twill-research"
+    },
+    {
+      "from": "cal-restore-service",
+      "to": "twill-restore-service"
+    },
+    {
+      "from": "cal-retire-software",
+      "to": "twill-retire-software"
+    },
+    {
+      "from": "cal-review-result",
+      "to": "twill-review-result"
+    },
+    {
+      "from": "cal-specify-sprint",
+      "to": "twill-specify-sprint"
+    },
+    {
+      "from": "cal-specify-task",
+      "to": "twill-specify-task"
+    },
+    {
+      "from": "cal-understand-software",
+      "to": "twill-understand-software"
+    },
+    {
+      "from": "cal-verify-result",
+      "to": "twill-verify-result"
+    },
+    {
+      "from": "cal-write-documentation",
+      "to": "twill-write-documentation"
+    },
+    {
+      "from": "cal-activity",
+      "to": "twill-activity"
+    },
+    {
+      "from": "cal-adoption",
+      "to": "twill-adoption"
+    },
+    {
+      "from": "cal-as-is",
+      "to": "twill-as-is"
+    },
+    {
+      "from": "cal-codebase-familiarization",
+      "to": "twill-codebase-familiarization"
+    },
+    {
+      "from": "cal-data-migration",
+      "to": "twill-data-migration"
+    },
+    {
+      "from": "cal-documentation",
+      "to": "twill-documentation"
+    },
+    {
+      "from": "cal-environment-change",
+      "to": "twill-environment-change"
+    },
+    {
+      "from": "cal-evidence-analysis",
+      "to": "twill-evidence-analysis"
+    },
+    {
+      "from": "cal-external-assessment",
+      "to": "twill-external-assessment"
+    },
+    {
+      "from": "cal-failure-diagnostics",
+      "to": "twill-failure-diagnostics"
+    },
+    {
+      "from": "cal-green-implementation",
+      "to": "twill-green-implementation"
+    },
+    {
+      "from": "cal-integration",
+      "to": "twill-integration"
+    },
+    {
+      "from": "cal-profiling",
+      "to": "twill-profiling"
+    },
+    {
+      "from": "cal-publication",
+      "to": "twill-publication"
+    },
+    {
+      "from": "cal-red-tests",
+      "to": "twill-red-tests"
+    },
+    {
+      "from": "cal-refactoring",
+      "to": "twill-refactoring"
+    },
+    {
+      "from": "cal-service-restoration",
+      "to": "twill-service-restoration"
+    },
+    {
+      "from": "cal-software-retirement",
+      "to": "twill-software-retirement"
+    },
+    {
+      "from": "cal-solution-planning",
+      "to": "twill-solution-planning"
+    },
+    {
+      "from": "cal-sprint-composition",
+      "to": "twill-sprint-composition"
+    },
+    {
+      "from": "cal-task-contract-authoring",
+      "to": "twill-task-contract-authoring"
+    },
+    {
+      "from": "cal-test-package-development",
+      "to": "twill-test-package-development"
+    },
+    {
+      "from": "cal-to-be",
+      "to": "twill-to-be"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "task_id": "SCENARIO-migration",
+  "result_refs": [
+    {
+      "kind": "service_report",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "c7d9f330018528c3a76c07ab570f878d06c839cc0e94072a86bd5056f2f14b53",
+      "actual_observation_ref": "evidence/C013.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "data/target.csv",
+      "sha256": "2227858029ce13236d035303593db6bdddbae2da8b181d12d62cffdd2d0da956",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "delivery_ref": "delivery.json",
+  "disposition": "delivered; self-inspected",
+  "not_independent_acceptance": true,
+  "recipient": "Scenario Customer (test double)"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "development",
+  "goal_skill": "cal-code-development",
+  "started_at": "2026-11-14T04:22:42.055235+00:00",
+  "finished_at": "2026-11-14T04:22:42.434655+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "215ca9af0352b00946296dedd29caeb84cd0aa42b4944dc961b6d47cc27e3548",
+  "commands": 27,
+  "checks": 10,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 1,
+  "notes": []
+}

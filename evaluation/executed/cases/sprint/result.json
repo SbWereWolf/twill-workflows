@@ -1,0 +1,15 @@
+{
+  "id": "sprint",
+  "goal_skill": "cal-specify-sprint",
+  "started_at": "2026-11-14T04:22:42.021476+00:00",
+  "finished_at": "2026-11-14T04:22:42.054588+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "4cf64b161839c890f1d50aa6d6a104ff02ad0709598846a8466bdf7e7a4feefc",
+  "commands": 7,
+  "checks": 13,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 1,
+  "notes": []
+}

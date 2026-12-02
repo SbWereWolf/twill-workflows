@@ -1,0 +1,29 @@
+[
+  {
+    "id": "OBS-D01",
+    "origin": "old workflow contract",
+    "observed": "2.0.0 completion predicates required goal work but not delivery for every public goal",
+    "change": "D01-D05 shared delivery policy and required final predicates in all 20 workflows"
+  },
+  {
+    "id": "OBS-T01",
+    "origin": "new test runner",
+    "observed": "First draft of profile trial notified before copying secondary measurements artifact",
+    "change": "Copy all artifacts before notifying; added destination-byte checks before notification and independent output validator",
+    "result": "Corrected before final run; preliminary PASS is not used as final delivery evidence"
+  },
+  {
+    "id": "OBS-T02",
+    "origin": "fixture packaging",
+    "observed": "Copied historical README referenced two docs initially omitted from fixture",
+    "change": "Included exact original docs and their hashes; repeated all 16 trials",
+    "result": "Final link validation is required"
+  },
+  {
+    "id": "LIMIT-AI",
+    "origin": "available tools",
+    "observed": "No invocable independent model/subagent tool; searched available integrations, no installed runner",
+    "change": "No invented agent calls; assisted sandbox execution explicitly labelled",
+    "result": "Independent agent evaluation remains unperformed"
+  }
+]

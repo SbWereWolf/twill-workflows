@@ -1,0 +1,439 @@
+{
+  "basis": "Customer universal delivery instruction + execute sixteen scenarios",
+  "entries": [
+    {
+      "path": "ARCHITECTURE.ru.md",
+      "change": "modified"
+    },
+    {
+      "path": "language/policies/COMPOSITION.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "language/policies/DELIVERY.en.md",
+      "change": "added"
+    },
+    {
+      "path": "DELIVERY.ru.md",
+      "change": "added"
+    },
+    {
+      "path": "MIGRATION.ru.md",
+      "change": "modified"
+    },
+    {
+      "path": "README.ru.md",
+      "change": "modified"
+    },
+    {
+      "path": "TRACEABILITY.ru.md",
+      "change": "modified"
+    },
+    {
+      "path": "language/records/delivery-record.template.json",
+      "change": "added"
+    },
+    {
+      "path": "catalogue/goals.json",
+      "change": "modified"
+    },
+    {
+      "path": "catalogue/subjects.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-change-environment/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-change-environment/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-change-environment/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-code-development/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-code-development/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-code-development/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-deploy-release/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-deploy-release/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-deploy-release/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-design-solution/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-design-solution/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-design-solution/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-develop-tests/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-develop-tests/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-develop-tests/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-diagnose-environment/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-diagnose-environment/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-diagnose-environment/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-evaluate-technology/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-evaluate-technology/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-evaluate-technology/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-integrate-results/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-integrate-results/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-integrate-results/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-maintain-software/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-maintain-software/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-maintain-software/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-migrate-data/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-migrate-data/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-migrate-data/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-profile-software/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-profile-software/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-profile-software/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-research/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-research/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-research/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-restore-service/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-restore-service/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-restore-service/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-retire-software/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-retire-software/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-retire-software/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-review-result/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-review-result/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-review-result/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-specify-sprint/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-specify-sprint/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-specify-sprint/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-specify-task/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-specify-task/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-specify-task/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-understand-software/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-understand-software/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-understand-software/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-verify-result/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-verify-result/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-verify-result/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-write-documentation/SKILL.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-write-documentation/binding.en.md",
+      "change": "modified"
+    },
+    {
+      "path": "discoverable-goals/cal-write-documentation/workflow.json",
+      "change": "modified"
+    },
+    {
+      "path": "evaluation/README.ru.md",
+      "change": "modified"
+    },
+    {
+      "path": "evaluation/SCENARIOS.ru.md",
+      "change": "modified"
+    },
+    {
+      "path": "evaluation/executed/REPORT.ru.md",
+      "change": "added"
+    },
+    {
+      "path": "evaluation/executed/delivery-check.json",
+      "change": "added"
+    },
+    {
+      "path": "evaluation/expected/answers.json",
+      "change": "modified"
+    },
+    {
+      "path": "evaluation/expected/scenario-outcomes.json",
+      "change": "modified"
+    },
+    {
+      "path": "evaluation/fixtures/calculator/ORIGIN.json",
+      "change": "added"
+    },
+    {
+      "path": "evaluation/fixtures/calculator/README.md",
+      "change": "added"
+    },
+    {
+      "path": "evaluation/fixtures/calculator/calc.py",
+      "change": "added"
+    },
+    {
+      "path": "evaluation/fixtures/calculator/calc.pyz",
+      "change": "added"
+    },
+    {
+      "path": "evaluation/fixtures/calculator/docs/operations.ru.md",
+      "change": "added"
+    },
+    {
+      "path": "evaluation/fixtures/calculator/docs/requirements-map.json",
+      "change": "added"
+    },
+    {
+      "path": "evaluation/fixtures/calculator/docs/usage.ru.md",
+      "change": "added"
+    },
+    {
+      "path": "evaluation/inputs/cases.json",
+      "change": "modified"
+    },
+    {
+      "path": "provenance/LATEST-DECISIONS.ru.md",
+      "change": "modified"
+    },
+    {
+      "path": "provenance/delivery-change.json",
+      "change": "added"
+    },
+    {
+      "path": "provenance/history-2.0.0/README.md",
+      "change": "added"
+    },
+    {
+      "path": "provenance/history-2.0.0/README.ru.md",
+      "change": "added"
+    },
+    {
+      "path": "provenance/history-2.0.0/REPORT.ru.md",
+      "change": "added"
+    },
+    {
+      "path": "provenance/history-2.0.0/SCENARIOS.ru.md",
+      "change": "added"
+    },
+    {
+      "path": "provenance/history-2.0.0/answers.json",
+      "change": "added"
+    },
+    {
+      "path": "provenance/history-2.0.0/cases.json",
+      "change": "added"
+    },
+    {
+      "path": "provenance/history-2.0.0/scenario-outcomes.json",
+      "change": "added"
+    },
+    {
+      "path": "tools/package_check.py",
+      "change": "modified"
+    },
+    {
+      "path": "tools/policy_checks.py",
+      "change": "modified"
+    },
+    {
+      "path": "tools/run_scenarios.py",
+      "change": "added"
+    },
+    {
+      "path": "tools/verify_scenario_deliveries.py",
+      "change": "added"
+    },
+    {
+      "path": "verification/REPORT.ru.md",
+      "change": "modified"
+    },
+    {
+      "path": "verification/decision-cases-2.1.0.json",
+      "change": "added"
+    },
+    {
+      "path": "verification/deliveries-2.1.0.json",
+      "change": "added"
+    },
+    {
+      "path": "verification/delivery-observations.json",
+      "change": "added"
+    },
+    {
+      "path": "verification/discovery-2.1.0.json",
+      "change": "added"
+    },
+    {
+      "path": "verification/source-preservation.json",
+      "change": "added"
+    },
+    {
+      "path": "verification/structure-2.1.0.json",
+      "change": "added"
+    },
+    {
+      "path": "verification/test_delivery.py",
+      "change": "added"
+    },
+    {
+      "path": "verification/test_package.py",
+      "change": "modified"
+    },
+    {
+      "path": "verification/test_scenario_delivery.py",
+      "change": "added"
+    },
+    {
+      "path": "verification/unit-tests-2.1.0.log",
+      "change": "added"
+    }
+  ],
+  "case_outputs": "evaluation/executed/cases (separate complete trial outputs)",
+  "no_skill_engine_implemented": true
+}

@@ -1,0 +1,17 @@
+{
+  "id": "C002",
+  "started_at": "2026-11-15T03:24:40.449954+00:00",
+  "duration_seconds": 0.00243545099988296,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/technology/subject/capabilities.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\"package\":\"P\",\"version\":2,\"formats\":[\"X\"]}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

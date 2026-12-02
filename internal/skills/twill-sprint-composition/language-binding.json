@@ -1,0 +1,22 @@
+{
+  "skill": "twill-sprint-composition",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "e313f5912e4596a08b8697eb17c279871cdc6249b241fb75bf8588785b538236"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "77ce0620e10ce7547e3592ae261618319f6ef65f72803a685b01861a734740b3"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "c819f82e84c5da31fa3d594bb72ca0f452e7bd36eeabe9dec635caed6d83a7f2"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

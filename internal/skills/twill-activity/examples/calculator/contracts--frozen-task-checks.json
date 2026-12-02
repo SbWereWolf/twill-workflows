@@ -1,0 +1,29 @@
+{
+  "commit": "49b02101237c669be75ab439b8771275e7b16d14",
+  "files": {
+    "calculator/tests/test_task.py": "ed2adf4757b8abf23d25d1c32ff0479ad51f1366704599ce76d454e10cfec29a",
+    "calculator/tests/support.py": "0b3cdbee88e69521f09bea706736571b6c9f04dd9a386475d0b057107fd31b61"
+  },
+  "mapping": {
+    "R1": [
+      "test_r1_integers",
+      "test_r1_signed",
+      "test_r1_large_carry"
+    ],
+    "R2": [
+      "test_r2_decimal_exactness",
+      "test_r2_unequal_scale",
+      "test_r2_zero_canonical",
+      "test_r2_normalization"
+    ],
+    "R3": [
+      "test_r3_missing_operand",
+      "test_r3_extra_operand"
+    ],
+    "R4": [
+      "test_r4_invalid_left",
+      "test_r4_invalid_right",
+      "test_r4_length_limit"
+    ]
+  }
+}

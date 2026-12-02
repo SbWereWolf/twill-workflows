@@ -1,0 +1,32 @@
+{
+  "record_kind": "actual local placement + simulated addressed notification",
+  "task_id": "SCENARIO-review",
+  "recipient": "Scenario Customer (test double)",
+  "items": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "6af969e03f6057483e6a1a4451b054767d4555819ef09876309cecca48667aa3",
+      "actual_observation_ref": "evidence/C004.json",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "service": false,
+  "goal_observed_met": true,
+  "review_status": "same-assistant self-inspection; no independent Reviewer Acceptance",
+  "notification": {
+    "channel": "sandbox file inbox",
+    "real_email": false,
+    "sent": true,
+    "acknowledged": null,
+    "message_or_entry_ref": "customer-inbox/H-001.json",
+    "observation_ref": "evidence/C005.json"
+  },
+  "handoff_ref": "handoff.json",
+  "limitations": [
+    "Recipient role is simulated; file saves/readback and subject commands are real.",
+    "No independent agent context was invoked."
+  ]
+}

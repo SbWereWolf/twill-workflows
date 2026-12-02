@@ -1,0 +1,9 @@
+{
+  "baseline": "dde412dbce78b8049ebb21170db86a712fa273ab",
+  "feature": "052d30243e565ad23879bfea2fd55b39aadd0338",
+  "integrated": "f54c20151b793a463521f9b8649be15d516e58f6",
+  "target": "customer-repository/main",
+  "test_sha256": "b4c1b3964b9ab47df0c17a0169a63c78df651fc553e08e10d4cd094438cffc37",
+  "publish": false,
+  "adopt": false
+}

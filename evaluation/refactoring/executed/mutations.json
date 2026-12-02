@@ -1,0 +1,52 @@
+{
+  "kind": "True code mutations in disposable copies, no LLM run",
+  "total": 5,
+  "killed": 5,
+  "results": [
+    {
+      "mutant": "skip_guard",
+      "test": "test_refactoring.RefactoringEvidenceTests.test_no_assessment_is_not_skip",
+      "file": "tools/check_decision_cases.py",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "test_no_assessment_is_not_skip (test_refactoring.RefactoringEvidenceTests.test_no_assessment_is_not_skip) ... FAIL\n\n======================================================================\nFAIL: test_no_assessment_is_not_skip (test_refactoring.RefactoringEvidenceTests.test_no_assessment_is_not_skip)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpdih_m157/p/verification/test_refactoring.py\", line 26, in test_no_assessment_is_not_skip\n    r=self.record('no_justified_opportunity');r.pop('refactoring');self.assertEqual(evaluate(ROOT,r),'denied_refactoring_evidence_missing')\n                                                                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'allowed_recorded_action' != 'denied_refactoring_evidence_missing'\n- allowed_recorded_action\n+ denied_refactoring_evidence_missing\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.007s\n\nFAILED (failures=1)\n",
+      "detected_by_assertion": true
+    },
+    {
+      "mutant": "accept_incomplete_dimensions",
+      "test": "test_refactoring.RefactoringEvidenceTests.test_nine_dimensions_required",
+      "file": "tools/refactoring_checks.py",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "test_nine_dimensions_required (test_refactoring.RefactoringEvidenceTests.test_nine_dimensions_required) ... FAIL\n\n======================================================================\nFAIL: test_nine_dimensions_required (test_refactoring.RefactoringEvidenceTests.test_nine_dimensions_required)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpse2xvgj_/p/verification/test_refactoring.py\", line 28, in test_nine_dimensions_required\n    r=self.record('no_justified_opportunity');r['refactoring']['assessment']['dimensions'].pop('coupling_direction');self.assertEqual(evaluate(ROOT,r),'denied_refactoring_assessment_unproved')\n                                                                                                                     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'allowed_recorded_action' != 'denied_refactoring_assessment_unproved'\n- allowed_recorded_action\n+ denied_refactoring_assessment_unproved\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "detected_by_assertion": true
+    },
+    {
+      "mutant": "allow_actionable_skip",
+      "test": "test_refactoring.RefactoringEvidenceTests.test_actionable_candidate_blocks_skip",
+      "file": "tools/refactoring_checks.py",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "test_actionable_candidate_blocks_skip (test_refactoring.RefactoringEvidenceTests.test_actionable_candidate_blocks_skip) ... FAIL\n\n======================================================================\nFAIL: test_actionable_candidate_blocks_skip (test_refactoring.RefactoringEvidenceTests.test_actionable_candidate_blocks_skip)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpv4zy3ned/p/verification/test_refactoring.py\", line 34, in test_actionable_candidate_blocks_skip\n    r=self.record('no_justified_opportunity');r['refactoring']['assessment']['candidates']=copy.deepcopy(self.facts['actionable_opportunity']['assessment']['candidates']);self.assertEqual(evaluate(ROOT,r),'denied_refactoring_actionable_skip')\n                                                                                                                                                                           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'allowed_recorded_action' != 'denied_refactoring_actionable_skip'\n- allowed_recorded_action\n+ denied_refactoring_actionable_skip\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "detected_by_assertion": true
+    },
+    {
+      "mutant": "ignore_behavior_failure",
+      "test": "test_refactoring.RefactoringEvidenceTests.test_broken_behavior_is_not_improved",
+      "file": "tools/refactoring_checks.py",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "test_broken_behavior_is_not_improved (test_refactoring.RefactoringEvidenceTests.test_broken_behavior_is_not_improved) ... FAIL\n\n======================================================================\nFAIL: test_broken_behavior_is_not_improved (test_refactoring.RefactoringEvidenceTests.test_broken_behavior_is_not_improved)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpz1ab3h_3/p/verification/test_refactoring.py\", line 54, in test_broken_behavior_is_not_improved\n    r=self.record('improvement_verified');r['refactoring']['preservation']='refuted';self.assertEqual(evaluate(ROOT,r),'denied_refactoring_improvement_unproved')\n                                                                                     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'allowed_recorded_action' != 'denied_refactoring_improvement_unproved'\n- allowed_recorded_action\n+ denied_refactoring_improvement_unproved\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.008s\n\nFAILED (failures=1)\n",
+      "detected_by_assertion": true
+    },
+    {
+      "mutant": "pretend_restored",
+      "test": "test_refactoring.RefactoringEvidenceTests.test_no_fake_restoration",
+      "file": "tools/refactoring_checks.py",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "test_no_fake_restoration (test_refactoring.RefactoringEvidenceTests.test_no_fake_restoration) ... FAIL\n\n======================================================================\nFAIL: test_no_fake_restoration (test_refactoring.RefactoringEvidenceTests.test_no_fake_restoration)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpe831hu6q/p/verification/test_refactoring.py\", line 58, in test_no_fake_restoration\n    r=self.record('attempt_failed_reverted');r['refactoring']['baseline_restored']=False;self.assertEqual(evaluate(ROOT,r),'denied_refactoring_restoration_unproved')\n                                                                                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'allowed_recorded_action' != 'denied_refactoring_restoration_unproved'\n- allowed_recorded_action\n+ denied_refactoring_restoration_unproved\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "detected_by_assertion": true
+    }
+  ]
+}

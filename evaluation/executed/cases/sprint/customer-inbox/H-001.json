@@ -1,0 +1,45 @@
+{
+  "to": "Scenario Customer (test double)",
+  "task": "SCENARIO-sprint",
+  "result": [
+    {
+      "kind": "file",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "a02b99211455bdff466ec6a4b8bb61c148e08d3867416873b1074a94c2fa15a6",
+      "actual_observation_ref": "evidence/C006.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "registry/A.json",
+      "sha256": "8984bb1cc9b778b17aa075d6398d635e7d35cd1d6f321648115c09e47c257a0d",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "registry/B.json",
+      "sha256": "cd572ce907c7756ee562ba5182b3793e35cfb5bcbd402dc0be4e748610cd5d2d",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "registry/C.json",
+      "sha256": "78b858d0103bed17fca978d0cafffa9f1e38d6c816157d2282d327c8c1dd3887",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "file",
+      "target": "registry/SPR-001.json",
+      "sha256": "e9eceeec95c6e063fce0925155c73fe104c02331c3db349f54ffb7be6ac408d4",
+      "identity_matches": true,
+      "accessible": true
+    }
+  ],
+  "goal_observed_met": true,
+  "notice": "Delivered for inspection. This is not a claim of human acknowledgement."
+}

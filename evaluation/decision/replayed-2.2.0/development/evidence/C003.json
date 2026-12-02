@@ -1,0 +1,19 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-14T05:52:59.820145+00:00",
+  "duration_seconds": 0.0014660289998573717,
+  "argv": [
+    "git",
+    "config",
+    "user.name",
+    "CAL scenario"
+  ],
+  "cwd": "working",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

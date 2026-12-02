@@ -1,0 +1,172 @@
+{
+  "id": "software_maintenance",
+  "name": "twill-maintain-software",
+  "name_ru": "Сопровождение: ограниченное изменение ПО",
+  "goal": "Perform the assigned corrective/adaptive maintenance change against known behavior and a defined compatibility objective.",
+  "result": "Verified maintainable code change and documentation against the specified maintenance objective; release/use only if separately selected.",
+  "initial_inputs": {
+    "maintenance_request": "Bounded desired behavior/compatibility obligations and reason for change",
+    "source": "Existing version and known failure/context evidence",
+    "rules": "Applicable engineering/preservation rules"
+  },
+  "steps": [
+    {
+      "id": "requirements",
+      "subject": "twill-to-be",
+      "activity_goal": "Clarify the actual changed obligation",
+      "requires": [
+        "maintenance_request"
+      ],
+      "provides": [
+        "requirements"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-to-be/SKILL.md",
+      "subject_sha256": "5d138d342e9bfab4f58135ca6de5c4ec979d8cb1e9abcec5e56504906d2d655f",
+      "activity_template_ref": "bindings/requirements.json"
+    },
+    {
+      "id": "baseline",
+      "subject": "twill-as-is",
+      "activity_goal": "Establish the relevant existing behavior",
+      "requires": [
+        "requirements",
+        "source"
+      ],
+      "provides": [
+        "baseline"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-as-is/SKILL.md",
+      "subject_sha256": "7722d5daa9d8d7ff7a1820b78de20fd2680e9ef99cae6a08db0707e0f972bc90",
+      "activity_template_ref": "bindings/baseline.json"
+    },
+    {
+      "id": "design",
+      "subject": "twill-solution-planning",
+      "activity_goal": "Design the maintenance change",
+      "requires": [
+        "requirements",
+        "baseline",
+        "rules"
+      ],
+      "provides": [
+        "design"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-solution-planning/SKILL.md",
+      "subject_sha256": "52e007b19c248b6242af19d1ea0159d5d8737c92b23d10267b10ca22f42c0c11",
+      "activity_template_ref": "bindings/design.json"
+    },
+    {
+      "id": "tests",
+      "subject": "twill-test-package-development",
+      "activity_goal": "Provide valid checks and preservation coverage",
+      "requires": [
+        "requirements",
+        "baseline",
+        "design"
+      ],
+      "provides": [
+        "tests"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-test-package-development/SKILL.md",
+      "subject_sha256": "8b47cc83adb218ba2b06d881d8009a231c41f51286abd0b3a22a1d48211bf809",
+      "activity_template_ref": "bindings/tests.json"
+    },
+    {
+      "id": "implementation",
+      "subject": "twill-green-implementation",
+      "activity_goal": "Apply the maintenance change and prove checks",
+      "requires": [
+        "requirements",
+        "baseline",
+        "design",
+        "tests"
+      ],
+      "provides": [
+        "implementation"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-green-implementation/SKILL.md",
+      "subject_sha256": "a3a671fe800cc7e567ca1b6044544a8253c1360c5cc9fc06f937e6dacae97ff6",
+      "activity_template_ref": "bindings/implementation.json"
+    },
+    {
+      "id": "documentation",
+      "subject": "twill-documentation",
+      "activity_goal": "Account for maintenance documentation",
+      "requires": [
+        "requirements",
+        "baseline",
+        "implementation",
+        "tests"
+      ],
+      "provides": [
+        "documentation"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-documentation/SKILL.md",
+      "subject_sha256": "eb7fa728eae0a2a2115f34231131465ffdf5c4b6140f185b7b72aae3dafb9991",
+      "activity_template_ref": "bindings/documentation.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "maintenance_objective_verified",
+    "compatibility_verified",
+    "evidence_current",
+    "documentation_accounted",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "Not endless operation, incident recovery, root-cause research without a defined change, or automatic rollout. Existing accepted requirements/baseline are reused without reenactment.",
+  "source_ids": [
+    "ISO14764",
+    "ISO12207"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "requirements",
+      "baseline",
+      "design",
+      "tests",
+      "implementation",
+      "documentation"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

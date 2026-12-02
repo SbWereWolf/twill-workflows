@@ -1,0 +1,21 @@
+{
+  "id": "C020",
+  "started_at": "2026-11-15T03:24:43.251856+00:00",
+  "duration_seconds": 0.011540514999978768,
+  "argv": [
+    "git",
+    "merge",
+    "--no-ff",
+    "FETCH_HEAD",
+    "-m",
+    "Integrate named greeting"
+  ],
+  "cwd": "customer-repository",
+  "exit_code": 0,
+  "stdout": "Merge made by the 'ort' strategy.\n README.md     | 4 +++-\n greet.py      | 2 +-\n test_greet.py | 6 ++++++\n 3 files changed, 10 insertions(+), 2 deletions(-)\n create mode 100644 test_greet.py\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

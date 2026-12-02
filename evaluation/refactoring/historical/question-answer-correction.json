@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-13T17:50:45.590078+00:00",
+  "record_status": "proposed",
+  "supersedes_fields_in": {
+    "id": "activities/A06/execution-result.json",
+    "uri": "activities/A06/execution-result.json",
+    "revision": "6a2cff9255786bdff1d3fb71baf098798d8623c5e71c8bccaf423db285be3ec4",
+    "sha256": "6a2cff9255786bdff1d3fb71baf098798d8623c5e71c8bccaf423db285be3ec4"
+  },
+  "reason": "Q3-Q5 shorthand answers did not match the actual template question IDs; original record preserved",
+  "corrected_answers": {
+    "A06-Q1": "No material remaining duplication or reuse deficiency in the touched numeric pipeline",
+    "A06-Q2": "No improvement claim; selected no-opportunity disposition",
+    "A06-Q3": "No quantitative claim, so workload/uncertainty method inapplicable",
+    "A06-Q4": "Exact unchanged A05 commit f81e303 and its source hash proceed downstream",
+    "A06-Q5": "No code/test changes since recorded GREEN; applicable evidence retained"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "design",
+  "goal_skill": "cal-design-solution",
+  "started_at": "2026-11-14T05:52:57.679144+00:00",
+  "finished_at": "2026-11-14T05:52:57.710187+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "54f03def98b637e7a276fb3d1ee9e2b7429f53e779859b8692889c9e8877fe58",
+  "commands": 6,
+  "checks": 5,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

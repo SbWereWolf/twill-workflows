@@ -1,0 +1,79 @@
+{
+  "id": "data_migration",
+  "name": "twill-migrate-data",
+  "name_ru": "Миграция данных с проверкой целостности",
+  "goal": "Move/transform the specified data population and prove the required integrity and cutover state.",
+  "result": "Reconciled source-target population with effect/checkpoint and actual use/cutover facts.",
+  "initial_inputs": {
+    "population": "Authorized source/target, snapshot/range and consistency policy",
+    "mapping": "Source/target schemas and required transformation properties; an existing approved mapping may be supplied, otherwise establish and agree the concrete mapping in Preparation before live transfer.",
+    "migration_authority": "Transfer/cutover permissions, replay and actual recovery methods"
+  },
+  "steps": [
+    {
+      "id": "migrate",
+      "subject": "twill-data-migration",
+      "activity_goal": "Migrate and reconcile",
+      "requires": [
+        "population",
+        "mapping",
+        "migration_authority"
+      ],
+      "provides": [
+        "migration_result"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-data-migration/SKILL.md",
+      "subject_sha256": "d169de7635d28152cd7c888474fbb17e134cab1603ad19663f5d679eb6e80670",
+      "activity_template_ref": "bindings/migrate.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "population_complete",
+    "key_content_invariants_verified",
+    "exceptions_accounted",
+    "cutover_state_correct",
+    "no_unauthorized_source_deletion",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "Not a code-release stage and not blanket authority to delete source or adopt unknown transformations.",
+  "source_ids": [
+    "SWEBOK",
+    "ISO12207"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "migration_result"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

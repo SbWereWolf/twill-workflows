@@ -1,0 +1,22 @@
+{
+  "skill": "twill-integrate-results",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "ae0e31bfa1f51e9744e5966b2928f861c0a840457fe524bd2df8264e62f2d29a"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "30a81cc5a38f9e2565488d9d165543af3434ee37aea8d651c1f3af4be34a9680"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "78d0347d0500ddede77fb6c79fa97d8256118b9c495e1c35fd8762a3ca87558c"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

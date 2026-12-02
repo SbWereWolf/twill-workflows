@@ -1,0 +1,79 @@
+{
+  "id": "release_adoption",
+  "name": "twill-deploy-release",
+  "name_ru": "Развёртывание готового выпуска",
+  "goal": "Apply an already accepted published release and verify intended use on the authorized target.",
+  "result": "Actual target use of the specified release with entry-point/version evidence.",
+  "initial_inputs": {
+    "release": "Accepted published artifact and verifiable identity",
+    "target": "Target state, authorized application method and permissions",
+    "use_contract": "Intended-use predicates, compatible runbook/docs and preservation constraints"
+  },
+  "steps": [
+    {
+      "id": "adopt",
+      "subject": "twill-adoption",
+      "activity_goal": "Apply and observe the supplied release",
+      "requires": [
+        "release",
+        "target",
+        "use_contract"
+      ],
+      "provides": [
+        "adopted_release"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-adoption/SKILL.md",
+      "subject_sha256": "48f4181c31167c8c758135c838c6c2d1fa1f9c20b3606680048e5cbe223b8816",
+      "activity_template_ref": "bindings/adopt.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "artifact_matches_accepted_release",
+    "effective_entrypoint_version",
+    "required_use_verified",
+    "scope_effects_accounted",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "No reimplementation, artificial RED/GREEN or implied publication of a private build. Missing published-release input is a genuine gate, not permission to run unrelated Activities.",
+  "source_ids": [
+    "ISO12207",
+    "ISO20000",
+    "SWEBOK"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "adopted_release"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

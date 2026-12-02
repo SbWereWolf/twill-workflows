@@ -1,0 +1,19 @@
+{
+  "label": "a05-review-diff",
+  "started_utc": "2026-11-13T11:01:05.637768+00:00",
+  "finished_utc": "2026-11-13T11:01:05.650859+00:00",
+  "command": [
+    "git",
+    "diff",
+    "red-tests",
+    "--",
+    "calc.py"
+  ],
+  "cwd": "/mnt/data/sdlc-calculator-study/calculator",
+  "elapsed_seconds": 0.013008,
+  "exit_code": 0,
+  "expected_exit": 0,
+  "stdout": "diff --git a/calc.py b/calc.py\nindex db89eaa..8e949fe 100644\n--- a/calc.py\n+++ b/calc.py\n@@ -1,15 +1,53 @@\n #!/usr/bin/env python3\n-\"\"\"Demonstration baseline: concatenate exactly two strings.\"\"\"\n+\"\"\"String concatenation and exact fixed-point decimal addition.\"\"\"\n from __future__ import annotations\n+from decimal import Decimal, Inexact, localcontext\n+import re\n import sys\n \n-VERSION = '0.1.0'\n+VERSION = '0.2.0'\n+_NUMBER = re.compile(r'[+-]?[0-9]+(?:\\.[0-9]+)?', re.ASCII)\n+_MAX_DIGITS = 100\n+\n+def add_numbers(left_text: str, right_text: str) -> str:\n+    \"\"\"Add the two bounded decimal literals without rounding.\"\"\"\n+    if not _NUMBER.fullmatch(left_text):\n+        raise ValueError('invalid number')\n+    if sum(c.isdigit() for c in left_text) > _MAX_DIGITS:\n+        raise ValueError('invalid number')\n+    left = Decimal(left_text)\n+    if not _NUMBER.fullmatch(right_text):\n+        raise ValueError('invalid number')\n+    if sum(c.isdigit() for c in right_text) > _MAX_DIGITS:\n+        raise ValueError('invalid number')\n+    right = Decimal(right_text)\n+    lowest_exponent = min(left.as_tuple().exponent, right.as_tuple().exponent, 0)\n+    highest_position = max(left.adjusted(), right.adjusted(), 0)\n+    with localcontext() as context:\n+        context.prec = highest_position - lowest_exponent + 2\n+        context.traps[Inexact] = True\n+        result = left + right\n+    if not result:\n+        return '0'\n+    rendered = format(result, 'f')\n+    return rendered.rstrip('0').rstrip('.') if '.' in rendered else rendered\n \n def main(argv: list[str] | None = None) -> int:\n     args = list(sys.argv[1:] if argv is None else argv)\n     if args == ['--version']:\n         print(VERSION)\n         return 0\n+    if args and args[0] == 'add':\n+        if len(args) != 3:\n+            print('usage: calc add NUMBER1 NUMBER2', file=sys.stderr)\n+            return 2\n+        try:\n+            result = add_numbers(args[1], args[2])\n+        except ValueError:\n+            print('error: invalid number', file=sys.stderr)\n+            return 2\n+        print(result)\n+        return 0\n     if len(args) != 3 or args[0] != 'concat':\n         print('usage: calc concat STRING1 STRING2', file=sys.stderr)\n         return 2\n",
+  "stderr": "",
+  "environment_overrides": {}
+}

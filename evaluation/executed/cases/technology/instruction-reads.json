@@ -1,0 +1,34 @@
+[
+  {
+    "path": "discoverable-goals/cal-evaluate-technology/SKILL.md",
+    "sha256": "a373a0b89b664e09d28538f30f4ef1ce469a0d0acb17fc9651b4cbde160116b1"
+  },
+  {
+    "path": "discoverable-goals/cal-evaluate-technology/binding.en.md",
+    "sha256": "5fd72a62e0a1a2bca018afe71288a9cc48f60435216374af017b8de303ef4efd"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "d14769ac6fb7fdc072d169962bd42717a2963052fad83afefefbbd690638db97"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "0adfdacc4c4576f91eddefe54aa43a9cc576abae03f33a44998d93d3fb20f2e8"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "3a5f8958e0007fe72a96a86cf070e4bb1e903fdd7cd61132b6dbb526bcc1487b"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "23a1d81e43c2fc566ef46a3257e778ebbc6cf1b62efa54b8b1936942d721365b"
+  },
+  {
+    "path": "internal/skills/cal-evidence-analysis/SKILL.md",
+    "sha256": "144afe1196b110050277019d5c6f50849459ea8c4d8d26f9af749c6f1e07d9a3"
+  },
+  {
+    "path": "internal/skills/cal-external-assessment/SKILL.md",
+    "sha256": "3fcd852bb9a31ca3c02f7df759adff0e8e6845becce93fc71a72ea01c64b2cab"
+  }
+]

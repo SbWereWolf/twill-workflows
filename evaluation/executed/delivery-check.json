@@ -1,0 +1,7 @@
+{
+  "mode": "destination file reads and recorded subprocess effects; sandbox notification, not human receipt",
+  "case_count": 16,
+  "item_count": 27,
+  "errors": [],
+  "passed": true
+}

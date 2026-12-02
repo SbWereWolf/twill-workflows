@@ -1,0 +1,104 @@
+{
+  "id": "A07",
+  "name_ru": "Разработка документации",
+  "name_en": "Solution documentation",
+  "gates": {
+    "Preparation.DoR": {
+      "inherited": [
+        "C-PDOR1",
+        "C-PDOR2"
+      ],
+      "subject": [
+        "A07-PDOR1",
+        "A07-PDOR2"
+      ]
+    },
+    "Preparation.DoD": {
+      "inherited": [
+        "C-PDOD1",
+        "C-PDOD2"
+      ],
+      "subject": [
+        "A07-PDOD1",
+        "A07-PDOD2"
+      ]
+    },
+    "Execution.DoR": {
+      "inherited": [
+        "C-EDOR1",
+        "C-EDOR2"
+      ],
+      "subject": [
+        "A07-EDOR1",
+        "A07-EDOR2"
+      ]
+    },
+    "Execution.DoD": {
+      "inherited": [
+        "C-EDOD1",
+        "C-EDOD2"
+      ],
+      "subject": [
+        "A07-EDOD1",
+        "A07-EDOD2",
+        "A07-EDOD3",
+        "A07-EDOD4"
+      ]
+    }
+  },
+  "result_obligations": [
+    "A07-R1",
+    "A07-R2",
+    "A07-R3",
+    "A07-R4"
+  ],
+  "method_obligations": [
+    "A07-M1",
+    "A07-M2",
+    "A07-M3"
+  ],
+  "questions": [
+    "A07-Q1",
+    "A07-Q2",
+    "A07-Q3",
+    "A07-Q4",
+    "A07-Q5"
+  ],
+  "work_steps": [
+    "A07-W1",
+    "A07-W2",
+    "A07-W3",
+    "A07-W4",
+    "A07-W5",
+    "A07-W6"
+  ],
+  "verification_methods": [
+    "A07-V1",
+    "A07-V2",
+    "A07-V3",
+    "A07-V4"
+  ],
+  "output_id": "A07-O1",
+  "unchanged_branch_permitted": true,
+  "skill": "twill-documentation",
+  "version": "1.1.0",
+  "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+  "requires_skill": "twill-activity@2.0.0",
+  "template_id": "twill-subject/A07",
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "eb7fa728eae0a2a2115f34231131465ffdf5c4b6140f185b7b72aae3dafb9991"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "c7ef9b8f0870ad4f733c77402da936bba9a3cd1b81c34e65a9a4fe4382bc5248"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "source_template": "cal-sdlc-activities/activities/07-documentation.en.md",
+  "source_template_sha256": "71487365e3905681aaa49b0d16c0776460a4a112bbd82b1aafa4061f7976e78d",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

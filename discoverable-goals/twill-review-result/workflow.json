@@ -1,0 +1,78 @@
+{
+  "id": "review",
+  "name": "twill-review-result",
+  "name_ru": "Технический осмотр внешнего результата",
+  "goal": "Assess an identified external Result without repairing it; produce a warranted defect_discovery report.",
+  "result": "Evidence-supported external assessment report; subject verdict is separate from Task completion.",
+  "initial_inputs": {
+    "subject": "Fixed external revision and permitted scope",
+    "programme": "Criteria in conformance; bounded inspection focus in defect discovery",
+    "assessment_authority": "Read-only access and required actual independence"
+  },
+  "steps": [
+    {
+      "id": "assessment",
+      "subject": "twill-external-assessment",
+      "activity_goal": "Produce the defect_discovery assessment",
+      "requires": [
+        "subject",
+        "programme",
+        "assessment_authority"
+      ],
+      "provides": [
+        "assessment_report"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-external-assessment/SKILL.md",
+      "subject_sha256": "abd42efb7a9458c9db768de7f4f2603d310c7a55f804b1506eacaa7558ed7c80",
+      "activity_template_ref": "bindings/assessment.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "subject_identity_verified",
+    "required_coverage_complete",
+    "report_evidence_applicable",
+    "negative_or_unknown_correctly_qualified",
+    "no_external_repairs",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "Not Twill Inspection of the Executor's own work; no product fixes or extra research scope.",
+  "source_ids": [
+    "POISE:review"
+  ],
+  "notes": "A conclusive failing subject can yield an accepted report. An inconclusive report needs explicitly permitted uncertainty; mandatory capture failure is not a waiver.",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "assessment_report"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

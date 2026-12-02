@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-13T17:50:23.013348+00:00",
+  "record_status": "proposed",
+  "review_type": "same-assistant self-inspection, not assigned independent Reviewer",
+  "result_ref": {
+    "id": "activities/A06/preparation-plan.json",
+    "uri": "activities/A06/preparation-plan.json",
+    "revision": "ebac7b0ae1c4f0396e7968775c7c949ef8831845ec0059d3b38f8f345ff4a71a",
+    "sha256": "ebac7b0ae1c4f0396e7968775c7c949ef8831845ec0059d3b38f8f345ff4a71a"
+  },
+  "four_gates": {
+    "Preparation.DoR": "subject inputs present; recorded Twill authority absent",
+    "Preparation.DoD": "plan fields reviewed against current template; no formal Acceptance",
+    "Execution.DoR": "subject input availability to be checked before work; Twill Admission not issued",
+    "Execution.DoD": "defined in linked plan, not yet observed"
+  },
+  "subject_plan_check": "supported under explicit laboratory authorization",
+  "findings": [],
+  "formal_protocol_result": "strict route cannot proceed",
+  "laboratory_continuation": "authorized by study/assignment.en.md §2",
+  "new_scope": false
+}

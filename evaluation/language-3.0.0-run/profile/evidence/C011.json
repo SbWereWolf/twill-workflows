@@ -1,0 +1,24 @@
+{
+  "id": "C011",
+  "started_at": "2026-11-15T03:24:41.001531+00:00",
+  "duration_seconds": 0.02800486599994656,
+  "argv": [
+    "/usr/bin/time",
+    "-f",
+    "wall_s=%e user_s=%U system_s=%S max_rss_kb=%M",
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/profile/subject/calc.pyz",
+    "sub",
+    "1000000000000000000000000000000",
+    "0.000000000000000000000000000001"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "999999999999999999999999999999.999999999999999999999999999999\n",
+  "stderr": "wall_s=0.02 user_s=0.02 system_s=0.00 max_rss_kb=8064\n",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

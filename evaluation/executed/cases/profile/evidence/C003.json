@@ -1,0 +1,21 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-14T04:22:39.895715+00:00",
+  "duration_seconds": 0.028943301000026622,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "/mnt/data/cal-scenario-run-03/profile/subject/calc.pyz",
+    "sub",
+    "1000000000000000000000000000000",
+    "0.000000000000000000000000000001"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "999999999999999999999999999999.999999999999999999999999999999\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

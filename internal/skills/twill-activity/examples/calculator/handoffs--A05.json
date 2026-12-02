@@ -1,0 +1,31 @@
+{
+  "activity": "A05",
+  "status": "ACCEPTED",
+  "contract": "contracts/A05.json",
+  "contract_sha256": "8493f2ae0bf58f1463b25e54292ce95e626eb09f3c17e3f60296afe6c5b29678",
+  "accepted_results": [
+    {
+      "path": "evidence/a05-accepted-source.json",
+      "sha256": "6bd3ca44280ceb4f132dfc33d63891299f6e2a6b5e24f922edba919a7386b8df"
+    },
+    {
+      "path": "evidence/a05-green.json",
+      "sha256": "80f03ccb5c72372b665e679876a3eefef54e9a6e4623b2b6d9877e4fbab0d011"
+    },
+    {
+      "path": "evidence/a05-user-goal.json",
+      "sha256": "62978bb3707e1ed57b66e32481570484a31ce4dedbe5188e7b16f8f93751ccac"
+    },
+    {
+      "path": "evidence/a05-checks-unchanged.json",
+      "sha256": "f24decd1326c5d159aab873f6aa42d4f31d279da413c96346cc0b80c99e36871"
+    },
+    {
+      "path": "evidence/a05-review-diff.json",
+      "sha256": "dc4349b4e023f177f2e91e6900a691a0d37836076ea99ae0742a316cfbf07f93"
+    }
+  ],
+  "semantic_judgment": "CLI add 2 3 выдаёт 5. R1–R4 подтверждены. Ветка concat не изменена; сеть и запись данных не добавлены. Это статическая проверка границ diff, а не доказательство отсутствия всех побочных эффектов.",
+  "reviewer": "same assistant; not an independent agent",
+  "accepted_utc": "2026-11-13T11:01:05.677880+00:00"
+}

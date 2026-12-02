@@ -1,0 +1,23 @@
+--- C-duplication/before/program.py
++++ C-duplication/after/program.py
+@@ -1,13 +1,11 @@
+-def standard(price, quantity):
++def _base_total(price, quantity):
+     if price < 0 or quantity < 0:
+         raise ValueError('negative')
+-    if quantity >= 10:
+-        return price * quantity * 9 // 10
+-    return price * quantity
++    total = price * quantity
++    return total * 9 // 10 if quantity >= 10 else total
++
++def standard(price, quantity):
++    return _base_total(price, quantity)
+ 
+ def express(price, quantity):
+-    if price < 0 or quantity < 0:
+-        raise ValueError('negative')
+-    if quantity >= 10:
+-        return price * quantity * 9 // 10 + 500
+-    return price * quantity + 500
++    return _base_total(price, quantity) + 500

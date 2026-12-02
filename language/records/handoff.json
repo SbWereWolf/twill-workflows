@@ -1,0 +1,65 @@
+{
+  "record_status": "template",
+  "id": null,
+  "revision": null,
+  "address": {
+    "task_id": null,
+    "activity_id": null,
+    "phase": null,
+    "operation": null,
+    "role": null
+  },
+  "work_root": null,
+  "sender": {
+    "role": null,
+    "assignment_ref": {
+      "id": null,
+      "revision": null,
+      "uri": null,
+      "sha256": null
+    }
+  },
+  "recipient": {
+    "role": null,
+    "operation": null
+  },
+  "contract_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "input_refs": [],
+  "result_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "result_disposition": null,
+  "evidence_refs": [],
+  "decision_refs": [],
+  "findings": {
+    "register_ref": {
+      "id": null,
+      "revision": null,
+      "uri": null,
+      "sha256": null
+    },
+    "window_state": null,
+    "outstanding_ids": [],
+    "repeat_authorization_ref": null
+  },
+  "resume": {
+    "work_step_id": null,
+    "accepted_work_step_refs": []
+  },
+  "established_facts": [],
+  "limitations": [],
+  "requested_continuation": null,
+  "authorized_continuation": null,
+  "registration_receipt_ref": null,
+  "language_version": "2.0.0",
+  "language_manifest_ref": "language/LANGUAGE-MANIFEST.json",
+  "language_reference_base": "package_root, distinct from Task work_root"
+}

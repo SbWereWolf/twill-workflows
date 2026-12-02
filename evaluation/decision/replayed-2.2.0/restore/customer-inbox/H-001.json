@@ -1,0 +1,30 @@
+{
+  "to": "Scenario Customer (test double)",
+  "task": "SCENARIO-restore",
+  "result": [
+    {
+      "kind": "service_report",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "376e6fce77d4226fe1dd607955facf3ae3138fd7352e2fdca2510a16f9d26fa5",
+      "actual_observation_ref": "evidence/C008.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "service",
+      "target": "http://127.0.0.1:41189/health",
+      "identity_matches": true,
+      "accessible": true,
+      "observation_refs": [
+        "evidence/C004.json",
+        "evidence/C005.json",
+        "evidence/C006.json"
+      ],
+      "expected_observation": "ok\n",
+      "lifetime": "real local test server active during observations and transfer; intentionally stopped at fixture teardown"
+    }
+  ],
+  "goal_observed_met": true,
+  "notice": "Delivered for inspection. This is not a claim of human acknowledgement."
+}

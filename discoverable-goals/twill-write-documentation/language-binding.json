@@ -1,0 +1,22 @@
+{
+  "skill": "twill-write-documentation",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "a2e2d99d8e6067f86613b38000a59b753b6ee123b9fb95517c1ce025c27bd6ec"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "d11ec6969aaf7e304542be029357a2d5de203d76b3b3f1ccc9d59e2963197b3e"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "4e8d0f7897462a4113b28363d14416b7f38617ec473618231937cad2029647d4"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

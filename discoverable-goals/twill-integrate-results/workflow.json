@@ -1,0 +1,79 @@
+{
+  "id": "integration",
+  "name": "twill-integrate-results",
+  "name_ru": "Интеграция готовых результатов",
+  "goal": "Combine accepted existing changes with the target and substantiate the actual integrated result, without new independent functionality.",
+  "result": "Verified integrated candidate and actual authorized final target/source-inclusion proof; local publication records are reported separately.",
+  "initial_inputs": {
+    "sources": "Accepted source changes and proof",
+    "target": "Actual target/base/worktree and ownership",
+    "requirements": "Applicable result/compatibility obligations and full suite",
+    "delivery_authority": "Existing target-delivery owner/method and permissions"
+  },
+  "steps": [
+    {
+      "id": "integration",
+      "subject": "twill-integration",
+      "activity_goal": "Integrate and verify the candidate; account for actual delivery",
+      "requires": [
+        "sources",
+        "target",
+        "requirements",
+        "delivery_authority"
+      ],
+      "provides": [
+        "integrated_result"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-integration/SKILL.md",
+      "subject_sha256": "04de1d50bbd9e9e9c99f7b55ca837c9e9674eea1aa9ea40ea92b7604ec3c5ec3",
+      "activity_template_ref": "bindings/integration.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "candidate_verified",
+    "target_source_inclusion_verified",
+    "actual_delivery_effect_identified",
+    "local_record_not_target_claim",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "No new feature, reset of unrelated work, implicit push or fake delivery from local_record_only.",
+  "source_ids": [
+    "POISE:integration"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "integrated_result"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "C014",
+  "started_at": "2026-11-15T03:24:42.350931+00:00",
+  "duration_seconds": 0.002320730000064941,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/migration/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-migration\",\n  \"result\": [\n    {\n      \"kind\": \"service_report\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"c7d9f330018528c3a76c07ab570f878d06c839cc0e94072a86bd5056f2f14b53\",\n      \"actual_observation_ref\": \"evidence/C013.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"file\",\n      \"target\": \"data/target.csv\",\n      \"sha256\": \"2227858029ce13236d035303593db6bdddbae2da8b181d12d62cffdd2d0da956\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

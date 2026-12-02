@@ -1,0 +1,20 @@
+{
+  "id": "C004",
+  "started_at": "2026-11-14T05:52:58.667835+00:00",
+  "duration_seconds": 0.006920432000242727,
+  "argv": [
+    "curl",
+    "--noproxy",
+    "*",
+    "-sS",
+    "http://127.0.0.1:41189/health"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "ok\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

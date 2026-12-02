@@ -1,0 +1,30 @@
+{
+  "recorded_at": "2026-11-14T04:22:39.767264+00:00",
+  "phase": "Preparation",
+  "role": "Executor / single-assistant study",
+  "goal": "Инструкция неизменённой программы",
+  "DoR": [
+    "scenario assignment and identity exist",
+    "permitted sources and output destination available"
+  ],
+  "DoD": [
+    "concrete immediate work and checks identified",
+    "S/M/A/R supported; no mandatory time bound"
+  ],
+  "execution_DoR": [
+    "identified fixture source exists",
+    "material factual conflicts require scripted clarification before dependent work"
+  ],
+  "execution_DoD": [
+    "все выбранные команды описаны",
+    "примеры выполнены",
+    "документ доставлен"
+  ],
+  "work_steps": [
+    "прочитать существующие документы",
+    "проверить команды",
+    "написать только документ"
+  ],
+  "delivery": "Place the real result in customer-target, read back, notify through the sandbox inbox",
+  "review_status": "self-inspected by same assistant, not an independent Reviewer decision"
+}

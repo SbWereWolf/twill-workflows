@@ -1,0 +1,72 @@
+[
+  {
+    "name": "process is live but degraded",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "consumer recovered 0",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "consumer recovered 1",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "consumer recovered 2",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "other service preserved",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "report exists at designated target and matches",
+    "passed": true,
+    "evidence_refs": [
+      "C008"
+    ]
+  },
+  {
+    "name": "delivered bytes customer-target/RESULT.ru.md",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "service observations present",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "service observed at intended endpoint",
+    "passed": true,
+    "evidence_refs": [
+      "evidence/C004.json"
+    ]
+  },
+  {
+    "name": "service observed at intended endpoint",
+    "passed": true,
+    "evidence_refs": [
+      "evidence/C005.json"
+    ]
+  },
+  {
+    "name": "service observed at intended endpoint",
+    "passed": true,
+    "evidence_refs": [
+      "evidence/C006.json"
+    ]
+  },
+  {
+    "name": "addressed notification reached configured sandbox inbox",
+    "passed": true,
+    "evidence_refs": [
+      "C009"
+    ]
+  }
+]

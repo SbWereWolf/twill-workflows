@@ -1,0 +1,14 @@
+[
+  "twill-codebase-familiarization",
+  "twill-data-migration",
+  "twill-environment-change",
+  "twill-evidence-analysis",
+  "twill-external-assessment",
+  "twill-failure-diagnostics",
+  "twill-profiling",
+  "twill-service-restoration",
+  "twill-software-retirement",
+  "twill-sprint-composition",
+  "twill-task-contract-authoring",
+  "twill-test-package-development"
+]

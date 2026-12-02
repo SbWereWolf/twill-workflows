@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "/opt/pyvenv/bin/python" -S "$(dirname "$0")/calc.pyz" "$@"

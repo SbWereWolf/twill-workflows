@@ -1,0 +1,15 @@
+{
+  "id": "retirement",
+  "goal_skill": "twill-retire-software",
+  "started_at": "2026-11-15T03:24:42.354778+00:00",
+  "finished_at": "2026-11-15T03:24:42.888586+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "81888c3b6cd4110f0df6db45c527d08c4491ba65011ebacb5a489d4c50e54056",
+  "commands": 10,
+  "checks": 8,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

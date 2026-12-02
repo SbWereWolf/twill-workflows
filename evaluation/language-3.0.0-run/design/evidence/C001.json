@@ -1,0 +1,17 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-15T03:24:40.634102+00:00",
+  "duration_seconds": 0.002402981999921394,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/design/brief.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\"goal\": \"Specify a subtraction CLI interface without implementation\", \"alternatives\": [\"sub LEFT RIGHT\", \"calculate --operator minus LEFT RIGHT\"], \"criteria\": [\"preserve existing command shape\", \"explicit operand order\", \"unambiguous errors\"], \"decision_authority\": \"Reviewer selection delegated by synthetic Customer using the stated criteria\"}",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

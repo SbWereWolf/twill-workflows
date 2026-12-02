@@ -1,0 +1,96 @@
+{
+  "id": "technology_evaluation",
+  "name": "twill-evaluate-technology",
+  "name_ru": "Оценка стороннего ПО или технологии",
+  "goal": "Determine whether an identified third-party product/technology fits the specified use under stated criteria.",
+  "result": "Suitable/unsuitable/inconclusive conclusion with conditions, primary evidence and actual checks; no automatic purchase or integration.",
+  "initial_inputs": {
+    "use_criteria": "Approved evaluation criteria, intended use and priorities",
+    "candidate": "Identified third-party version, sources and permissible experiments"
+  },
+  "steps": [
+    {
+      "id": "research",
+      "subject": "twill-evidence-analysis",
+      "activity_goal": "Research capabilities, limitations and contradictory evidence",
+      "requires": [
+        "use_criteria",
+        "candidate"
+      ],
+      "provides": [
+        "technology_dossier"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-evidence-analysis/SKILL.md",
+      "subject_sha256": "29d3940aa237b61eddd55e128085df630f11e902059527a954a88d5b489b06c5",
+      "activity_template_ref": "bindings/research.json"
+    },
+    {
+      "id": "assessment",
+      "subject": "twill-external-assessment",
+      "activity_goal": "Evaluate criterion coverage on the fixed candidate",
+      "requires": [
+        "use_criteria",
+        "candidate",
+        "technology_dossier"
+      ],
+      "provides": [
+        "suitability_report"
+      ],
+      "segment": "complete",
+      "accepted_input_reuse_permitted": true,
+      "subject_ref": "../../internal/skills/twill-external-assessment/SKILL.md",
+      "subject_sha256": "abd42efb7a9458c9db768de7f4f2603d310c7a55f804b1506eacaa7558ed7c80",
+      "activity_template_ref": "bindings/assessment.json"
+    }
+  ],
+  "completion_predicates": [
+    "understanding_verified",
+    "criteria_coverage_complete",
+    "candidate_version_bound",
+    "decisive_claims_checked",
+    "limitations_and_uncertainty_explicit",
+    "all_activity_acceptances",
+    "delivery_target_resolved",
+    "delivery_result_verified_at_target",
+    "delivery_notification_sent",
+    "delivery_evidence_recorded"
+  ],
+  "exclusions": "No automatically invented procurement, licence approval, production integration or full code-development route.",
+  "source_ids": [
+    "ISO25010",
+    "ISO25040",
+    "ISO12207"
+  ],
+  "notes": "",
+  "version": "3.0.0",
+  "kind": "Task Goal composition document; not host state or API",
+  "processing_skill": {
+    "name": "twill-activity",
+    "version": "2.0.0",
+    "ref": "../../internal/skills/twill-activity/SKILL.md",
+    "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+  },
+  "binding_ref": "binding.en.md",
+  "understanding_policy_ref": "../../language/policies/UNDERSTANDING.en.md",
+  "authority": "Twill goal-specific requirements; subject skills are method tools; no Poise graph equivalence asserted.",
+  "delivery_policy_ref": "../../language/policies/DELIVERY.en.md",
+  "delivery": {
+    "required": true,
+    "destination_defined_by": "Customer at creation or resolved through authorized Task decision during work",
+    "record_template_ref": "../../language/records/delivery-record.template.json",
+    "result_sources": [
+      "technology_dossier",
+      "suitability_report"
+    ],
+    "scope": "Deliver the final Task Result and its required items, not every temporary WorkStep output. Service Tasks also deliver their result report.",
+    "notification_required": true,
+    "acknowledgement_required_by_default": false,
+    "additional_activity_required": false
+  },
+  "decision_policy_ref": "../../language/policies/DECISION-POLICY.en.md",
+  "decision_registry_ref": "../../language/decisions/decision-classes.json",
+  "language_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "language_version": "2.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "C005",
+  "started_at": "2026-11-14T05:52:59.244538+00:00",
+  "duration_seconds": 0.0010129219999726047,
+  "argv": [
+    "grep",
+    "^enabled R ",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/retirement/schedule.conf"
+  ],
+  "cwd": ".",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    1
+  ],
+  "source": "real subprocess in local sandbox"
+}

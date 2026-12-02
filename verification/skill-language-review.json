@@ -1,0 +1,977 @@
+{
+  "kind": "Attributable author semantic review of the listed source distinctions, not machine proof of arbitrary text",
+  "language_version": "2.0.0",
+  "skills": [
+    {
+      "skill": "twill-change-environment",
+      "layer": "Task Goal",
+      "distinction_checked": "Достигнутое состояние / отчёт или откат",
+      "reason": "Успех требует фактического целевого состояния. Успешный откат и доставленный отчёт об ошибке не равны выполнению изменения.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-change-environment/SKILL.md",
+          "sha256": "e3848e8b0a7c48a6886540ac4fed9df86d7ce74216c5514e47520374d4ceeab9"
+        },
+        {
+          "path": "discoverable-goals/twill-change-environment/binding.en.md",
+          "sha256": "d41a929851d0a284d1312ee592e644bfa84a9633dfed756148bd165954f2bea5"
+        },
+        {
+          "path": "discoverable-goals/twill-change-environment/workflow.json",
+          "sha256": "bf88cc553107698c208386eaf83dbfd6697749b0c7a671e19aab63438085e5e3"
+        }
+      ]
+    },
+    {
+      "skill": "twill-code-development",
+      "layer": "Task Goal",
+      "distinction_checked": "Интеграция / доставка / опциональные публикация и внедрение",
+      "reason": "Исправлена неоднозначная финальная фраза: интеграция заканчивает предметную последовательность по умолчанию, но Task требует фактической доставки и уведомления. Scope флагов не придуман агентом.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-code-development/SKILL.md",
+          "sha256": "8c52bf8f8e3f82dbee05fa837a3fa1f8ec8e618963257eedcafbc0d9bad55db2"
+        },
+        {
+          "path": "discoverable-goals/twill-code-development/binding.en.md",
+          "sha256": "a9715cfa317b85946aa451e1d9a8ca92f252cb272a1b7f547dc5516bddd6d099"
+        },
+        {
+          "path": "discoverable-goals/twill-code-development/workflow.json",
+          "sha256": "698701138a76cdde4b630021cae56a7cc864b41f01dc1f05c14168130cbca334"
+        }
+      ]
+    },
+    {
+      "skill": "twill-deploy-release",
+      "layer": "Task Goal",
+      "distinction_checked": "Опубликованная версия / реально используемая версия",
+      "reason": "Переиспользуется доступный идентифицированный выпуск; не запускается фиктивный SDLC. Проверяется настоящая пользовательская точка входа, а не только копирование файла.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-deploy-release/SKILL.md",
+          "sha256": "92b504f6700a2403161bd2656e8d8d1f1dbbfc4d30d224c841e636191cafc165"
+        },
+        {
+          "path": "discoverable-goals/twill-deploy-release/binding.en.md",
+          "sha256": "6c6de952d0774f9fa8cd79a5515078d56d383491ed7d3fd5130a15673a1fd192"
+        },
+        {
+          "path": "discoverable-goals/twill-deploy-release/workflow.json",
+          "sha256": "00cc78c1828622dcba97e21b544a371bc2a31b01ff3f572a79d24cd2a7a131b6"
+        }
+      ]
+    },
+    {
+      "skill": "twill-design-solution",
+      "layer": "Task Goal",
+      "distinction_checked": "SolutionDesign / ExecutionPlan; факты / заверения Customer",
+      "reason": "Проверенные входы могут удовлетворить основания проектирования без фиктивных предшествующих Activities. Полнота TO-BE/AS-IS и исходных фактов всё равно проверяется. Выбор альтернатив не авторизует production-реализацию.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-design-solution/SKILL.md",
+          "sha256": "a9621cec0a84274aa09f5c6bd548f2244258e2660138cd0841174b974f9ff63a"
+        },
+        {
+          "path": "discoverable-goals/twill-design-solution/binding.en.md",
+          "sha256": "ce53fc3ab26934f6afab4ad58d9f82b54701a62de4e8c4ae79865ed727dc69e7"
+        },
+        {
+          "path": "discoverable-goals/twill-design-solution/workflow.json",
+          "sha256": "d03fac8e727963faae6907ecc74ea1d7bacbc341a8fa0835a72e08edfafd8a4c"
+        }
+      ]
+    },
+    {
+      "skill": "twill-develop-tests",
+      "layer": "Task Goal",
+      "distinction_checked": "Тестовый пакет / RED нового поведения",
+      "reason": "Тесты являются самостоятельным Result. Чувствительность и правильный оракул обязательны; все тесты не обязаны падать на корректно работающем продукте.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-develop-tests/SKILL.md",
+          "sha256": "fadc1c658097d42067fdc0c6d9628e0670b5c857dfe39021f2e8c57a41aec113"
+        },
+        {
+          "path": "discoverable-goals/twill-develop-tests/binding.en.md",
+          "sha256": "9faf30b58aac483ab86c1c44d5cb01f91152dcba5738af19eaea1c74e229c47e"
+        },
+        {
+          "path": "discoverable-goals/twill-develop-tests/workflow.json",
+          "sha256": "dcccc7abb9f1bc798de5ad6ee3e3a3b71760d906706da2883ed4779d209db115"
+        }
+      ]
+    },
+    {
+      "skill": "twill-diagnose-environment",
+      "layer": "Task Goal",
+      "distinction_checked": "Диагностика / исправление",
+      "reason": "Воспроизведение и проверка причин не дают полномочия постоянно менять среду. Неустановленная причина допустима только как предусмотренный контрактом ограниченный вывод.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-diagnose-environment/SKILL.md",
+          "sha256": "5eaa65dd0aff8c7d4640833223891df03711e759cdf1c8787258b65b596d114b"
+        },
+        {
+          "path": "discoverable-goals/twill-diagnose-environment/binding.en.md",
+          "sha256": "4d0a5b7419706415ecad190b7bf5cc478bf9b00a6a9c52aea96459ec4f097d45"
+        },
+        {
+          "path": "discoverable-goals/twill-diagnose-environment/workflow.json",
+          "sha256": "1323b99671f301c87f0a6cbaa8d7e3d28b18d84890f00d301e11c5e6493324ca"
+        }
+      ]
+    },
+    {
+      "skill": "twill-evaluate-technology",
+      "layer": "Task Goal",
+      "distinction_checked": "Исследованная пригодность / автоматически внедрённый продукт",
+      "reason": "Обоснованные unsuitable/inconclusive не переписываются в suitable. Лицензия/право применения не выводятся из технического теста; испытание не является внедрением.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-evaluate-technology/SKILL.md",
+          "sha256": "bd003f7691614b8be891dcbe4405ddbeba017555712033b69c1c7ee19cbe5011"
+        },
+        {
+          "path": "discoverable-goals/twill-evaluate-technology/binding.en.md",
+          "sha256": "dedf32c8ba2b84eef88fcc6e6a76dcd73e20182b1081f5212e4eaca03a1ff3a4"
+        },
+        {
+          "path": "discoverable-goals/twill-evaluate-technology/workflow.json",
+          "sha256": "8da210b3f6627cdc7734ea37715a22834ad681283eb101a8a00bc1a07dacd969"
+        }
+      ]
+    },
+    {
+      "skill": "twill-integrate-results",
+      "layer": "Task Goal",
+      "distinction_checked": "Кандидат / фактическое обновление целевого состояния",
+      "reason": "local_record_only и target_updated=False не доказывают интеграцию в согласованную цель. Доставка через установленного владельца не подменяется второй системой управления.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-integrate-results/SKILL.md",
+          "sha256": "ae0e31bfa1f51e9744e5966b2928f861c0a840457fe524bd2df8264e62f2d29a"
+        },
+        {
+          "path": "discoverable-goals/twill-integrate-results/binding.en.md",
+          "sha256": "30a81cc5a38f9e2565488d9d165543af3434ee37aea8d651c1f3af4be34a9680"
+        },
+        {
+          "path": "discoverable-goals/twill-integrate-results/workflow.json",
+          "sha256": "78d0347d0500ddede77fb6c79fa97d8256118b9c495e1c35fd8762a3ca87558c"
+        }
+      ]
+    },
+    {
+      "skill": "twill-maintain-software",
+      "layer": "Task Goal",
+      "distinction_checked": "Новые требования / сохраняемое поведение",
+      "reason": "Используется реальный проверочный пакет; сохранённое поведение не заставляют искусственно проходить RED. Исправление после выпуска — отдельная поставленная работа.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-maintain-software/SKILL.md",
+          "sha256": "ac8d62805a5d0a6039075d911ed792d662499340f397f92aa3438d441b14a2f3"
+        },
+        {
+          "path": "discoverable-goals/twill-maintain-software/binding.en.md",
+          "sha256": "46c2633e62819411bd1607501ed2a372d8b3f90aa04580cb0309def302c9becb"
+        },
+        {
+          "path": "discoverable-goals/twill-maintain-software/workflow.json",
+          "sha256": "c0346d38eaf42078938a7b06bb449a5d553faf843f9ae00554f2205bd885a3f6"
+        }
+      ]
+    },
+    {
+      "skill": "twill-migrate-data",
+      "layer": "Task Goal",
+      "distinction_checked": "Проект mapping / допуск переноса данных",
+      "reason": "Mapping может быть установлен при подготовке, но перенос не начинается на догадках. Сверка данных и разрешение остаются обязательными; сохранённый отчёт не доказывает целостность.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-migrate-data/SKILL.md",
+          "sha256": "6e4a4ef7b4b792044596299a3293ae0213f73b9a4e79b6968b3b12eb4a6aecbf"
+        },
+        {
+          "path": "discoverable-goals/twill-migrate-data/binding.en.md",
+          "sha256": "ea7642ff640af758fc9dfcdb7b8bbad66e4d85f576027ee6170ce18b35321e8b"
+        },
+        {
+          "path": "discoverable-goals/twill-migrate-data/workflow.json",
+          "sha256": "02fadc062c97260cc83706d6afcd589f72782a6b039aeed3c5a0e080e6ab4459"
+        }
+      ]
+    },
+    {
+      "skill": "twill-profile-software",
+      "layer": "Task Goal",
+      "distinction_checked": "Измерение / улучшение",
+      "reason": "Подтверждается отчёт об измерениях, а не обязательный рост скорости. Неустановленный эффект не выдается за улучшение; одна задача профилирования не получает правило попытки A06.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-profile-software/SKILL.md",
+          "sha256": "b3390eacd5415b6fb65ca453408db2ff20d4ad7eb86e6bb11569ffb93479e63e"
+        },
+        {
+          "path": "discoverable-goals/twill-profile-software/binding.en.md",
+          "sha256": "e3d51feee670e8cbc1ed399910cb09ea196ae49a70cd726e7ebe3d9e677c1882"
+        },
+        {
+          "path": "discoverable-goals/twill-profile-software/workflow.json",
+          "sha256": "94b2298200e69f274d89493b8568ca08a306ef530e6dba6f4f2d733959354927"
+        }
+      ]
+    },
+    {
+      "skill": "twill-research",
+      "layer": "Task Goal",
+      "distinction_checked": "Предпосылка исследования / неизвестный ответ",
+      "reason": "Нельзя требовать результата исследования до его Admission. Неизвестный ответ не может скрыто использоваться как установленная предпосылка. Вывод опирается на фактические источники.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-research/SKILL.md",
+          "sha256": "cf96462083dd02b641f6e1660d3b507491a4fe50a65b45aaf8f92144a23354b0"
+        },
+        {
+          "path": "discoverable-goals/twill-research/binding.en.md",
+          "sha256": "62713d7db4f6b2526ce8dace51ea309a406e780a1a2fcd668ae4e6ac6234fc31"
+        },
+        {
+          "path": "discoverable-goals/twill-research/workflow.json",
+          "sha256": "ef5c01c4a5137cb03d15af4cefaa63d4cdbf9fb983b71751a7176acb5775fe9f"
+        }
+      ]
+    },
+    {
+      "skill": "twill-restore-service",
+      "layer": "Task Goal",
+      "distinction_checked": "Восстановление / завершённое расследование",
+      "reason": "Нужно наблюдаемое восстановление потребительского состояния; полное расследование не является круговым предусловием. Срочность сама по себе не даёт деструктивных полномочий.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-restore-service/SKILL.md",
+          "sha256": "d4a3b896918ad1d275137b2f2e0c8bce9fb51c5e90790f4297b17f2495c141cf"
+        },
+        {
+          "path": "discoverable-goals/twill-restore-service/binding.en.md",
+          "sha256": "84e0408f177634039053162202cb175ab8782f79ea071bcef371883d9b28eccf"
+        },
+        {
+          "path": "discoverable-goals/twill-restore-service/workflow.json",
+          "sha256": "a469f12102a244b9357c3cc134373ea598a06419eca451f8b211b48a776b18f9"
+        }
+      ]
+    },
+    {
+      "skill": "twill-retire-software",
+      "layer": "Task Goal",
+      "distinction_checked": "Прекращение использования / сохранение обязательных зависимостей",
+      "reason": "Подтверждается прекращение согласованных входов и обработка данных/потребителей. Отсутствие процесса не равно завершению всех эксплуатационных обязательств.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-retire-software/SKILL.md",
+          "sha256": "62e94ec12057babaa16c76687d1d142f50d27ca4708b7da068e65e49478be3ee"
+        },
+        {
+          "path": "discoverable-goals/twill-retire-software/binding.en.md",
+          "sha256": "b64c89342e392560f4faf184842b1f98ddf51ae223edd5fe2b4a4c8dd8d13f2f"
+        },
+        {
+          "path": "discoverable-goals/twill-retire-software/workflow.json",
+          "sha256": "b42c5c8e8f10b8f9b51e140ab2e02ec5263eba1157563c6e96d2f9916752e18e"
+        }
+      ]
+    },
+    {
+      "skill": "twill-review-result",
+      "layer": "Task Goal",
+      "distinction_checked": "Предметный осмотр / Inspection результата деятельности",
+      "reason": "Исполнитель создаёт отчёт с находками о внешнем объекте. Reviewer принимает сам отчёт. Эти два предмета и их реестры не отождествляются.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-review-result/SKILL.md",
+          "sha256": "5533520e090003c1d93b95607973f9777e25413f3e0a68f4150b68a0c6706f04"
+        },
+        {
+          "path": "discoverable-goals/twill-review-result/binding.en.md",
+          "sha256": "af71a521ca6bb067f9cf326ab8bbb383837d491b01bc0a5a83e4d1af19696ea5"
+        },
+        {
+          "path": "discoverable-goals/twill-review-result/workflow.json",
+          "sha256": "0433d62168652c3bbbf77dcff09f5e4377b8ff1fb6990d7a7813fec4be5cf49d"
+        }
+      ]
+    },
+    {
+      "skill": "twill-specify-sprint",
+      "layer": "Task Goal",
+      "distinction_checked": "Контракты задач / общий результат спринта",
+      "reason": "DAG и покрытие общей цели обязательны. Публикация частичного состава не может считаться целиком опубликованным спринтом; детальное планирование будущих фаз не навязывается.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-specify-sprint/SKILL.md",
+          "sha256": "a40531e32337886b23eca82d86ae0a3953a2517c946254efc6a4988b98ee5dc7"
+        },
+        {
+          "path": "discoverable-goals/twill-specify-sprint/binding.en.md",
+          "sha256": "c984d364faf3121e0869e9713024401a0aafdb862318e0ce36db8d60db0f0321"
+        },
+        {
+          "path": "discoverable-goals/twill-specify-sprint/workflow.json",
+          "sha256": "6971016ebfe22f8ff39589da223e1ba75fd72a72717cc545dec232d1b7ce7af7"
+        }
+      ]
+    },
+    {
+      "skill": "twill-specify-task",
+      "layer": "Task Goal",
+      "distinction_checked": "Контракт будущей Task / начало её выполнения",
+      "reason": "Задача спецификации получает проверяемый контракт и, когда поручено, реальную запись/readback. Она не объявляет будущую Task автоматически начатой.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-specify-task/SKILL.md",
+          "sha256": "8abeacd711b15f8d633479abe1b1e4bf7f41e14602f12a3a8781db53b1667eed"
+        },
+        {
+          "path": "discoverable-goals/twill-specify-task/binding.en.md",
+          "sha256": "3a6c80ed3ac652e38289cdfa7c7b19ff97ecc4c87b02eb871a80f4c0795f7d7e"
+        },
+        {
+          "path": "discoverable-goals/twill-specify-task/workflow.json",
+          "sha256": "fb7a9bea134601829f9a58bb7ec2538539f2eeb84b1a0cfc1be975e6e996c2ac"
+        }
+      ]
+    },
+    {
+      "skill": "twill-understand-software",
+      "layer": "Task Goal",
+      "distinction_checked": "Карта знания / программное изменение",
+      "reason": "Цель — проверенное понимание; исходники не должны изменяться. TO-BE является требуемым знанием, а не фиктивной новой функциональностью.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-understand-software/SKILL.md",
+          "sha256": "59e19c8db5c88f7273b794cab3b6d3a6e1c3667649b6492369790092abe896e7"
+        },
+        {
+          "path": "discoverable-goals/twill-understand-software/binding.en.md",
+          "sha256": "b3c45f65504261751d5ab45939cba34e5e3bdd8380238edafa37dfed72d1bb47"
+        },
+        {
+          "path": "discoverable-goals/twill-understand-software/workflow.json",
+          "sha256": "5d9fad379b16fa03c3566ca014ed7d627f14aecc552948b069087ee27e9c2053"
+        }
+      ]
+    },
+    {
+      "skill": "twill-verify-result",
+      "layer": "Task Goal",
+      "distinction_checked": "CheckResult внешнего объекта / Acceptance отчёта",
+      "reason": "Отрицательный verdict внешнего объекта не является автоматически отказом в приёмке отчёта. Исполнитель не получает разрешения исправлять оцениваемый продукт.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-verify-result/SKILL.md",
+          "sha256": "692bf0af9c116037f3b4a67d70a4957aa9b63a27169ea7406c232d92f25057ef"
+        },
+        {
+          "path": "discoverable-goals/twill-verify-result/binding.en.md",
+          "sha256": "039fa357c3205da2236f763112fad5d61a71c5befa5b2ac964641b8fd379e188"
+        },
+        {
+          "path": "discoverable-goals/twill-verify-result/workflow.json",
+          "sha256": "0ae13b3e94c8e8f79d082f7aefa7f0364e1ac7e9d569167230663639fcf4a5a0"
+        }
+      ]
+    },
+    {
+      "skill": "twill-write-documentation",
+      "layer": "Task Goal",
+      "distinction_checked": "Самостоятельная цель документации / no-code shortcut профиля разработки",
+      "reason": "Документ является Result независимо от изменения кода. Goal binding явно отключает непригодное правило пропуска, не отменяя источник, точность и проверку примеров.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-write-documentation/SKILL.md",
+          "sha256": "a2e2d99d8e6067f86613b38000a59b753b6ee123b9fb95517c1ce025c27bd6ec"
+        },
+        {
+          "path": "discoverable-goals/twill-write-documentation/binding.en.md",
+          "sha256": "d11ec6969aaf7e304542be029357a2d5de203d76b3b3f1ccc9d59e2963197b3e"
+        },
+        {
+          "path": "discoverable-goals/twill-write-documentation/workflow.json",
+          "sha256": "4e8d0f7897462a4113b28363d14416b7f38617ec473618231937cad2029647d4"
+        }
+      ]
+    },
+    {
+      "skill": "twill-activity",
+      "layer": "WorkProtocol",
+      "distinction_checked": "Допуск / критерии; приёмка / предъявление; первый / повторный проход",
+      "reason": "Операционные руководства используют единственный язык, не определяют собственные состояния. Первый проход возможен без предыдущего уменьшения; повтор требует строгого подмножества. Смена роли не создаёт независимой проверки.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-activity/SKILL.md",
+          "sha256": "413602c4c405294e4847a2df4e7f9d7ec19d92af5a4be80ace6ae4fd647d5108"
+        }
+      ]
+    },
+    {
+      "skill": "twill-adoption",
+      "layer": "Subject Activity",
+      "distinction_checked": "Размещение / использование",
+      "reason": "Проверяются целевая версия и реальная точка входа. Неопределённый прошлый внешний эффект сначала наблюдается; повторное применение не запускается вслепую.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-adoption/SKILL.md",
+          "sha256": "48f4181c31167c8c758135c838c6c2d1fa1f9c20b3606680048e5cbe223b8816"
+        },
+        {
+          "path": "internal/skills/twill-adoption/subject.json",
+          "sha256": "c0fe1acc7da1f5dcbaaa577b933b43544b24a05cf3dd834e2dfeccb9dec8020d"
+        },
+        {
+          "path": "internal/skills/twill-adoption/references/contract.en.md",
+          "sha256": "4ae872c17e1823da56c31c0f7e050b823cc0a8e8da01c22fb7f1aa50972da220"
+        }
+      ]
+    },
+    {
+      "skill": "twill-as-is",
+      "layer": "Subject Activity",
+      "distinction_checked": "Факты текущего состояния / изменение принятого TO-BE",
+      "reason": "Противоречие источников сообщается и разрешается до зависимой работы. Исследование не получает право переписать замороженный RequirementsBaseline.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-as-is/SKILL.md",
+          "sha256": "7722d5daa9d8d7ff7a1820b78de20fd2680e9ef99cae6a08db0707e0f972bc90"
+        },
+        {
+          "path": "internal/skills/twill-as-is/subject.json",
+          "sha256": "5d795be68da697da3039dce5bcc7c79ddfacdcd65f18e9216b1c7e2811d84ba3"
+        },
+        {
+          "path": "internal/skills/twill-as-is/references/contract.en.md",
+          "sha256": "8c030e113dbc3dd45a1fdb9559acf69ab6c604dbb30747d72990f67ea5a6b326"
+        }
+      ]
+    },
+    {
+      "skill": "twill-codebase-familiarization",
+      "layer": "Subject Activity",
+      "distinction_checked": "Ознакомление / внедрение изменений",
+      "reason": "Нужна карта источников и наблюдаемого поведения; частичное изучение не объявляется полным знанием. Запуски только в разрешённой границе.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-codebase-familiarization/SKILL.md",
+          "sha256": "828916cc789804f7c6b96008f8aa244e7a559995cd79e7cc91428bc20cd2a895"
+        },
+        {
+          "path": "internal/skills/twill-codebase-familiarization/subject.json",
+          "sha256": "c0cc1f317ea0ed87ffac0f344383898c3be8d32f7029e04be5bc7b1be247a441"
+        },
+        {
+          "path": "internal/skills/twill-codebase-familiarization/references/contract.en.md",
+          "sha256": "8a3f4cac59cc1037a31fbda9f17deaaf915e5837b93258f08f19e0360625c352"
+        }
+      ]
+    },
+    {
+      "skill": "twill-data-migration",
+      "layer": "Subject Activity",
+      "distinction_checked": "Количество строк / достаточная сверка",
+      "reason": "Требуются mapping и проверки полной применимой целостности/эквивалентности, не один count. Условия повтора/восстановления устанавливаются по реальным средствам.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-data-migration/SKILL.md",
+          "sha256": "d169de7635d28152cd7c888474fbb17e134cab1603ad19663f5d679eb6e80670"
+        },
+        {
+          "path": "internal/skills/twill-data-migration/subject.json",
+          "sha256": "68a0f17cf82c245e757cd2d8cf8714219a9a5e28b755f18a7b9d05bac0943cfd"
+        },
+        {
+          "path": "internal/skills/twill-data-migration/references/contract.en.md",
+          "sha256": "a96124c2104b4958339f8129131130c95eeddc2e70a0a2f6b31b2682a26a54d0"
+        }
+      ]
+    },
+    {
+      "skill": "twill-documentation",
+      "layer": "Subject Activity",
+      "distinction_checked": "Предметный метод / условия конкретного Goal",
+      "reason": "No-code skip принадлежит профилю разработки. Публичный documentation Goal требует документ и задаёт применимость. Это специализация метода, не новое право ослаблять контракт.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-documentation/SKILL.md",
+          "sha256": "eb7fa728eae0a2a2115f34231131465ffdf5c4b6140f185b7b72aae3dafb9991"
+        },
+        {
+          "path": "internal/skills/twill-documentation/subject.json",
+          "sha256": "3e8e680b1524cb5437148ea9aafa62d2b0ea3fcc3afe53671caafc2feb6e06d5"
+        },
+        {
+          "path": "internal/skills/twill-documentation/references/contract.en.md",
+          "sha256": "c7ef9b8f0870ad4f733c77402da936bba9a3cd1b81c34e65a9a4fe4382bc5248"
+        }
+      ]
+    },
+    {
+      "skill": "twill-environment-change",
+      "layer": "Subject Activity",
+      "distinction_checked": "Разрешённое действие / неизвестный предыдущий эффект",
+      "reason": "Исходное и целевое состояние различимы, эффект перечитывается. Откат лишь восстанавливает прежнее состояние и не заменяет достижение Goal.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-environment-change/SKILL.md",
+          "sha256": "a50ce8b23879cb99bc65ea85d2fe31b363a6712911a3c4f833a6938323c7069b"
+        },
+        {
+          "path": "internal/skills/twill-environment-change/subject.json",
+          "sha256": "d94b2a1deca3a631b0e1d9f0fa507037311e3f7d81965af616115f3cd54cca95"
+        },
+        {
+          "path": "internal/skills/twill-environment-change/references/contract.en.md",
+          "sha256": "67e848f2594736f63d21731d303f877a3f910e0e62bd728430be42a5448d1dbc"
+        }
+      ]
+    },
+    {
+      "skill": "twill-evidence-analysis",
+      "layer": "Subject Activity",
+      "distinction_checked": "Вывод / утверждение или догадка",
+      "reason": "Факты, гипотезы, альтернативы и неопределённость разнесены; необъяснённая догадка не становится Evidence. Неизвестность итогового ответа не запрещает сам исследовательский Goal.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-evidence-analysis/SKILL.md",
+          "sha256": "29d3940aa237b61eddd55e128085df630f11e902059527a954a88d5b489b06c5"
+        },
+        {
+          "path": "internal/skills/twill-evidence-analysis/subject.json",
+          "sha256": "64240df7a4e1c48583bf24462443152972ee1eac3beeb71dcac32fe36c6d4abb"
+        },
+        {
+          "path": "internal/skills/twill-evidence-analysis/references/contract.en.md",
+          "sha256": "370022e4bb6f19d5af01613dad3cc559ae17ff92c30e76b3ffe7d7627d4adadd"
+        }
+      ]
+    },
+    {
+      "skill": "twill-external-assessment",
+      "layer": "Subject Activity",
+      "distinction_checked": "Два режима оценки / самостоятельная приёмка отчёта",
+      "reason": "Conformance оценивает критерии; defect_discovery ищет подтверждённые нарушения в области. Объект оценки и создаваемый отчёт имеют разные условия успешности.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-external-assessment/SKILL.md",
+          "sha256": "abd42efb7a9458c9db768de7f4f2603d310c7a55f804b1506eacaa7558ed7c80"
+        },
+        {
+          "path": "internal/skills/twill-external-assessment/subject.json",
+          "sha256": "7e744506e5e735cd1e7345607d15a9cac7c273ade0756ff48730d619d1781086"
+        },
+        {
+          "path": "internal/skills/twill-external-assessment/references/contract.en.md",
+          "sha256": "496d705353a12c0c8e6cef29fb5c19a3120a8c6fb2548b348c706ce696eeb837"
+        }
+      ]
+    },
+    {
+      "skill": "twill-failure-diagnostics",
+      "layer": "Subject Activity",
+      "distinction_checked": "Наблюдение причины / корреляция",
+      "reason": "Причинное заключение должно иметь воспроизведение/различающее свидетельство либо явно ограниченную неопределённость. Диагностический запуск не разрешает постоянное исправление.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-failure-diagnostics/SKILL.md",
+          "sha256": "60ea32df8c35a702dcd2c01e9b141dc8f7b5c4da4ff5db03915e8334b8cb1b52"
+        },
+        {
+          "path": "internal/skills/twill-failure-diagnostics/subject.json",
+          "sha256": "5d23d6c26268e4622cb558fc55f33f871c134d13439e9bb887c258311dc05935"
+        },
+        {
+          "path": "internal/skills/twill-failure-diagnostics/references/contract.en.md",
+          "sha256": "150acbf04438ffa90738e9cc96c164d7a3f24d4f9758d75475e416bf6ad4cf87"
+        }
+      ]
+    },
+    {
+      "skill": "twill-green-implementation",
+      "layer": "Subject Activity",
+      "distinction_checked": "Зелёные проверки / полное соответствие Goal и сохранности",
+      "reason": "Подтверждённый недопустимый побочный эффект запрещает приёмку даже после раскрытия в отчёте. Успешные тесты не заменяют семантические критерии.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-green-implementation/SKILL.md",
+          "sha256": "a3a671fe800cc7e567ca1b6044544a8253c1360c5cc9fc06f937e6dacae97ff6"
+        },
+        {
+          "path": "internal/skills/twill-green-implementation/subject.json",
+          "sha256": "c4d3693b5540222849e3625e60f940d245aad16679ab9f7406c429f0888a0c7c"
+        },
+        {
+          "path": "internal/skills/twill-green-implementation/references/contract.en.md",
+          "sha256": "8b319218e20af66cb2e94b6abbbc6bd842537868e53f8ba901f19bc1a5a048ab"
+        }
+      ]
+    },
+    {
+      "skill": "twill-integration",
+      "layer": "Subject Activity",
+      "distinction_checked": "Объединённый результат / автоматически доставленная Task",
+      "reason": "Идентифицируются source и target; проверки до merge не доказывают объединённый кандидат. Обязательная доставка отдельно устанавливается выбранной целью.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-integration/SKILL.md",
+          "sha256": "04de1d50bbd9e9e9c99f7b55ca837c9e9674eea1aa9ea40ea92b7604ec3c5ec3"
+        },
+        {
+          "path": "internal/skills/twill-integration/subject.json",
+          "sha256": "281bd6bfec44fe9f295f4b1f64ffef28af1cda3a645de4dc593b63569d5d7d7c"
+        },
+        {
+          "path": "internal/skills/twill-integration/references/contract.en.md",
+          "sha256": "c1e267ca41617464ec0c4c3741b9b1c18895573aaa351f4af831a5f0a858780c"
+        }
+      ]
+    },
+    {
+      "skill": "twill-profiling",
+      "layer": "Subject Activity",
+      "distinction_checked": "Измеренные значения / объяснение и неопределённость",
+      "reason": "Сохраняются условия нагрузки, метод и сырые данные; интерпретация требует проверки альтернатив. Весь профиль не получает refactoring-порог 3% автоматически.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-profiling/SKILL.md",
+          "sha256": "90e7885024aa875e7325e0ede25492e3eb5b1ae52d14825e1f63e357a5ef853b"
+        },
+        {
+          "path": "internal/skills/twill-profiling/subject.json",
+          "sha256": "0f710514e0947507c5cc1feaf797827095f7d7ded87adf0d4738be0716fd4271"
+        },
+        {
+          "path": "internal/skills/twill-profiling/references/contract.en.md",
+          "sha256": "5873d3ad6e263b0c37d7590fc7278175620c09fe2e3c603ae4aedb684db49745"
+        }
+      ]
+    },
+    {
+      "skill": "twill-publication",
+      "layer": "Subject Activity",
+      "distinction_checked": "Наличие записи / доступность нужного выпуска",
+      "reason": "Readback фактического артефакта обязателен. Локальная декларация published не заменяет наблюдение цели и не доказывает эксплуатационное использование.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-publication/SKILL.md",
+          "sha256": "b570856fe84a7be3dd7f35614db0fea992493ee2d79015b9762e901d3128c935"
+        },
+        {
+          "path": "internal/skills/twill-publication/subject.json",
+          "sha256": "ed97796761158d0e37d0095bb6a30a39a07ffe699b2e975359b4e93b4a49d329"
+        },
+        {
+          "path": "internal/skills/twill-publication/references/contract.en.md",
+          "sha256": "6597f9be1d0038892b392f8deff0f68506edc26ff5afc28697ec9e6b5603c7e3"
+        }
+      ]
+    },
+    {
+      "skill": "twill-red-tests",
+      "layer": "Subject Activity",
+      "distinction_checked": "Содержательное падение / ошибка теста или окружения",
+      "reason": "RED подтверждает отсутствие нового требуемого поведения. Ошибка окружения не проходит как требуемое свидетельство; фактические ожидания не ослабляются.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-red-tests/SKILL.md",
+          "sha256": "cbf53fab2615b37c456a4bc468a781df068c02a29225169db9be82c9f299d81b"
+        },
+        {
+          "path": "internal/skills/twill-red-tests/subject.json",
+          "sha256": "7448e40b67fc017e02cb8738b851cbfaa9c462023cb0a223005580495bd09626"
+        },
+        {
+          "path": "internal/skills/twill-red-tests/references/contract.en.md",
+          "sha256": "b3e74f56dc6dcfb40e80a039aabd59203b96d532d53b121a090989c58d02e28a"
+        }
+      ]
+    },
+    {
+      "skill": "twill-refactoring",
+      "layer": "Subject Activity",
+      "distinction_checked": "Одна гипотеза / одна правка; нет возможности / мало свидетельств",
+      "reason": "Одна гипотеза может включать несколько преобразований. Нужна структурная оценка, а не автоматический skip по GREEN; 3% применяются только к количественным заявлениям о времени/ресурсах.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-refactoring/SKILL.md",
+          "sha256": "70f5e116915258e21f17353f20a330d999b6289985c657b7aa98d27c90a3c834"
+        },
+        {
+          "path": "internal/skills/twill-refactoring/subject.json",
+          "sha256": "9d6b092b5eba2a907a43fc771f979c948000a9a660f1602ca4d991bff976cdbb"
+        },
+        {
+          "path": "internal/skills/twill-refactoring/references/contract.en.md",
+          "sha256": "af7d1f884b859c9535a3b9fbd834d9e5a25e1d40ba36d0cea0694c2af4db714b"
+        }
+      ]
+    },
+    {
+      "skill": "twill-service-restoration",
+      "layer": "Subject Activity",
+      "distinction_checked": "Услуга для потребителя / запущенный сервер",
+      "reason": "Критерий восстановления задаётся наблюдением сервиса, не process-up. Остаточное расследование можно вынести, но не скрывать невосстановленные обязательные функции.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-service-restoration/SKILL.md",
+          "sha256": "78e2bb1f9e0125cc0b150095d015ef59e86492295615a34217013a4cf6c64c4c"
+        },
+        {
+          "path": "internal/skills/twill-service-restoration/subject.json",
+          "sha256": "a1552a9fcf9563a53e3c92cde3eefb4715399f64239c27c18e504d2e7f329d4b"
+        },
+        {
+          "path": "internal/skills/twill-service-restoration/references/contract.en.md",
+          "sha256": "a0f4945e0b7c37a15ef8be2ba1a0c0b93f690980ec56c18bc240d2d658cd6140"
+        }
+      ]
+    },
+    {
+      "skill": "twill-software-retirement",
+      "layer": "Subject Activity",
+      "distinction_checked": "Отключённый компонент / выполненные сохранные обязанности",
+      "reason": "Прекращение доступности, обработка данных/потребителей и обязательное сохранение задаются Contract. Нет общего разрешения удалить любые зависимости.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-software-retirement/SKILL.md",
+          "sha256": "18af5bbb98ec619550cc886f636199a46fd63398989041c35d17c515151bad72"
+        },
+        {
+          "path": "internal/skills/twill-software-retirement/subject.json",
+          "sha256": "1691e5de117e47b2ec6fd272c2fbead1d9dc74e0a76112f1b2d142b7744baece"
+        },
+        {
+          "path": "internal/skills/twill-software-retirement/references/contract.en.md",
+          "sha256": "84809a496f4acf55aaa22d2d11797727099d5ce88d3824e738b0f2ec3790f1c9"
+        }
+      ]
+    },
+    {
+      "skill": "twill-solution-planning",
+      "layer": "Subject Activity",
+      "distinction_checked": "Предметный проект / подготовка его создания",
+      "reason": "Проект содержит инженерный способ достижения требований. Служебная Preparation не подменяет сам SolutionDesign; особенности самостоятельного проектирования задаёт Goal binding.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-solution-planning/SKILL.md",
+          "sha256": "52e007b19c248b6242af19d1ea0159d5d8737c92b23d10267b10ca22f42c0c11"
+        },
+        {
+          "path": "internal/skills/twill-solution-planning/subject.json",
+          "sha256": "9b8316880498a3c7f5d6b2f8bfe237908afefb403fa276818747c17ccafb6af9"
+        },
+        {
+          "path": "internal/skills/twill-solution-planning/references/contract.en.md",
+          "sha256": "5991d53968e31beda8a50105a7f4197b241c1485104d52b9f7fda3db6b6eab4a"
+        }
+      ]
+    },
+    {
+      "skill": "twill-sprint-composition",
+      "layer": "Subject Activity",
+      "distinction_checked": "Несколько задач / доказанная композиция",
+      "reason": "Требуются distinct Task Results, обоснованные зависимости и покрытие общей цели. Подтверждённая запись объектов не означает, что эти задачи уже выполнены.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-sprint-composition/SKILL.md",
+          "sha256": "e313f5912e4596a08b8697eb17c279871cdc6249b241fb75bf8588785b538236"
+        },
+        {
+          "path": "internal/skills/twill-sprint-composition/subject.json",
+          "sha256": "77ce0620e10ce7547e3592ae261618319f6ef65f72803a685b01861a734740b3"
+        },
+        {
+          "path": "internal/skills/twill-sprint-composition/references/contract.en.md",
+          "sha256": "c819f82e84c5da31fa3d594bb72ca0f452e7bd36eeabe9dec635caed6d83a7f2"
+        }
+      ]
+    },
+    {
+      "skill": "twill-task-contract-authoring",
+      "layer": "Subject Activity",
+      "distinction_checked": "Уточнение Customer / G53 CustomerDecision",
+      "reason": "Исправлено употребление узкого CustomerDecision для любых вопросов. G53/C20/E21 оставлены только для keep/replace; обычное уточнение не является дисциплинарным переходом.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-task-contract-authoring/SKILL.md",
+          "sha256": "cd7ca6ab94b6401086d807b197b14d510950301e552e1070e578f1c7a7730a7d"
+        },
+        {
+          "path": "internal/skills/twill-task-contract-authoring/subject.json",
+          "sha256": "9cd8a3f290a3785727750a807df00d7b5c7fff377a62b72b7bc687f5982613b0"
+        },
+        {
+          "path": "internal/skills/twill-task-contract-authoring/references/contract.en.md",
+          "sha256": "6e0adfa3b718b0b1af1a7c8b178f0d9d4fd91ed06737c582dffc21def9727456"
+        }
+      ]
+    },
+    {
+      "skill": "twill-test-package-development",
+      "layer": "Subject Activity",
+      "distinction_checked": "Оракул / вызов проверяемой реализации",
+      "reason": "Expected values не вычисляются проверяемой production-функцией. Sensitivity свидетельства дополняют прохождение тестов; искусственный RED всего пакета не нужен.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-test-package-development/SKILL.md",
+          "sha256": "8b47cc83adb218ba2b06d881d8009a231c41f51286abd0b3a22a1d48211bf809"
+        },
+        {
+          "path": "internal/skills/twill-test-package-development/subject.json",
+          "sha256": "ba5a55e64a366186da918d1202010ef44cbfb4698a84d0d9f877ea6be133af14"
+        },
+        {
+          "path": "internal/skills/twill-test-package-development/references/contract.en.md",
+          "sha256": "2cd51b08ba660f82b0d3a7d3151556353867da341b7d592fe44f82afa7471fcc"
+        }
+      ]
+    },
+    {
+      "skill": "twill-to-be",
+      "layer": "Subject Activity",
+      "distinction_checked": "Требования и GoalCondition / подтверждённые факты",
+      "reason": "Условия могут быть сформулированы до AS-IS, но фактическое основание, используемое для зависимой работы, проверяется независимо. Применяется приоритет канонической factual-basis policy.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "internal/skills/twill-to-be/SKILL.md",
+          "sha256": "5d138d342e9bfab4f58135ca6de5c4ec979d8cb1e9abcec5e56504906d2d655f"
+        },
+        {
+          "path": "internal/skills/twill-to-be/subject.json",
+          "sha256": "b4f0af180624d1631be73223280b7c5dfbd9ef89656ce8c770b6e67449d3be45"
+        },
+        {
+          "path": "internal/skills/twill-to-be/references/contract.en.md",
+          "sha256": "a43b63fa7de393196917544deab658e77a27d5ecabc8983b9f65ab95a00bbd96"
+        }
+      ]
+    },
+    {
+      "skill": "twill-any-work",
+      "layer": "Public workflow",
+      "distinction_checked": "Произвольный предмет / универсальный двухфазный протокол",
+      "reason": "Публичная точка входа выбирает заданную заказчиком деятельность и читает существующий twill-activity. Подготовка не выдаётся за исполнение или приёмку; конкретная цель Poise и фиксированный программный маршрут не добавляются.",
+      "verdict": "consistent_under_current_language_and_explicit_goal_binding",
+      "reviewer": "author self-review; no independent agent claim",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-any-work/SKILL.md",
+          "sha256": "db31e8271c6ede873f0b2ac00772b695713db677cba6c28ee0f59422eb7c966a"
+        }
+      ]
+    },
+    {
+      "skill": "twill-publish-version",
+      "distinction_checked": true,
+      "reason": "Executor self-review: one publication Goal reuses accepted source; metadata and consumer availability reviews preserve Preparation/Execution authority; no new language entity, product development or deployment. Independent task inspection is separate.",
+      "evidence": [
+        {
+          "path": "discoverable-goals/twill-publish-version/SKILL.md",
+          "sha256": "4259dcd31eacc0fc44673505334c36d0661b11cfa7cca489e62b98b7176d3fe0"
+        },
+        {
+          "path": "discoverable-goals/twill-publish-version/binding.en.md",
+          "sha256": "9bb33c9489a228ce797d8400a1a385ade013545f4d4086b7a4285ae461116dd5"
+        },
+        {
+          "path": "discoverable-goals/twill-publish-version/workflow.json",
+          "sha256": "8090e139994ced75fd335c5391e2c7285ba1db17ebc5c6d16941d803f3ec8caf"
+        }
+      ]
+    }
+  ]
+}

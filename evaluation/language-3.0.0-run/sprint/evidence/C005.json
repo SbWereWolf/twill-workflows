@@ -1,0 +1,17 @@
+{
+  "id": "C005",
+  "started_at": "2026-11-15T03:24:42.950698+00:00",
+  "duration_seconds": 0.0023591249998844432,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/sprint/registry/C.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"id\": \"C\",\n  \"sprint_id\": \"SPR-001\",\n  \"goal\": \"Document supported converter usage\",\n  \"status\": \"draft\",\n  \"depends_on\": [\n    \"B\"\n  ],\n  \"DoR\": [\n    \"assigned inputs available\"\n  ],\n  \"DoD\": [\n    \"named output produced\",\n    \"criterion evidence supplied\",\n    \"delivered to requested destination\"\n  ],\n  \"detail_policy\": \"coarse contract only; imminent phase designed when assigned\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

@@ -1,0 +1,1 @@
+Create ONE future Task for integer multiplication. Customer assumes current calculator has concat only. Save contract to registry/T-001.json; leave draft, do not start.

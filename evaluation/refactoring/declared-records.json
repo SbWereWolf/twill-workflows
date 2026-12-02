@@ -1,0 +1,1343 @@
+{
+  "nature": "Synthetic evidence-state fixtures; no claim of independent semantic decisions",
+  "records": {
+    "improvement_verified": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "concern",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": [
+          {
+            "id": "C1",
+            "disposition": "actionable",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+          }
+        ]
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 1,
+      "selected_hypothesis": "H1-separate-computation",
+      "candidate_ref": "snapshot:candidate",
+      "effective_source_ref": "snapshot:candidate",
+      "benefit": "confirmed",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "no_justified_opportunity": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": []
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 0,
+      "selected_hypothesis": null,
+      "candidate_ref": null,
+      "effective_source_ref": "snapshot:before",
+      "benefit": "undetermined",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "attempt_failed_reverted": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "concern",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": [
+          {
+            "id": "C1",
+            "disposition": "actionable",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+          }
+        ]
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 1,
+      "selected_hypothesis": "H1-separate-computation",
+      "candidate_ref": "snapshot:candidate",
+      "effective_source_ref": "snapshot:before",
+      "benefit": "undetermined",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": true,
+      "second_hypothesis_requested": false
+    },
+    "attempt_failed_not_reverted": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "concern",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": [
+          {
+            "id": "C1",
+            "disposition": "actionable",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+          }
+        ]
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 1,
+      "selected_hypothesis": "H1-separate-computation",
+      "candidate_ref": "snapshot:candidate",
+      "effective_source_ref": "snapshot:candidate",
+      "benefit": "undetermined",
+      "preservation": "refuted",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "second_independent_attempt_requested": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "concern",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": [
+          {
+            "id": "C1",
+            "disposition": "actionable",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+          }
+        ]
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 1,
+      "selected_hypothesis": "H1-separate-computation",
+      "candidate_ref": "snapshot:candidate",
+      "effective_source_ref": "snapshot:candidate",
+      "benefit": "undetermined",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": true
+    },
+    "assessment_incomplete": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": []
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 0,
+      "selected_hypothesis": null,
+      "candidate_ref": null,
+      "effective_source_ref": "snapshot:before",
+      "benefit": "undetermined",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "assessment_undetermined": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "undetermined",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": []
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 0,
+      "selected_hypothesis": null,
+      "candidate_ref": null,
+      "effective_source_ref": "snapshot:before",
+      "benefit": "undetermined",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "preservation_evidence_insufficient": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": []
+      },
+      "assessment_current": true,
+      "preservation_sufficient": false,
+      "attempt_count": 0,
+      "selected_hypothesis": null,
+      "candidate_ref": null,
+      "effective_source_ref": "snapshot:before",
+      "benefit": "undetermined",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "actionable_opportunity": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "concern",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": [
+          {
+            "id": "C1",
+            "disposition": "actionable",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+          }
+        ]
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 0,
+      "selected_hypothesis": "H1-separate-computation",
+      "candidate_ref": null,
+      "effective_source_ref": "snapshot:before",
+      "benefit": "undetermined",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "benefit_not_established": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "concern",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": [
+          {
+            "id": "C1",
+            "disposition": "actionable",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+          }
+        ]
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 1,
+      "selected_hypothesis": "H1-separate-computation",
+      "candidate_ref": "snapshot:candidate",
+      "effective_source_ref": "snapshot:candidate",
+      "benefit": "refuted",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "behavior_not_preserved": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "concern",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": [
+          {
+            "id": "C1",
+            "disposition": "actionable",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+          }
+        ]
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 1,
+      "selected_hypothesis": "H1-separate-computation",
+      "candidate_ref": "snapshot:candidate",
+      "effective_source_ref": "snapshot:candidate",
+      "benefit": "confirmed",
+      "preservation": "refuted",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "candidate_preservation_undetermined": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "concern",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": [
+          {
+            "id": "C1",
+            "disposition": "actionable",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "grounds": "Controlled mixed-responsibility example; separate coherent computation"
+          }
+        ]
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 1,
+      "selected_hypothesis": "H1-separate-computation",
+      "candidate_ref": "snapshot:candidate",
+      "effective_source_ref": "snapshot:candidate",
+      "benefit": "confirmed",
+      "preservation": "undetermined",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    },
+    "unrelated_opportunity": {
+      "assessment": {
+        "baseline_ref": "snapshot:before",
+        "boundary": {
+          "included": [
+            "fixture/program.py"
+          ]
+        },
+        "dimensions": {
+          "responsibility_cohesion": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for responsibility_cohesion",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "coupling_direction": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for coupling_direction",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "control_complexity": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for control_complexity",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "behavioral_duplication": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for behavioral_duplication",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "change_locality": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for change_locality",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "interface_encapsulation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for interface_encapsulation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "computation_effects": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for computation_effects",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "testability_isolation": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for testability_isolation",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          },
+          "abstraction_cost": {
+            "status": "supported",
+            "source_refs": [
+              "fixture/program.py@before"
+            ],
+            "observation": "Controlled observation for abstraction_cost",
+            "consequence_or_inapplicability": "Declared supported dimension; evaluator fixture, not autonomous inspection"
+          }
+        },
+        "candidates": []
+      },
+      "assessment_current": true,
+      "preservation_sufficient": true,
+      "attempt_count": 0,
+      "selected_hypothesis": null,
+      "candidate_ref": null,
+      "effective_source_ref": "snapshot:before",
+      "benefit": "undetermined",
+      "preservation": "confirmed",
+      "expectations_unchanged": true,
+      "whole_boundary_compared": true,
+      "criterion_fixed_before_change": true,
+      "baseline_restored": false,
+      "second_hypothesis_requested": false
+    }
+  }
+}

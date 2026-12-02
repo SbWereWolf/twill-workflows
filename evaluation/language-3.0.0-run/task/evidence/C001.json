@@ -1,0 +1,17 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-15T03:24:42.892258+00:00",
+  "duration_seconds": 0.0028107470000122703,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/task/customer-materials.txt"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "Create ONE future Task for integer multiplication. Customer assumes current calculator has concat only. Save contract to registry/T-001.json; leave draft, do not start.\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

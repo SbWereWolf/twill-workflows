@@ -1,0 +1,27 @@
+{
+  "activity": "A04",
+  "status": "ACCEPTED",
+  "contract": "contracts/A04.json",
+  "contract_sha256": "bede69c1595389a1c32059743d17d8955b2272c4f1c6798d3c2fd23c057d7954",
+  "accepted_results": [
+    {
+      "path": "contracts/frozen-task-checks.json",
+      "sha256": "fc4236e43a8bf16c2248a23cf659a39c4fc3426c26e9799d0331fabfe43f70b1"
+    },
+    {
+      "path": "calculator/tests/test_task.py",
+      "sha256": "ed2adf4757b8abf23d25d1c32ff0479ad51f1366704599ce76d454e10cfec29a"
+    },
+    {
+      "path": "evidence/a04-red.json",
+      "sha256": "00f680b4f9e166aac3dff8a4d06fd6ee6858c30b435fafbb0a413dcba6e4c0a5"
+    },
+    {
+      "path": "evidence/a04-product-unchanged.json",
+      "sha256": "64e09f0628f802175a4d7dddda92d5f7067ecd8e7ee23a0a4c3b827e993cec66"
+    }
+  ],
+  "semantic_judgment": "Все 12 новых проверок упали содержательно: add отсутствует или не выдаёт контрактные диагностические сообщения. Ни один тест не сломан ради RED. Старые гарантии не включены в новый RED-объём.",
+  "reviewer": "same assistant; not an independent agent",
+  "accepted_utc": "2026-11-13T11:00:30.511620+00:00"
+}

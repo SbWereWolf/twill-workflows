@@ -1,0 +1,22 @@
+{
+  "skill": "twill-red-tests",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "cbf53fab2615b37c456a4bc468a781df068c02a29225169db9be82c9f299d81b"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "7448e40b67fc017e02cb8738b851cbfaa9c462023cb0a223005580495bd09626"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "b3e74f56dc6dcfb40e80a039aabd59203b96d532d53b121a090989c58d02e28a"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

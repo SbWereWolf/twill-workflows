@@ -1,0 +1,10 @@
+[
+  {
+    "at": "2026-11-14T04:22:42.009774+00:00",
+    "observation": "Current version already supports add/sub, not concat only.",
+    "request": "Clarify the material discrepancy before dependent work.",
+    "response": "Synthetic Customer: preserve add/sub/concat; new future Task is integer multiplication only; publish one draft, do not execute it.",
+    "authority": "pre-authored simulation response; not a real new Customer decision",
+    "after_observation_command": "C003"
+  }
+]

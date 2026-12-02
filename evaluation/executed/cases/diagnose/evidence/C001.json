@@ -1,0 +1,17 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-14T04:22:40.211518+00:00",
+  "duration_seconds": 0.0017304749999311753,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/diagnose/subject/service.conf"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "ENDPOINT=http://127.0.0.1:1/health\nSTORAGE=available\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "twill-design-solution",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "a9621cec0a84274aa09f5c6bd548f2244258e2660138cd0841174b974f9ff63a"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "ce53fc3ab26934f6afab4ad58d9f82b54701a62de4e8c4ae79865ed727dc69e7"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "d03fac8e727963faae6907ecc74ea1d7bacbc341a8fa0835a72e08edfafd8a4c"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

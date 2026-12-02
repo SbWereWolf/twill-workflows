@@ -1,0 +1,18 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-15T03:24:41.773601+00:00",
+  "duration_seconds": 0.0020389829999203357,
+  "argv": [
+    "cp",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/restore/healthy.txt",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/restore/service/health"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

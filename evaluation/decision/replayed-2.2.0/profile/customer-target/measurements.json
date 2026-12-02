@@ -1,0 +1,62 @@
+[
+  {
+    "series": "measurement",
+    "duration_s": 0.019573533999846404,
+    "resource_output": "wall_s=0.01 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C004.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.020914795999942726,
+    "resource_output": "wall_s=0.01 user_s=0.00 system_s=0.01 max_rss_kb=8064",
+    "command_ref": "evidence/C005.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.02035391499975958,
+    "resource_output": "wall_s=0.01 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C006.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.018767539000236866,
+    "resource_output": "wall_s=0.01 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C007.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.01859795300015321,
+    "resource_output": "wall_s=0.01 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C008.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.022566544999790494,
+    "resource_output": "wall_s=0.02 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C009.json"
+  },
+  {
+    "series": "measurement",
+    "duration_s": 0.01940087399998447,
+    "resource_output": "wall_s=0.01 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C010.json"
+  },
+  {
+    "series": "confirmation",
+    "duration_s": 0.02009243600014088,
+    "resource_output": "wall_s=0.01 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C011.json"
+  },
+  {
+    "series": "confirmation",
+    "duration_s": 0.018492924999918614,
+    "resource_output": "wall_s=0.01 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C012.json"
+  },
+  {
+    "series": "confirmation",
+    "duration_s": 0.01943300300035844,
+    "resource_output": "wall_s=0.01 user_s=0.01 system_s=0.00 max_rss_kb=8064",
+    "command_ref": "evidence/C013.json"
+  }
+]

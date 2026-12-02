@@ -1,0 +1,19 @@
+{
+  "id": "C023",
+  "started_at": "2026-11-14T04:22:42.407657+00:00",
+  "duration_seconds": 0.009048476999964805,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "/mnt/data/cal-scenario-run-03/development/customer-repository/greet.py",
+    "Ada"
+  ],
+  "cwd": "customer-target",
+  "exit_code": 0,
+  "stdout": "Hello, Ada!\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

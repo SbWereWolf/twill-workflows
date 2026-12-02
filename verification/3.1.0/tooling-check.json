@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "catalogue",
+    "profiles",
+    "43 skills",
+    "A06 refs",
+    "source pins"
+  ],
+  "errors": [],
+  "limitation": "Not proof of provider execution or semantic AI acceptance"
+}

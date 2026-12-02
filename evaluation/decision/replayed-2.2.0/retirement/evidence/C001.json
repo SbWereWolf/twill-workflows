@@ -1,0 +1,24 @@
+{
+  "id": "C001",
+  "started_at": "2026-11-14T05:52:59.231219+00:00",
+  "duration_seconds": 0.006542526999965048,
+  "argv": [
+    "curl",
+    "--noproxy",
+    "*",
+    "-sS",
+    "-o",
+    "/dev/null",
+    "-w",
+    "%{http_code}",
+    "http://127.0.0.1:33699/R"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "404",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

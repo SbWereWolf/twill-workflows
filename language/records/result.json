@@ -1,0 +1,53 @@
+{
+  "record_status": "template",
+  "address": {
+    "task_id": null,
+    "activity_id": null,
+    "phase": null,
+    "operation": null,
+    "role": null
+  },
+  "contract_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "input_refs": [],
+  "result_revision": null,
+  "artifacts": [],
+  "external_state": null,
+  "completed_work_steps": [],
+  "changes": [
+    {
+      "subject_ref": {
+        "id": null,
+        "revision": null,
+        "uri": null,
+        "sha256": null
+      },
+      "finding_refs": [],
+      "necessity": null
+    }
+  ],
+  "criterion_evidence": [
+    {
+      "criterion_id": null,
+      "verification_method_ref": {
+        "id": null,
+        "revision": null,
+        "uri": null,
+        "sha256": null
+      },
+      "evidence_refs": [],
+      "outcome": null
+    }
+  ],
+  "limitations": [],
+  "deferred_proposal_refs": [],
+  "requested_command": "SubmitResult",
+  "submission_receipt_ref": null,
+  "language_version": "2.0.0",
+  "language_manifest_ref": "language/LANGUAGE-MANIFEST.json",
+  "language_reference_base": "package_root, distinct from Task work_root"
+}

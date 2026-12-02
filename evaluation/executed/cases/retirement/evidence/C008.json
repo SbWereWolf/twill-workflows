@@ -1,0 +1,17 @@
+{
+  "id": "C008",
+  "started_at": "2026-11-14T04:22:41.480774+00:00",
+  "duration_seconds": 0.004204880999964189,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/cal-scenario-run-03/retirement/archive.txt"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "8981ee32f1e9f22fb57e3a5c92a4fa617dd196757a60e8c222d083fda423f710  /mnt/data/cal-scenario-run-03/retirement/archive.txt\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

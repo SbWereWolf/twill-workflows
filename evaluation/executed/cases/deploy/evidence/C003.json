@@ -1,0 +1,17 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-14T04:22:40.786862+00:00",
+  "duration_seconds": 0.00361003900002288,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/cal-scenario-run-03/deploy/subject/calc.pyz"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "a31af9c34cb45c4e095468c254b26f1a4c7d40f7bec3dab52d0a661c18ca84a0  /mnt/data/cal-scenario-run-03/deploy/subject/calc.pyz\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

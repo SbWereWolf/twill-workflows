@@ -1,0 +1,18 @@
+{
+  "id": "C005",
+  "started_at": "2026-11-14T05:52:59.781759+00:00",
+  "duration_seconds": 0.0033357570000589476,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/task/work/RESULT.ru.md",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/task/customer-target/RESULT.ru.md"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "fba8b43f6e25e9cad9c77d36bd0bd162a4f6fb028f61c1bba3307c61e8130a3b  /mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/task/work/RESULT.ru.md\nfba8b43f6e25e9cad9c77d36bd0bd162a4f6fb028f61c1bba3307c61e8130a3b  /mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/task/customer-target/RESULT.ru.md\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

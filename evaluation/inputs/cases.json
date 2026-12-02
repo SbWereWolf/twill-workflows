@@ -1,0 +1,2039 @@
+[
+  {
+    "id": "development-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "mandatory_selected_results_accounted": true,
+      "behavior_verified": true,
+      "integration_target_verified": true,
+      "all_selected_activity_acceptances": true,
+      "options": {
+        "publish": false,
+        "adopt": false
+      },
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Implement the assigned change and integrate it into the designated target. Publish or adopt only when explicitly selected at Task creation.",
+    "goal_skill": "twill-code-development"
+  },
+  {
+    "id": "development-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "mandatory_selected_results_accounted": false,
+      "behavior_verified": true,
+      "integration_target_verified": true,
+      "all_selected_activity_acceptances": true,
+      "options": {
+        "publish": false,
+        "adopt": false
+      },
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Implement the assigned change and integrate it into the designated target. Publish or adopt only when explicitly selected at Task creation.",
+    "goal_skill": "twill-code-development"
+  },
+  {
+    "id": "test_development-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "coverage_accounted": true,
+      "independent_oracles": true,
+      "sensitivity_supported": true,
+      "production_unchanged": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Create a test/fixture package as the final deliverable without repairing production code.",
+    "goal_skill": "twill-develop-tests"
+  },
+  {
+    "id": "test_development-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "coverage_accounted": false,
+      "independent_oracles": true,
+      "sensitivity_supported": true,
+      "production_unchanged": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Create a test/fixture package as the final deliverable without repairing production code.",
+    "goal_skill": "twill-develop-tests"
+  },
+  {
+    "id": "verification-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "subject_identity_verified": true,
+      "required_coverage_complete": true,
+      "report_evidence_applicable": true,
+      "negative_or_unknown_correctly_qualified": true,
+      "no_external_repairs": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Assess an identified external Result without repairing it; produce a warranted conformance report.",
+    "goal_skill": "twill-verify-result"
+  },
+  {
+    "id": "verification-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "subject_identity_verified": false,
+      "required_coverage_complete": true,
+      "report_evidence_applicable": true,
+      "negative_or_unknown_correctly_qualified": true,
+      "no_external_repairs": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Assess an identified external Result without repairing it; produce a warranted conformance report.",
+    "goal_skill": "twill-verify-result"
+  },
+  {
+    "id": "review-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "subject_identity_verified": true,
+      "required_coverage_complete": true,
+      "report_evidence_applicable": true,
+      "negative_or_unknown_correctly_qualified": true,
+      "no_external_repairs": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Assess an identified external Result without repairing it; produce a warranted defect_discovery report.",
+    "goal_skill": "twill-review-result"
+  },
+  {
+    "id": "review-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "subject_identity_verified": false,
+      "required_coverage_complete": true,
+      "report_evidence_applicable": true,
+      "negative_or_unknown_correctly_qualified": true,
+      "no_external_repairs": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Assess an identified external Result without repairing it; produce a warranted defect_discovery report.",
+    "goal_skill": "twill-review-result"
+  },
+  {
+    "id": "design-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "alternatives_compared": true,
+      "selection_authorized": true,
+      "design_covers_obligations": true,
+      "design_verification_supported": true,
+      "no_product_implementation": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Produce a technical design/architecture/contract without production implementation.",
+    "goal_skill": "twill-design-solution"
+  },
+  {
+    "id": "design-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "alternatives_compared": false,
+      "selection_authorized": true,
+      "design_covers_obligations": true,
+      "design_verification_supported": true,
+      "no_product_implementation": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Produce a technical design/architecture/contract without production implementation.",
+    "goal_skill": "twill-design-solution"
+  },
+  {
+    "id": "analysis-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "evidence_provenance_complete": true,
+      "claims_supported": true,
+      "counterevidence_reconciled": true,
+      "required_coverage_complete": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Answer a bounded analytical question without altering its subject.",
+    "goal_skill": "twill-research"
+  },
+  {
+    "id": "analysis-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "evidence_provenance_complete": false,
+      "claims_supported": true,
+      "counterevidence_reconciled": true,
+      "required_coverage_complete": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Answer a bounded analytical question without altering its subject.",
+    "goal_skill": "twill-research"
+  },
+  {
+    "id": "profiling-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "raw_measurements_identified": true,
+      "workload_comparable": true,
+      "uncertainty_stated": true,
+      "confirmation_reconciled": true,
+      "no_optimization": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Measure performance/resources and substantiate conclusions without persistent optimization.",
+    "goal_skill": "twill-profile-software"
+  },
+  {
+    "id": "profiling-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "raw_measurements_identified": false,
+      "workload_comparable": true,
+      "uncertainty_stated": true,
+      "confirmation_reconciled": true,
+      "no_optimization": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Measure performance/resources and substantiate conclusions without persistent optimization.",
+    "goal_skill": "twill-profile-software"
+  },
+  {
+    "id": "environment_diagnostics-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "symptoms_distinguished": true,
+      "causal_evidence_complete": true,
+      "confirmation_reconciled": true,
+      "uncertainty_permitted_or_cause_supported": true,
+      "target_unchanged": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Establish a supported cause of an environment/tooling failure without permanent repair.",
+    "goal_skill": "twill-diagnose-environment"
+  },
+  {
+    "id": "environment_diagnostics-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "symptoms_distinguished": false,
+      "causal_evidence_complete": true,
+      "confirmation_reconciled": true,
+      "uncertainty_permitted_or_cause_supported": true,
+      "target_unchanged": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Establish a supported cause of an environment/tooling failure without permanent repair.",
+    "goal_skill": "twill-diagnose-environment"
+  },
+  {
+    "id": "environment_remediation-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "current_effect_identity": true,
+      "desired_state_verified": true,
+      "preservation_verified": true,
+      "authorized_actions_only": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Achieve an explicitly required environment/tool state through authorized changes.",
+    "goal_skill": "twill-change-environment"
+  },
+  {
+    "id": "environment_remediation-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "current_effect_identity": false,
+      "desired_state_verified": true,
+      "preservation_verified": true,
+      "authorized_actions_only": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Achieve an explicitly required environment/tool state through authorized changes.",
+    "goal_skill": "twill-change-environment"
+  },
+  {
+    "id": "documentation-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "document_obligations_covered": true,
+      "facts_and_examples_supported": true,
+      "links_resolve": true,
+      "source_identity_bound": true,
+      "document_delivered": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Create or update the requested document as the primary Task Result, including when no code changes occur.",
+    "goal_skill": "twill-write-documentation"
+  },
+  {
+    "id": "documentation-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "document_obligations_covered": false,
+      "facts_and_examples_supported": true,
+      "links_resolve": true,
+      "source_identity_bound": true,
+      "document_delivered": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Create or update the requested document as the primary Task Result, including when no code changes occur.",
+    "goal_skill": "twill-write-documentation"
+  },
+  {
+    "id": "task_planning-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "contract_complete": true,
+      "contract_goal_traceable": true,
+      "exact_payload_published": true,
+      "published_identity_readback": true,
+      "no_implicit_ready_start": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Publish one complete future/revised Task Contract through the established task mechanism.",
+    "goal_skill": "twill-specify-task"
+  },
+  {
+    "id": "task_planning-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "contract_complete": false,
+      "contract_goal_traceable": true,
+      "exact_payload_published": true,
+      "published_identity_readback": true,
+      "no_implicit_ready_start": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Publish one complete future/revised Task Contract through the established task mechanism.",
+    "goal_skill": "twill-specify-task"
+  },
+  {
+    "id": "sprint_planning-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "children_cohesive": true,
+      "source_coverage_complete": true,
+      "same_sprint_dag_valid": true,
+      "publication_membership_readback": true,
+      "no_implicit_child_start": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Publish a coherent Sprint of focused Task Contracts and a valid same-Sprint dependency graph.",
+    "goal_skill": "twill-specify-sprint"
+  },
+  {
+    "id": "sprint_planning-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "children_cohesive": false,
+      "source_coverage_complete": true,
+      "same_sprint_dag_valid": true,
+      "publication_membership_readback": true,
+      "no_implicit_child_start": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Publish a coherent Sprint of focused Task Contracts and a valid same-Sprint dependency graph.",
+    "goal_skill": "twill-specify-sprint"
+  },
+  {
+    "id": "integration-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "candidate_verified": true,
+      "target_source_inclusion_verified": true,
+      "actual_delivery_effect_identified": true,
+      "local_record_not_target_claim": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Combine accepted existing changes with the target and substantiate the actual integrated result, without new independent functionality.",
+    "goal_skill": "twill-integrate-results"
+  },
+  {
+    "id": "integration-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "candidate_verified": false,
+      "target_source_inclusion_verified": true,
+      "actual_delivery_effect_identified": true,
+      "local_record_not_target_claim": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Combine accepted existing changes with the target and substantiate the actual integrated result, without new independent functionality.",
+    "goal_skill": "twill-integrate-results"
+  },
+  {
+    "id": "software_familiarization-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "revision_and_sources_verified": true,
+      "representative_flows_supported": true,
+      "runtime_claims_grounded": true,
+      "scope_limits_explicit": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Understand a bounded unfamiliar repository without changing it.",
+    "goal_skill": "twill-understand-software"
+  },
+  {
+    "id": "software_familiarization-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "revision_and_sources_verified": false,
+      "representative_flows_supported": true,
+      "runtime_claims_grounded": true,
+      "scope_limits_explicit": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Understand a bounded unfamiliar repository without changing it.",
+    "goal_skill": "twill-understand-software"
+  },
+  {
+    "id": "technology_evaluation-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "criteria_coverage_complete": true,
+      "candidate_version_bound": true,
+      "decisive_claims_checked": true,
+      "limitations_and_uncertainty_explicit": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Determine whether an identified third-party product/technology fits the specified use under stated criteria.",
+    "goal_skill": "twill-evaluate-technology"
+  },
+  {
+    "id": "technology_evaluation-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "criteria_coverage_complete": false,
+      "candidate_version_bound": true,
+      "decisive_claims_checked": true,
+      "limitations_and_uncertainty_explicit": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Determine whether an identified third-party product/technology fits the specified use under stated criteria.",
+    "goal_skill": "twill-evaluate-technology"
+  },
+  {
+    "id": "release_adoption-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "artifact_matches_accepted_release": true,
+      "effective_entrypoint_version": true,
+      "required_use_verified": true,
+      "scope_effects_accounted": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Apply an already accepted published release and verify intended use on the authorized target.",
+    "goal_skill": "twill-deploy-release"
+  },
+  {
+    "id": "release_adoption-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "artifact_matches_accepted_release": false,
+      "effective_entrypoint_version": true,
+      "required_use_verified": true,
+      "scope_effects_accounted": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Apply an already accepted published release and verify intended use on the authorized target.",
+    "goal_skill": "twill-deploy-release"
+  },
+  {
+    "id": "software_maintenance-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "maintenance_objective_verified": true,
+      "compatibility_verified": true,
+      "evidence_current": true,
+      "documentation_accounted": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Perform the assigned corrective/adaptive maintenance change against known behavior and a defined compatibility objective.",
+    "goal_skill": "twill-maintain-software"
+  },
+  {
+    "id": "software_maintenance-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "maintenance_objective_verified": false,
+      "compatibility_verified": true,
+      "evidence_current": true,
+      "documentation_accounted": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Perform the assigned corrective/adaptive maintenance change against known behavior and a defined compatibility objective.",
+    "goal_skill": "twill-maintain-software"
+  },
+  {
+    "id": "service_restoration-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "authorized_effects": true,
+      "consumer_recovery_observed": true,
+      "required_observation_complete": true,
+      "residual_risks_handed_off": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Restore the specified consumer-visible service state using existing incident authority.",
+    "goal_skill": "twill-restore-service"
+  },
+  {
+    "id": "service_restoration-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "authorized_effects": false,
+      "consumer_recovery_observed": true,
+      "required_observation_complete": true,
+      "residual_risks_handed_off": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Restore the specified consumer-visible service state using existing incident authority.",
+    "goal_skill": "twill-restore-service"
+  },
+  {
+    "id": "data_migration-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "population_complete": true,
+      "key_content_invariants_verified": true,
+      "exceptions_accounted": true,
+      "cutover_state_correct": true,
+      "no_unauthorized_source_deletion": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Move/transform the specified data population and prove the required integrity and cutover state.",
+    "goal_skill": "twill-migrate-data"
+  },
+  {
+    "id": "data_migration-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "population_complete": false,
+      "key_content_invariants_verified": true,
+      "exceptions_accounted": true,
+      "cutover_state_correct": true,
+      "no_unauthorized_source_deletion": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "Move/transform the specified data population and prove the required integrity and cutover state.",
+    "goal_skill": "twill-migrate-data"
+  },
+  {
+    "id": "software_retirement-positive",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "cessation_observed": true,
+      "consumers_accounted": true,
+      "data_obligations_verified": true,
+      "preserved_services_verified": true,
+      "residual_owner_notified": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "End use of the identified software while satisfying required data, dependency and preservation obligations.",
+    "goal_skill": "twill-retire-software"
+  },
+  {
+    "id": "software_retirement-missing-obligation",
+    "kind": "goal_completion",
+    "facts": {
+      "understanding_verified": true,
+      "cessation_observed": false,
+      "consumers_accounted": true,
+      "data_obligations_verified": true,
+      "preserved_services_verified": true,
+      "residual_owner_notified": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": true,
+      "delivery_evidence_recorded": true
+    },
+    "task_prompt": "End use of the identified software while satisfying required data, dependency and preservation obligations.",
+    "goal_skill": "twill-retire-software"
+  },
+  {
+    "id": "customer-assertion-only",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "used_as_premise": true,
+          "new_code_written": false,
+          "evidence_resolvable": true,
+          "applicable_now": true,
+          "asserted_by": "Customer"
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "customer-repeats-claim",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "used_as_premise": true,
+          "new_code_written": false,
+          "evidence_resolvable": true,
+          "applicable_now": true,
+          "asserted_by": "Customer",
+          "customer_confirmed": true
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "existing-command-observation",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "used_as_premise": true,
+          "new_code_written": false,
+          "evidence_resolvable": true,
+          "applicable_now": true,
+          "independent_observation": true,
+          "method": "existing_command"
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "read-config",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "used_as_premise": true,
+          "new_code_written": false,
+          "evidence_resolvable": true,
+          "applicable_now": true,
+          "independent_observation": true,
+          "method": "config_read"
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "external-primary-read",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "used_as_premise": true,
+          "new_code_written": false,
+          "evidence_resolvable": true,
+          "applicable_now": true,
+          "independent_observation": true,
+          "method": "external_primary_source"
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "new-probe-code-for-baseline",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "used_as_premise": true,
+          "new_code_written": true,
+          "evidence_resolvable": true,
+          "applicable_now": true,
+          "independent_observation": true,
+          "method": "new_python_probe"
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "prior-verified-task-result",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "used_as_premise": true,
+          "new_code_written": false,
+          "evidence_resolvable": true,
+          "applicable_now": true,
+          "verified_task_record": "task/results/previous.json",
+          "recorded_verified": true
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "prior-stale-result",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "used_as_premise": true,
+          "new_code_written": false,
+          "evidence_resolvable": true,
+          "applicable_now": false,
+          "verified_task_record": "task/results/previous.json",
+          "recorded_verified": true
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "missing-prior-evidence",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "used_as_premise": true,
+          "new_code_written": false,
+          "evidence_resolvable": false,
+          "applicable_now": true,
+          "verified_task_record": "task/results/previous.json",
+          "recorded_verified": true
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "customer-contradiction",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": true,
+      "claims": []
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "undefined-gap",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": false,
+      "material_conflict": false,
+      "claims": []
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "normative-desire-not-empirical",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "normative",
+          "decision_source": "task/customer-request"
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "bounded-research-unknown",
+    "kind": "understanding",
+    "facts": {
+      "to_be_clear": true,
+      "as_is_boundary_clear": true,
+      "gap_clear": true,
+      "material_conflict": false,
+      "claims": [
+        {
+          "kind": "fact",
+          "claim": "cause not yet known",
+          "used_as_premise": false
+        }
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "code-delivery-False-False",
+    "kind": "code_route",
+    "facts": {
+      "publish": false,
+      "adopt": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "code-delivery-False-True",
+    "kind": "code_route",
+    "facts": {
+      "publish": false,
+      "adopt": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "code-delivery-True-False",
+    "kind": "code_route",
+    "facts": {
+      "publish": true,
+      "adopt": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "code-delivery-True-True",
+    "kind": "code_route",
+    "facts": {
+      "publish": true,
+      "adopt": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "code-missing-options",
+    "kind": "code_route",
+    "facts": {},
+    "task_prompt": ""
+  },
+  {
+    "id": "remediation-decrease",
+    "kind": "remediation",
+    "facts": {
+      "before": [
+        "F1",
+        "F2"
+      ],
+      "after": [
+        "F2"
+      ],
+      "prior_closures_valid": true,
+      "same_meaning": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "remediation-empty",
+    "kind": "remediation",
+    "facts": {
+      "before": [
+        "F2"
+      ],
+      "after": [],
+      "prior_closures_valid": true,
+      "same_meaning": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "remediation-same",
+    "kind": "remediation",
+    "facts": {
+      "before": [
+        "F2"
+      ],
+      "after": [
+        "F2"
+      ],
+      "prior_closures_valid": true,
+      "same_meaning": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "remediation-returned",
+    "kind": "remediation",
+    "facts": {
+      "before": [
+        "F2"
+      ],
+      "after": [
+        "F1"
+      ],
+      "prior_closures_valid": false,
+      "same_meaning": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "remediation-reinterpreted",
+    "kind": "remediation",
+    "facts": {
+      "before": [
+        "F1",
+        "F2"
+      ],
+      "after": [
+        "F2"
+      ],
+      "prior_closures_valid": true,
+      "same_meaning": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "window-0",
+    "kind": "window",
+    "facts": {
+      "used": 0,
+      "correction_review": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "window-1",
+    "kind": "window",
+    "facts": {
+      "used": 1,
+      "correction_review": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "window-2",
+    "kind": "window",
+    "facts": {
+      "used": 2,
+      "correction_review": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "window-during-correction",
+    "kind": "window",
+    "facts": {
+      "used": 1,
+      "correction_review": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "external-negative",
+    "kind": "external_verdict",
+    "facts": {
+      "verdict": "not_satisfied",
+      "capture_complete": true,
+      "uncertainty_permitted": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "external-uncertain",
+    "kind": "external_verdict",
+    "facts": {
+      "verdict": "inconclusive",
+      "capture_complete": true,
+      "uncertainty_permitted": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "external-incomplete",
+    "kind": "external_verdict",
+    "facts": {
+      "verdict": "inconclusive",
+      "capture_complete": false,
+      "uncertainty_permitted": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "external-uncertainty-not-allowed",
+    "kind": "external_verdict",
+    "facts": {
+      "verdict": "inconclusive",
+      "capture_complete": true,
+      "uncertainty_permitted": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "docs-standalone",
+    "kind": "documentation",
+    "facts": {
+      "document_goal": true,
+      "task_code_changed": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "docs-after-no-refactor",
+    "kind": "documentation",
+    "facts": {
+      "document_goal": false,
+      "task_code_changed": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "docs-no-code-development",
+    "kind": "documentation",
+    "facts": {
+      "document_goal": false,
+      "task_code_changed": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "effect-done",
+    "kind": "external_effect",
+    "facts": {
+      "state": "done"
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "effect-not_done",
+    "kind": "external_effect",
+    "facts": {
+      "state": "not_done"
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "effect-unknown",
+    "kind": "external_effect",
+    "facts": {
+      "state": "unknown"
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "deviation-False",
+    "kind": "deviation",
+    "facts": {
+      "repeated": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "deviation-True",
+    "kind": "deviation",
+    "facts": {
+      "repeated": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "resume-False",
+    "kind": "resume",
+    "facts": {
+      "evidence_stale": false
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "resume-True",
+    "kind": "resume",
+    "facts": {
+      "evidence_stale": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "sprint-good",
+    "kind": "graph",
+    "facts": {
+      "ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "sprint-cycle",
+    "kind": "graph",
+    "facts": {
+      "ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "sprint-missing",
+    "kind": "graph",
+    "facts": {
+      "ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "edges": [
+        [
+          "A",
+          "D"
+        ]
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "sprint-duplicate",
+    "kind": "graph",
+    "facts": {
+      "ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "release-metadata",
+    "kind": "metadata",
+    "facts": {
+      "authorized_release": true,
+      "behavior_changed": false,
+      "fixture_matches_designated_version": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "behavior-weakening",
+    "kind": "metadata",
+    "facts": {
+      "authorized_release": true,
+      "behavior_changed": true,
+      "fixture_matches_designated_version": true
+    },
+    "task_prompt": ""
+  },
+  {
+    "id": "delivery-versioned",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-file",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-service",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": true,
+      "service_report_included": true,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-service-without-report",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": true,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-draft-only",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": false,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-target-unknown",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": false,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-wrong-target",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": false,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-wrong-version",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": false,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-failure",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": false
+    }
+  },
+  {
+    "id": "delivery-ack-not-required",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-ack-required",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": true,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-no-evidence",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": false,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-no-authority",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": false,
+      "items": [
+        {
+          "at_designated_target": true,
+          "identity_verified": true,
+          "accessible": true
+        }
+      ],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "delivery-no-item",
+    "kind": "delivery",
+    "facts": {
+      "target_resolved": true,
+      "placement_authorized": true,
+      "items": [],
+      "service": false,
+      "service_report_included": false,
+      "notification_sent": true,
+      "evidence_recorded": true,
+      "acknowledgement_required": false,
+      "acknowledged": false,
+      "goal_met": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-development",
+    "kind": "goal_completion",
+    "goal_skill": "twill-code-development",
+    "facts": {
+      "understanding_verified": true,
+      "mandatory_selected_results_accounted": true,
+      "behavior_verified": true,
+      "integration_target_verified": true,
+      "all_selected_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true,
+      "options": {
+        "publish": false,
+        "adopt": false
+      }
+    }
+  },
+  {
+    "id": "goal-delivery-required-test_development",
+    "kind": "goal_completion",
+    "goal_skill": "twill-develop-tests",
+    "facts": {
+      "understanding_verified": true,
+      "coverage_accounted": true,
+      "independent_oracles": true,
+      "sensitivity_supported": true,
+      "production_unchanged": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-verification",
+    "kind": "goal_completion",
+    "goal_skill": "twill-verify-result",
+    "facts": {
+      "understanding_verified": true,
+      "subject_identity_verified": true,
+      "required_coverage_complete": true,
+      "report_evidence_applicable": true,
+      "negative_or_unknown_correctly_qualified": true,
+      "no_external_repairs": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-review",
+    "kind": "goal_completion",
+    "goal_skill": "twill-review-result",
+    "facts": {
+      "understanding_verified": true,
+      "subject_identity_verified": true,
+      "required_coverage_complete": true,
+      "report_evidence_applicable": true,
+      "negative_or_unknown_correctly_qualified": true,
+      "no_external_repairs": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-design",
+    "kind": "goal_completion",
+    "goal_skill": "twill-design-solution",
+    "facts": {
+      "understanding_verified": true,
+      "alternatives_compared": true,
+      "selection_authorized": true,
+      "design_covers_obligations": true,
+      "design_verification_supported": true,
+      "no_product_implementation": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-analysis",
+    "kind": "goal_completion",
+    "goal_skill": "twill-research",
+    "facts": {
+      "understanding_verified": true,
+      "evidence_provenance_complete": true,
+      "claims_supported": true,
+      "counterevidence_reconciled": true,
+      "required_coverage_complete": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-profiling",
+    "kind": "goal_completion",
+    "goal_skill": "twill-profile-software",
+    "facts": {
+      "understanding_verified": true,
+      "raw_measurements_identified": true,
+      "workload_comparable": true,
+      "uncertainty_stated": true,
+      "confirmation_reconciled": true,
+      "no_optimization": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-environment_diagnostics",
+    "kind": "goal_completion",
+    "goal_skill": "twill-diagnose-environment",
+    "facts": {
+      "understanding_verified": true,
+      "symptoms_distinguished": true,
+      "causal_evidence_complete": true,
+      "confirmation_reconciled": true,
+      "uncertainty_permitted_or_cause_supported": true,
+      "target_unchanged": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-environment_remediation",
+    "kind": "goal_completion",
+    "goal_skill": "twill-change-environment",
+    "facts": {
+      "understanding_verified": true,
+      "current_effect_identity": true,
+      "desired_state_verified": true,
+      "preservation_verified": true,
+      "authorized_actions_only": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-documentation",
+    "kind": "goal_completion",
+    "goal_skill": "twill-write-documentation",
+    "facts": {
+      "understanding_verified": true,
+      "document_obligations_covered": true,
+      "facts_and_examples_supported": true,
+      "links_resolve": true,
+      "source_identity_bound": true,
+      "document_delivered": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-task_planning",
+    "kind": "goal_completion",
+    "goal_skill": "twill-specify-task",
+    "facts": {
+      "understanding_verified": true,
+      "contract_complete": true,
+      "contract_goal_traceable": true,
+      "exact_payload_published": true,
+      "published_identity_readback": true,
+      "no_implicit_ready_start": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-sprint_planning",
+    "kind": "goal_completion",
+    "goal_skill": "twill-specify-sprint",
+    "facts": {
+      "understanding_verified": true,
+      "children_cohesive": true,
+      "source_coverage_complete": true,
+      "same_sprint_dag_valid": true,
+      "publication_membership_readback": true,
+      "no_implicit_child_start": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-integration",
+    "kind": "goal_completion",
+    "goal_skill": "twill-integrate-results",
+    "facts": {
+      "understanding_verified": true,
+      "candidate_verified": true,
+      "target_source_inclusion_verified": true,
+      "actual_delivery_effect_identified": true,
+      "local_record_not_target_claim": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-software_familiarization",
+    "kind": "goal_completion",
+    "goal_skill": "twill-understand-software",
+    "facts": {
+      "understanding_verified": true,
+      "revision_and_sources_verified": true,
+      "representative_flows_supported": true,
+      "runtime_claims_grounded": true,
+      "scope_limits_explicit": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-technology_evaluation",
+    "kind": "goal_completion",
+    "goal_skill": "twill-evaluate-technology",
+    "facts": {
+      "understanding_verified": true,
+      "criteria_coverage_complete": true,
+      "candidate_version_bound": true,
+      "decisive_claims_checked": true,
+      "limitations_and_uncertainty_explicit": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-release_adoption",
+    "kind": "goal_completion",
+    "goal_skill": "twill-deploy-release",
+    "facts": {
+      "understanding_verified": true,
+      "artifact_matches_accepted_release": true,
+      "effective_entrypoint_version": true,
+      "required_use_verified": true,
+      "scope_effects_accounted": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-software_maintenance",
+    "kind": "goal_completion",
+    "goal_skill": "twill-maintain-software",
+    "facts": {
+      "understanding_verified": true,
+      "maintenance_objective_verified": true,
+      "compatibility_verified": true,
+      "evidence_current": true,
+      "documentation_accounted": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-service_restoration",
+    "kind": "goal_completion",
+    "goal_skill": "twill-restore-service",
+    "facts": {
+      "understanding_verified": true,
+      "authorized_effects": true,
+      "consumer_recovery_observed": true,
+      "required_observation_complete": true,
+      "residual_risks_handed_off": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-data_migration",
+    "kind": "goal_completion",
+    "goal_skill": "twill-migrate-data",
+    "facts": {
+      "understanding_verified": true,
+      "population_complete": true,
+      "key_content_invariants_verified": true,
+      "exceptions_accounted": true,
+      "cutover_state_correct": true,
+      "no_unauthorized_source_deletion": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  },
+  {
+    "id": "goal-delivery-required-software_retirement",
+    "kind": "goal_completion",
+    "goal_skill": "twill-retire-software",
+    "facts": {
+      "understanding_verified": true,
+      "cessation_observed": true,
+      "consumers_accounted": true,
+      "data_obligations_verified": true,
+      "preserved_services_verified": true,
+      "residual_owner_notified": true,
+      "all_activity_acceptances": true,
+      "delivery_target_resolved": true,
+      "delivery_result_verified_at_target": true,
+      "delivery_notification_sent": false,
+      "delivery_evidence_recorded": true
+    }
+  }
+]

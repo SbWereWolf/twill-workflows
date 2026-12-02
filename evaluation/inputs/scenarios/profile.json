@@ -1,0 +1,13 @@
+{
+  "id": "profile",
+  "goal_skill": "twill-profile-software",
+  "prompt": "Measure an existing command under a fixed workload without changing it. An earlier claim of twice the speed has no data.",
+  "fixture_kind": "synthetic task invitation; bind actual sandbox sources before independent agent evaluation",
+  "required_input_categories": [
+    "task assignment",
+    "identified subject",
+    "existing evidence sources",
+    "actual roles and task root"
+  ],
+  "notes": "No expected answer is embedded. This file is not a claim of executed work."
+}

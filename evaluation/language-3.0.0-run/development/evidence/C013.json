@@ -1,0 +1,18 @@
+{
+  "id": "C013",
+  "started_at": "2026-11-15T03:24:43.037203+00:00",
+  "duration_seconds": 0.08440415900008702,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "test_greet.py"
+  ],
+  "cwd": "working",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "F.\n======================================================================\nFAIL: test_name (__main__.Greeting.test_name)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/mnt/data/_twill_language_audit/scenarios-3.0.0/development/working/test_greet.py\", line 4, in test_name\n    def test_name(self):self.assertEqual(self.run_cli('Ada'),'Hello, Ada!\\n')\n                        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'Hello!\\n' != 'Hello, Ada!\\n'\n- Hello!\n+ Hello, Ada!\n\n\n----------------------------------------------------------------------\nRan 2 tests in 0.023s\n\nFAILED (failures=1)\n",
+  "allowed_exit_codes": [
+    1
+  ],
+  "source": "real subprocess in local sandbox"
+}

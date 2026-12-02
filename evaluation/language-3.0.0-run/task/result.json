@@ -1,0 +1,15 @@
+{
+  "id": "task",
+  "goal_skill": "twill-specify-task",
+  "started_at": "2026-11-15T03:24:42.889318+00:00",
+  "finished_at": "2026-11-15T03:24:42.936974+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "6053ba10f4c785c574fcc1bc7232a094a2b9ca2f42bf935de51a8a3679f4f4d4",
+  "commands": 6,
+  "checks": 6,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 1,
+  "notes": []
+}

@@ -1,0 +1,11 @@
+{
+  "source_archive": "twill-workflows-2.2.0.zip",
+  "source_archive_sha256": "732d63ba717f14f336ce2c357fd9a5f241aea686f635f013bfeef2a7dbba529d",
+  "source_files": {
+    "internal/skills/twill-refactoring/SKILL.md": "dd7e8cca9a6ce08c5c672c543606a3417553539f1181f7092405b301eba8b0c8",
+    "internal/skills/twill-refactoring/subject.json": "a8da1279e98a10714e234ca6550d1debfbd8c419e1ce9f9923a305b3bd4ad25c",
+    "internal/skills/twill-refactoring/references/contract.en.md": "2a19ca49d1684a8cf58106da8442bd5df1eff7e151551b1de7d4b8ed663a85a9",
+    "language/decisions/decision-classes.json": "16b45624fc32de998ca7ddd272a4298296bf9903c7ec11a683df6a08ba62dec4"
+  },
+  "comparison_kind": "Static source/record admissibility comparison; not original-versus-revised LLM trials"
+}

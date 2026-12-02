@@ -1,0 +1,283 @@
+{
+  "id": "twill-subject/twill-external-assessment",
+  "version": "1.1.0",
+  "name": "twill-external-assessment",
+  "name_ru": "Оценка внешнего результата",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "Assess one fixed external Result without repairing it; return a warranted assessment report, not a declaration that the assessed object is ready.",
+  "result": "External assessment report containing criterion verdicts or reproducible subject defects, scope coverage, independence facts and evidence.",
+  "inputs": [
+    "Fixed external ResultRevision and boundaries/diff",
+    "Conformance criteria or bounded defect-discovery programme selected by the Task Goal",
+    "Permitted read-only checks, independence requirements and evidence completeness rules"
+  ],
+  "result_obligations": [
+    {
+      "id": "N03-R1",
+      "text": "The actual external subject equals the specified revision; drift is detected before relying on observations."
+    },
+    {
+      "id": "N03-R2",
+      "text": "Conformance mode accounts for each predicate; defect-discovery mode accounts for the agreed inspection scope and justified exclusions."
+    },
+    {
+      "id": "N03-R3",
+      "text": "Each subject defect or negative verdict is supported by reproducible evidence; lack of findings is not proof of universal correctness."
+    },
+    {
+      "id": "N03-R4",
+      "text": "The report separates the external subject verdict from Acceptance of the assessment Task; unknown is accepted only when the original Contract allows it."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N03-M1",
+      "text": "Do not modify the external source, its tests, configuration or working data; observation artifacts are separate."
+    },
+    {
+      "id": "N03-M2",
+      "text": "Assess actual author independence and disclose same-agent limitations rather than inferring independence from Role labels."
+    },
+    {
+      "id": "N03-M3",
+      "text": "Subject defects are payload records about the external object, not automatic Twill Findings that authorize repair of that object."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N03-Q1",
+      "text": "Is this conformance verification or defect discovery?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "selected goal binding",
+      "record_as": "mode and scope",
+      "unknown_action": "No assumed mode or unrequested second audit."
+    },
+    {
+      "id": "N03-Q2",
+      "text": "What exact revision and independence are required?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "object identity and actor history",
+      "record_as": "subject/assessor record",
+      "unknown_action": "Do not inspect a moving different object as if unchanged."
+    },
+    {
+      "id": "N03-Q3",
+      "text": "What supports each verdict or defect?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "read-only checks and locators",
+      "record_as": "criterion/defect evidence",
+      "unknown_action": "Unsupported suspicion is a qualified risk, not a proven defect."
+    },
+    {
+      "id": "N03-Q4",
+      "text": "Is missing coverage permitted as a final limitation?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "original DoD",
+      "record_as": "completion assessment",
+      "unknown_action": "Do not manufacture a waiver."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N03-W1",
+      "name": "Fix external subject",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "provided revision, assessment purpose",
+      "method": "Resolve source identity, diff bounds, author independence and permitted examination. Check that available objects are the assigned ones.",
+      "result": "assessment subject record",
+      "verification": "Exact revision and authority observation.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Identity failure prevents substantive verdict.",
+      "serves": [
+        "N03-R1",
+        "N03-R2",
+        "N03-R3",
+        "N03-R4",
+        "N03-M1",
+        "N03-M2",
+        "N03-M3"
+      ]
+    },
+    {
+      "id": "N03-W2",
+      "name": "Instantiate assessment programme",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "criteria/scope and current object",
+      "method": "Map each criterion or inspection area to an independent method, evidence and justified exclusions; no remediation plan for the external object.",
+      "result": "criterion/coverage programme",
+      "verification": "Methods discriminate plausible violations; unresolved criteria remain visible.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Use the accepted programme for W3.",
+      "serves": [
+        "N03-R1",
+        "N03-R2",
+        "N03-R3",
+        "N03-R4",
+        "N03-M1",
+        "N03-M2",
+        "N03-M3"
+      ]
+    },
+    {
+      "id": "N03-W3",
+      "name": "Perform observations",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "read-only methods and fixed subject",
+      "method": "Execute the allowed tests/inspection; save complete outcomes including negative and inconclusive results with exact source locators.",
+      "result": "raw observation set",
+      "verification": "Observe exit/output/coverage, not just a runner success.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "All outcomes proceed to report synthesis, not product repair.",
+      "serves": [
+        "N03-R1",
+        "N03-R2",
+        "N03-R3",
+        "N03-R4",
+        "N03-M1",
+        "N03-M2",
+        "N03-M3"
+      ]
+    },
+    {
+      "id": "N03-W4",
+      "name": "Classify subject outcomes",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "observations and original programme",
+      "method": "Assign per-criterion statuses or reproduce each defect; describe impact, source location and reproduction. Record no-finding only within examined scope.",
+      "result": "subject verdict and payload defects",
+      "verification": "Each conclusion follows its actual observation; authorized waivers require owner evidence.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Unknowns cannot satisfy required complete capture.",
+      "serves": [
+        "N03-R1",
+        "N03-R2",
+        "N03-R3",
+        "N03-R4",
+        "N03-M1",
+        "N03-M2",
+        "N03-M3"
+      ]
+    },
+    {
+      "id": "N03-W5",
+      "name": "Package assessment",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "verdict, coverage, limitations",
+      "method": "Produce the report and independence declaration; map unresolved items and exclusions. Twill Reviewer will inspect this report, not correct the external product.",
+      "result": "identified assessment report",
+      "verification": "Report accuracy, Goal contribution and mandatory evidence completeness.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Return Result; no auto-repair.",
+      "serves": [
+        "N03-R1",
+        "N03-R2",
+        "N03-R3",
+        "N03-R4",
+        "N03-M1",
+        "N03-M2",
+        "N03-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N03-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Fixed external ResultRevision and boundaries/diff; Conformance criteria or bounded defect-discovery programme selected by the Task Goal; Permitted read-only checks, independence requirements and evidence completeness rules.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N03-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N03-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N03-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N03-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N03-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N03-EDOD1",
+        "condition": "The actual external subject equals the specified revision; drift is detected before relying on observations.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N03-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N03-EDOD2",
+        "condition": "Conformance mode accounts for each predicate; defect-discovery mode accounts for the agreed inspection scope and justified exclusions.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N03-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N03-EDOD3",
+        "condition": "Each subject defect or negative verdict is supported by reproducible evidence; lack of findings is not proof of universal correctness.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N03-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N03-EDOD4",
+        "condition": "The report separates the external subject verdict from Acceptance of the assessment Task; unknown is accepted only when the original Contract allows it.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N03-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "Conclusive negative product findings can be a successful Task result. Missing mandatory checks are not automatically a valid inconclusive result.",
+  "source_ids": [
+    "POISE:verification",
+    "POISE:review",
+    "ISO25040"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "abd42efb7a9458c9db768de7f4f2603d310c7a55f804b1506eacaa7558ed7c80"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "496d705353a12c0c8e6cef29fb5c19a3120a8c6fb2548b348c706ce696eeb837"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

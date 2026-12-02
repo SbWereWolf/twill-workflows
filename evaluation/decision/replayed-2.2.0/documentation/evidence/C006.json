@@ -1,0 +1,21 @@
+{
+  "id": "C006",
+  "started_at": "2026-11-14T05:52:57.765788+00:00",
+  "duration_seconds": 0.016066467000200646,
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-S",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/documentation/subject/calc.py",
+    "sub",
+    "bad",
+    "2"
+  ],
+  "cwd": ".",
+  "exit_code": 2,
+  "stdout": "",
+  "stderr": "error: invalid number\n",
+  "allowed_exit_codes": [
+    2
+  ],
+  "source": "real subprocess in local sandbox"
+}

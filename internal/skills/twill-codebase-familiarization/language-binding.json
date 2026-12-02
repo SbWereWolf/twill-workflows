@@ -1,0 +1,22 @@
+{
+  "skill": "twill-codebase-familiarization",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "828916cc789804f7c6b96008f8aa244e7a559995cd79e7cc91428bc20cd2a895"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "c0cc1f317ea0ed87ffac0f344383898c3be8d32f7029e04be5bc7b1be247a441"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "8a3f4cac59cc1037a31fbda9f17deaaf915e5837b93258f08f19e0360625c352"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

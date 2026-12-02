@@ -1,0 +1,22 @@
+{
+  "skill": "twill-understand-software",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "59e19c8db5c88f7273b794cab3b6d3a6e1c3667649b6492369790092abe896e7"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "b3c45f65504261751d5ab45939cba34e5e3bdd8380238edafa37dfed72d1bb47"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "5d9fad379b16fa03c3566ca014ed7d627f14aecc552948b069087ee27e9c2053"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "Goal-local ActivityTemplate binding; record convention, not a Twill entity/API",
+  "version": "2.0.0",
+  "goal_id": "environment_remediation",
+  "node_id": "baseline",
+  "activity_goal": "Capture actual baseline without changes",
+  "base_subject": {
+    "ref": "../../../internal/skills/twill-environment-change/subject.json",
+    "sha256": "d94b2a1deca3a631b0e1d9f0fa507037311e3f7d81965af616115f3cd54cca95"
+  },
+  "execution_scope": {
+    "steps": [
+      1
+    ],
+    "result": "Read-only observed actual target baseline, not a changed environment."
+  },
+  "required_input_bindings": {
+    "desired_state": "desired_state",
+    "target": "target"
+  },
+  "output_bindings": [
+    "environment_baseline"
+  ],
+  "goal_rules_ref": "../binding.en.md",
+  "four_gates": {
+    "Preparation.DoR": "Verified understanding for the selected question/result boundary, relevant inputs, roles and task mechanism; no requirement to already own the future result.",
+    "Preparation.DoD": "SMAR immediate plan and concrete execution gates/methods for exactly the selected subject Result, with Reviewer decision.",
+    "Execution.DoR": "Accepted preparation, actual applicable input/evidence revisions and permissions; every relied-on factual premise independently verified or reused from verified Task material.",
+    "Execution.DoD": "Read-only observed actual target baseline, not a changed environment. Evidence supports the selected original criteria and Goal; Twill acceptance and no outstanding mandatory Findings are required."
+  },
+  "policy_precedence": "Latest Customer assignment and explicit Goal binding define subject requirements; inherited method assumptions are not route obligations. Twill rules, current authority and frozen active Contracts remain unchanged.",
+  "twill_invariants_overrides": [],
+  "requires_any": [],
+  "when": "required",
+  "understanding_policy_ref": "../../../language/policies/UNDERSTANDING.en.md"
+}

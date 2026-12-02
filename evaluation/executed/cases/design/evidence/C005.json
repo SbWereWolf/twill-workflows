@@ -1,0 +1,18 @@
+{
+  "id": "C005",
+  "started_at": "2026-11-14T04:22:39.756683+00:00",
+  "duration_seconds": 0.003591752000033921,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/cal-scenario-run-03/design/work/RESULT.ru.md",
+    "/mnt/data/cal-scenario-run-03/design/customer-target/RESULT.ru.md"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "ed2b0c7fb772c2bced199b189e669d6ee19012f821d489c987c1431a81b54e78  /mnt/data/cal-scenario-run-03/design/work/RESULT.ru.md\ned2b0c7fb772c2bced199b189e669d6ee19012f821d489c987c1431a81b54e78  /mnt/data/cal-scenario-run-03/design/customer-target/RESULT.ru.md\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

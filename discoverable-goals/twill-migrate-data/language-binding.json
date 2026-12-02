@@ -1,0 +1,22 @@
+{
+  "skill": "twill-migrate-data",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "6e4a4ef7b4b792044596299a3293ae0213f73b9a4e79b6968b3b12eb4a6aecbf"
+    },
+    {
+      "ref": "binding.en.md",
+      "sha256": "ea7642ff640af758fc9dfcdb7b8bbad66e4d85f576027ee6170ce18b35321e8b"
+    },
+    {
+      "ref": "workflow.json",
+      "sha256": "02fadc062c97260cc83706d6afcd589f72782a6b039aeed3c5a0e080e6ab4459"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

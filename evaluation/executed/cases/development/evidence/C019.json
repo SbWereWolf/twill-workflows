@@ -1,0 +1,19 @@
+{
+  "id": "C019",
+  "started_at": "2026-11-14T04:22:42.298869+00:00",
+  "duration_seconds": 0.020607810000001336,
+  "argv": [
+    "git",
+    "fetch",
+    "origin",
+    "feature/name"
+  ],
+  "cwd": "customer-repository",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "From /mnt/data/cal-scenario-run-03/development/working\n * branch            feature/name -> FETCH_HEAD\n * [new branch]      feature/name -> origin/feature/name\n",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

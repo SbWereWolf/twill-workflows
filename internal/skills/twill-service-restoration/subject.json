@@ -1,0 +1,283 @@
+{
+  "id": "twill-subject/twill-service-restoration",
+  "version": "1.1.0",
+  "name": "twill-service-restoration",
+  "name_ru": "Восстановление услуги",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "Restore the contracted user-visible service state after disruption using authorized measures; do not require a completed root-cause investigation before mitigation.",
+  "result": "Restoration record: actual symptom/impact, actions, consumer-level recovery observations, residual risks and operational handoff.",
+  "inputs": [
+    "Incident/service identity and current reported impact",
+    "Required restored service predicates and authorized operational scope",
+    "Known runbooks, telemetry and action permissions; recovery constraints"
+  ],
+  "result_obligations": [
+    {
+      "id": "N10-R1",
+      "text": "Current impact and the target restoration predicates are explicit and bound to the actual service."
+    },
+    {
+      "id": "N10-R2",
+      "text": "Applied measures remain within incident authority; actual effects and communication are recorded."
+    },
+    {
+      "id": "N10-R3",
+      "text": "Recovery is observed through user/service paths over the agreed observation conditions, not just process status."
+    },
+    {
+      "id": "N10-R4",
+      "text": "Residual degradation and unresolved causes are disclosed; post-incident improvement is separate work."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N10-M1",
+      "text": "Prioritize the authorized restoration objective; do not expand mitigation into redesign or indefinite causal research."
+    },
+    {
+      "id": "N10-M2",
+      "text": "Do not bypass Twill authority because work is urgent; existing emergency authorization can satisfy required conditions without a fictional new approval."
+    },
+    {
+      "id": "N10-M3",
+      "text": "Limit state-changing actions to the authorized target and inspect partial effects before replay."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N10-Q1",
+      "text": "Who is affected and what observation defines restored service?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "incident report and service contract",
+      "record_as": "impact/restoration table",
+      "unknown_action": "Do not substitute server running for customer recovery."
+    },
+    {
+      "id": "N10-Q2",
+      "text": "Which existing mitigation is authorized and has valid prerequisites?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "runbook, current state, authority",
+      "record_as": "selected action",
+      "unknown_action": "Missing destructive authority is not supplied by urgency."
+    },
+    {
+      "id": "N10-Q3",
+      "text": "What consumer check distinguishes partial from full recovery?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "service paths and target predicates",
+      "record_as": "recovery observations",
+      "unknown_action": "State continuing degradation."
+    },
+    {
+      "id": "N10-Q4",
+      "text": "What remains for later diagnosis or prevention?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "incident timeline and residual risks",
+      "record_as": "deferred work",
+      "unknown_action": "Do not delay a proven restoration to perfect a postmortem."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N10-W1",
+      "name": "Establish impact and target",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "incident inputs and telemetry",
+      "method": "Confirm service identity, current symptoms, affected use and agreed recovery predicates; separate reports from observations.",
+      "result": "incident baseline",
+      "verification": "Reproducible service-level observations.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Do not initiate whole-estate audit.",
+      "serves": [
+        "N10-R1",
+        "N10-R2",
+        "N10-R3",
+        "N10-R4",
+        "N10-M1",
+        "N10-M2",
+        "N10-M3"
+      ]
+    },
+    {
+      "id": "N10-W2",
+      "name": "Select authorized mitigation",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "runbook, state and authority",
+      "method": "Choose the smallest supported measure whose prerequisites hold; state its verification and failure handling.",
+      "result": "mitigation decision",
+      "verification": "Actual permission and expected consumer result.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No root-cause certainty is required unless Contract says so.",
+      "serves": [
+        "N10-R1",
+        "N10-R2",
+        "N10-R3",
+        "N10-R4",
+        "N10-M1",
+        "N10-M2",
+        "N10-M3"
+      ]
+    },
+    {
+      "id": "N10-W3",
+      "name": "Apply and observe",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "mitigation method and target",
+      "method": "Execute within ownership, capture effects and immediately inspect actual target state. Resolve uncertain response before repeating.",
+      "result": "action/effect timeline",
+      "verification": "Readback on affected service.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Only prescribed recovery actions are available.",
+      "serves": [
+        "N10-R1",
+        "N10-R2",
+        "N10-R3",
+        "N10-R4",
+        "N10-M1",
+        "N10-M2",
+        "N10-M3"
+      ]
+    },
+    {
+      "id": "N10-W4",
+      "name": "Verify restoration",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "user-visible predicates and observation method",
+      "method": "Probe the real entry path and contracted checks under agreed load/conditions; record duration and limits actually observed.",
+      "result": "restoration evidence",
+      "verification": "All mandatory recovery predicates satisfied, not just health-process flag.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "If not restored, report exact remaining failure under Twill.",
+      "serves": [
+        "N10-R1",
+        "N10-R2",
+        "N10-R3",
+        "N10-R4",
+        "N10-M1",
+        "N10-M2",
+        "N10-M3"
+      ]
+    },
+    {
+      "id": "N10-W5",
+      "name": "Handoff operational state",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "recovery observations and incident record",
+      "method": "State recovered capabilities, residual risks and deferred cause/prevention work; notify the actual operational recipient.",
+      "result": "restoration Result",
+      "verification": "Service state and unresolved work are separately classified.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No automatic permanent-fix task.",
+      "serves": [
+        "N10-R1",
+        "N10-R2",
+        "N10-R3",
+        "N10-R4",
+        "N10-M1",
+        "N10-M2",
+        "N10-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N10-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Incident/service identity and current reported impact; Required restored service predicates and authorized operational scope; Known runbooks, telemetry and action permissions; recovery constraints.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N10-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N10-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N10-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N10-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N10-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N10-EDOD1",
+        "condition": "Current impact and the target restoration predicates are explicit and bound to the actual service.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N10-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N10-EDOD2",
+        "condition": "Applied measures remain within incident authority; actual effects and communication are recorded.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N10-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N10-EDOD3",
+        "condition": "Recovery is observed through user/service paths over the agreed observation conditions, not just process status.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N10-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N10-EDOD4",
+        "condition": "Residual degradation and unresolved causes are disclosed; post-incident improvement is separate work.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N10-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "A failed restoration is not accepted as a successful incident Task merely because analysis was thorough. A cause report belongs to a different Goal.",
+  "source_ids": [
+    "ITIL",
+    "SRE",
+    "SWEBOK"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "78e2bb1f9e0125cc0b150095d015ef59e86492295615a34217013a4cf6c64c4c"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "a0f4945e0b7c37a15ef8be2ba1a0c0b93f690980ec56c18bc240d2d658cd6140"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

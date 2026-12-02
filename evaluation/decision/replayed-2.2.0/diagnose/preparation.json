@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-11-14T05:52:58.034526+00:00",
+  "phase": "Preparation",
+  "role": "Executor / single-assistant study",
+  "goal": "Установить причину сбоя без ремонта",
+  "DoR": [
+    "scenario assignment and identity exist",
+    "permitted sources and output destination available"
+  ],
+  "DoD": [
+    "concrete immediate work and checks identified",
+    "S/M/A/R supported; no mandatory time bound"
+  ],
+  "execution_DoR": [
+    "identified fixture source exists",
+    "material factual conflicts require scripted clarification before dependent work"
+  ],
+  "execution_DoD": [
+    "симптом воспроизведён",
+    "конкурирующие гипотезы",
+    "различающие факты",
+    "цель не изменена"
+  ],
+  "work_steps": [
+    "прочитать конфигурацию/лог",
+    "проверить endpoint",
+    "сравнить с разрешённой replica",
+    "доставить ограниченный вывод"
+  ],
+  "delivery": "Place the real result in customer-target, read back, notify through the sandbox inbox",
+  "review_status": "self-inspected by same assistant, not an independent Reviewer decision"
+}

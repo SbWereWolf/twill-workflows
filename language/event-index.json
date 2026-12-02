@@ -1,0 +1,167 @@
+{
+  "kind": "index, not duplicate definitions",
+  "events": [
+    {
+      "id": "E01",
+      "name": "TaskRegistered",
+      "command": "C01",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E02",
+      "name": "ActivitySequenceApproved",
+      "command": "C02",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E03",
+      "name": "PhaseAdmitted",
+      "command": "C03",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E04",
+      "name": "ResultSubmitted",
+      "command": "C04",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E05",
+      "name": "FindingsWindowOpened",
+      "command": "C05",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E06",
+      "name": "InspectionCompleted",
+      "command": "C06",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E07",
+      "name": "FindingsFrozen",
+      "command": "C07",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E08",
+      "name": "RemediationSubmitted",
+      "command": "C08",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E09",
+      "name": "CorrectionsReviewed",
+      "command": "C09",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E10",
+      "name": "FindingClosureConfirmed",
+      "command": "C09",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E11",
+      "name": "RemediationRepeatAuthorized",
+      "command": "C10",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E12",
+      "name": "PhaseAccepted",
+      "command": "C11",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E13",
+      "name": "HandoffRegistered",
+      "command": "C12",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E14",
+      "name": "ExecutionContractFrozen",
+      "command": "C13",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E15",
+      "name": "RequirementsBaselineAccepted",
+      "command": "C14",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E16",
+      "name": "DeferredProposalRegistered",
+      "command": "C15",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E17",
+      "name": "ScopeDeviationConfirmed",
+      "command": "C16",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E18",
+      "name": "CorrectionDirectiveIssued",
+      "command": "C17",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E19",
+      "name": "RepeatedDeviationConfirmed",
+      "command": "C18",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E20",
+      "name": "OffendingChangesReverted",
+      "command": "C19",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E21",
+      "name": "CustomerContinuationDecided",
+      "command": "C20",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E22",
+      "name": "ActorAssigned",
+      "command": "C21",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E23",
+      "name": "ScheduleExpectationUpdated",
+      "command": "C22",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E24",
+      "name": "EvidenceRecorded",
+      "command": "C23",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E25",
+      "name": "EvidenceInvalidated",
+      "command": "C24",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E26",
+      "name": "ExternalEffectObserved",
+      "command": "C25",
+      "definition": "EVENTS.en.md"
+    },
+    {
+      "id": "E27",
+      "name": "NonAcceptanceRecorded",
+      "command": "C26",
+      "definition": "EVENTS.en.md"
+    }
+  ]
+}

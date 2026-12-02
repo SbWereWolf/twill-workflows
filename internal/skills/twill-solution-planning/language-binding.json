@@ -1,0 +1,22 @@
+{
+  "skill": "twill-solution-planning",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "52e007b19c248b6242af19d1ea0159d5d8737c92b23d10267b10ca22f42c0c11"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "9b8316880498a3c7f5d6b2f8bfe237908afefb403fa276818747c17ccafb6af9"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "5991d53968e31beda8a50105a7f4197b241c1485104d52b9f7fda3db6b6eab4a"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

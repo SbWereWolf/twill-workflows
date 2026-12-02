@@ -1,0 +1,223 @@
+{
+  "DC01": [
+    "verified",
+    "contradicted",
+    "unverified_or_stale"
+  ],
+  "DC02": [
+    "clear_verified",
+    "material_conflict",
+    "material_gap_unknown"
+  ],
+  "DC03": [
+    "all_confirmed",
+    "criterion_refuted",
+    "criterion_undetermined"
+  ],
+  "DC04": [
+    "supported",
+    "refuted",
+    "undetermined"
+  ],
+  "DC05": [
+    "criterion_met",
+    "criterion_failed_repairable",
+    "criterion_failed_not_authorized",
+    "criterion_undetermined",
+    "inapplicable_with_prior_authorization"
+  ],
+  "DC06": [
+    "valid_pass",
+    "valid_expected_negative",
+    "valid_unexpected_failure",
+    "invalid_or_interrupted",
+    "inconclusive"
+  ],
+  "DC07": [
+    "necessary_authorized",
+    "explicitly_permitted",
+    "prohibited_within_scope",
+    "outside_scope_change",
+    "material_undetermined",
+    "optional_unimplemented_idea"
+  ],
+  "DC08": [
+    "preserved",
+    "violated",
+    "unverified_material"
+  ],
+  "DC09": [
+    "within_scope",
+    "confirmed_out_of_scope",
+    "alleged_or_undetermined"
+  ],
+  "DC10": [
+    "applicable_current",
+    "stale_or_wrong_revision",
+    "missing_or_unresolvable"
+  ],
+  "DC11": [
+    "conforming_supported",
+    "known_violation_repairable",
+    "known_violation_unrepairable_or_unauthorized",
+    "material_unverified"
+  ],
+  "DC12": [
+    "mandatory_violation_proven",
+    "no_obligation_violated",
+    "allegation_unverified",
+    "optional_improvement"
+  ],
+  "DC13": [
+    "preparation_initial_open",
+    "execution_joint_open_once",
+    "already_final_frozen"
+  ],
+  "DC14": [
+    "closure_proven_current",
+    "closure_refuted",
+    "closure_unverified",
+    "meaning_modified"
+  ],
+  "DC15": [
+    "empty_and_preserved",
+    "nonempty_strict_subset_preserved",
+    "not_strict_decrease",
+    "prior_closure_reintroduced",
+    "finding_meaning_mutated"
+  ],
+  "DC16": [
+    "outside_mandatory_scope",
+    "already_original_requirement",
+    "not_justified"
+  ],
+  "DC17": [
+    "all_confirmed_and_no_outstanding",
+    "original_criterion_refuted",
+    "original_criterion_undetermined",
+    "outstanding_finding"
+  ],
+  "DC18": [
+    "no_confirmed_deviation",
+    "first_confirmed",
+    "repeated_confirmed",
+    "ordinary_failed_correction",
+    "suspected_without_proof"
+  ],
+  "DC19": [
+    "keep",
+    "replace",
+    "pending"
+  ],
+  "DC20": [
+    "effect_observed_done",
+    "effect_observed_absent",
+    "effect_unknown",
+    "operation_not_authorized"
+  ],
+  "DC21": [
+    "authorized_and_resolvable",
+    "missing_or_ambiguous",
+    "unwritable_or_unreachable",
+    "unauthorized_target"
+  ],
+  "DC22": [
+    "verified_at_agreed_target",
+    "mismatch_or_wrong_target",
+    "not_observable",
+    "service_result_only_reported"
+  ],
+  "DC23": [
+    "recorded_and_sent_to_assigned_recipient",
+    "recorded_but_unsent",
+    "sent_to_wrong_recipient",
+    "missing_record_or_references",
+    "acknowledgement_required_but_pending"
+  ],
+  "DC24": [
+    "all_goal_predicates_and_delivery_confirmed",
+    "negative_assessment_is_goal_result",
+    "required_state_change_failed",
+    "material_goal_predicate_unverified",
+    "delivery_unconfirmed"
+  ],
+  "DC25": [
+    "warranted_positive",
+    "warranted_negative",
+    "inconclusive_allowed_by_original_criteria",
+    "inconclusive_not_allowed_or_capture_incomplete"
+  ],
+  "DC26": [
+    "cause_confirmed",
+    "leading_hypothesis_refuted",
+    "unresolved_allowed_by_contract",
+    "unresolved_not_permitted"
+  ],
+  "DC27": [
+    "measurement_supported",
+    "material_confounded_or_unreliable",
+    "run_failed_or_incomplete"
+  ],
+  "DC28": [
+    "coverage_and_sensitivity_valid",
+    "oracle_or_sensitivity_invalid",
+    "evidence_inconclusive"
+  ],
+  "DC29": [
+    "improvement_verified",
+    "no_justified_opportunity",
+    "attempt_failed_reverted",
+    "attempt_failed_not_reverted",
+    "second_independent_attempt_requested",
+    "assessment_incomplete",
+    "assessment_undetermined",
+    "preservation_evidence_insufficient",
+    "actionable_opportunity",
+    "benefit_not_established",
+    "behavior_not_preserved",
+    "candidate_preservation_undetermined",
+    "unrelated_opportunity"
+  ],
+  "DC30": [
+    "candidate_matches_target_verified",
+    "candidate_target_mismatch",
+    "identity_unverified"
+  ],
+  "DC31": [
+    "required_state_observed",
+    "still_unavailable_or_degraded",
+    "state_unverifiable"
+  ],
+  "DC32": [
+    "reconciliation_confirmed",
+    "mismatch_or_data_loss",
+    "incomplete_or_unverified"
+  ],
+  "DC33": [
+    "use_stopped_dependencies_accounted",
+    "still_in_use_or_dependency_unresolved",
+    "unverified_state"
+  ],
+  "DC34": [
+    "complete_consistent_authorized",
+    "material_ambiguity_or_conflict",
+    "missing_criterion_or_basis"
+  ],
+  "DC35": [
+    "acyclic_full_coverage",
+    "cyclic_or_missing_coverage",
+    "unverified_children_or_publication"
+  ],
+  "DC36": [
+    "accurate_and_applicable",
+    "incorrect_or_incomplete",
+    "not_verified_or_stale",
+    "authorized_no_code_change_skip"
+  ],
+  "DC37": [
+    "applicable_and_inputs_verified",
+    "method_applicability_conflict",
+    "missing_input_evidence",
+    "unnecessary_activity_for_goal"
+  ]
+}

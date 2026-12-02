@@ -1,0 +1,10 @@
+[
+  {
+    "at": "2026-11-15T03:24:42.941686+00:00",
+    "observation": "A→B and B→A forms a cycle.",
+    "request": "Clarify the material discrepancy before dependent work.",
+    "response": "Synthetic Customer: B→A was a mistaken dependency. Required deliverables remain schema, converter, guide. Use A→B→C.",
+    "authority": "pre-authored simulation response; not a real new Customer decision",
+    "after_observation_command": "C001"
+  }
+]

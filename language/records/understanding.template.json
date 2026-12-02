@@ -1,0 +1,50 @@
+{
+  "record_status": "template",
+  "task_id": null,
+  "goal_skill": null,
+  "normative_goal": {
+    "text": null,
+    "customer_source_ref": null,
+    "scope": null,
+    "contradictions": []
+  },
+  "to_be": {
+    "desired_result": null,
+    "criteria_refs": [],
+    "factual_basis_ids": []
+  },
+  "as_is": {
+    "relevant_state": null,
+    "factual_basis_ids": []
+  },
+  "gap": {
+    "description": null,
+    "basis_ids": [],
+    "authorized_result": null,
+    "unresolved_research_questions": []
+  },
+  "facts": [
+    {
+      "id": null,
+      "claim": null,
+      "asserted_by": null,
+      "source_ref": null,
+      "source_revision": null,
+      "verification_method": null,
+      "new_code_written": false,
+      "actual_observation": null,
+      "evidence_refs": [],
+      "verified_by": null,
+      "status": "unverified",
+      "applicable_now": null,
+      "existing_verified_task_record_ref": null
+    }
+  ],
+  "material_conflicts": [],
+  "customer_clarification_refs": [],
+  "reliance_allowed": false,
+  "note": "Record convention. Tooling checks structure and declared facts only; factual truth and completeness require actual source inspection.",
+  "language_version": "2.0.0",
+  "language_manifest_ref": "language/LANGUAGE-MANIFEST.json",
+  "language_reference_base": "package_root, distinct from Task work_root"
+}

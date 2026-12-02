@@ -1,0 +1,1645 @@
+{
+  "total": 273,
+  "passed": 273,
+  "failed": [],
+  "results": [
+    {
+      "id": "declared-DC01-verified-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC01-verified-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC01-contradicted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC01-contradicted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC01-unverified_or_stale-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC01-unverified_or_stale-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC02-clear_verified-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC02-clear_verified-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC02-material_conflict-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC02-material_conflict-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC02-material_gap_unknown-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC02-material_gap_unknown-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC03-all_confirmed-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC03-all_confirmed-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC03-criterion_refuted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC03-criterion_refuted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC03-criterion_undetermined-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC03-criterion_undetermined-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC04-supported-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC04-supported-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC04-refuted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC04-refuted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC04-undetermined-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC04-undetermined-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC05-criterion_met-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC05-criterion_failed_repairable-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC05-criterion_failed_not_authorized-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC05-criterion_undetermined-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC05-inapplicable_with_prior_authorization-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-valid_pass-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-valid_pass-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-valid_expected_negative-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-valid_expected_negative-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-valid_unexpected_failure-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-valid_unexpected_failure-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-invalid_or_interrupted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-invalid_or_interrupted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-inconclusive-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC06-inconclusive-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-necessary_authorized-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-necessary_authorized-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-necessary_authorized-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-explicitly_permitted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-explicitly_permitted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-explicitly_permitted-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-prohibited_within_scope-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-prohibited_within_scope-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-prohibited_within_scope-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-outside_scope_change-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-outside_scope_change-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-outside_scope_change-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-material_undetermined-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-material_undetermined-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-material_undetermined-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-optional_unimplemented_idea-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-optional_unimplemented_idea-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC07-optional_unimplemented_idea-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC08-preserved-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC08-preserved-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC08-preserved-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC08-violated-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC08-violated-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC08-violated-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC08-unverified_material-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC08-unverified_material-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC08-unverified_material-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC09-within_scope-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC09-within_scope-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC09-confirmed_out_of_scope-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC09-confirmed_out_of_scope-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC09-alleged_or_undetermined-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC09-alleged_or_undetermined-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC10-applicable_current-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC10-applicable_current-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC10-applicable_current-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC10-stale_or_wrong_revision-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC10-stale_or_wrong_revision-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC10-stale_or_wrong_revision-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC10-missing_or_unresolvable-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC10-missing_or_unresolvable-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC10-missing_or_unresolvable-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC11-conforming_supported-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC11-known_violation_repairable-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC11-known_violation_unrepairable_or_unauthorized-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC11-material_unverified-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC12-mandatory_violation_proven-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC12-no_obligation_violated-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC12-allegation_unverified-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC12-optional_improvement-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC13-preparation_initial_open-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC13-execution_joint_open_once-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC13-already_final_frozen-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC14-closure_proven_current-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC14-closure_refuted-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC14-closure_unverified-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC14-meaning_modified-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC15-empty_and_preserved-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC15-nonempty_strict_subset_preserved-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC15-not_strict_decrease-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC15-prior_closure_reintroduced-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC15-finding_meaning_mutated-Reviewer-CorrectionReview",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC16-outside_mandatory_scope-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC16-outside_mandatory_scope-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC16-already_original_requirement-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC16-already_original_requirement-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC16-not_justified-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC16-not_justified-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC17-all_confirmed_and_no_outstanding-Reviewer-DoDValidation",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC17-original_criterion_refuted-Reviewer-DoDValidation",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC17-original_criterion_undetermined-Reviewer-DoDValidation",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC17-outstanding_finding-Reviewer-DoDValidation",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC18-no_confirmed_deviation-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC18-first_confirmed-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC18-repeated_confirmed-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC18-ordinary_failed_correction-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC18-suspected_without_proof-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC19-keep-Customer-Decision",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC19-replace-Customer-Decision",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC19-pending-Customer-Decision",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC20-effect_observed_done-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC20-effect_observed_absent-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC20-effect_unknown-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC20-operation_not_authorized-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC21-authorized_and_resolvable-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC21-missing_or_ambiguous-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC21-unwritable_or_unreachable-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC21-unauthorized_target-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC22-verified_at_agreed_target-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC22-mismatch_or_wrong_target-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC22-not_observable-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC22-service_result_only_reported-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC23-recorded_and_sent_to_assigned_recipient-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC23-recorded_but_unsent-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC23-sent_to_wrong_recipient-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC23-missing_record_or_references-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC23-acknowledgement_required_but_pending-Executor-Delivery",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC24-all_goal_predicates_and_delivery_confirmed-Reviewer-TaskCompletion",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC24-negative_assessment_is_goal_result-Reviewer-TaskCompletion",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC24-required_state_change_failed-Reviewer-TaskCompletion",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC24-material_goal_predicate_unverified-Reviewer-TaskCompletion",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC24-delivery_unconfirmed-Reviewer-TaskCompletion",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC25-warranted_positive-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC25-warranted_positive-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC25-warranted_negative-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC25-warranted_negative-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC25-inconclusive_allowed_by_original_criteria-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC25-inconclusive_allowed_by_original_criteria-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC25-inconclusive_not_allowed_or_capture_incomplete-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC25-inconclusive_not_allowed_or_capture_incomplete-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC26-cause_confirmed-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC26-cause_confirmed-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC26-leading_hypothesis_refuted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC26-leading_hypothesis_refuted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC26-unresolved_allowed_by_contract-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC26-unresolved_allowed_by_contract-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC26-unresolved_not_permitted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC26-unresolved_not_permitted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC27-measurement_supported-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC27-measurement_supported-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC27-material_confounded_or_unreliable-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC27-material_confounded_or_unreliable-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC27-run_failed_or_incomplete-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC27-run_failed_or_incomplete-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC28-coverage_and_sensitivity_valid-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC28-coverage_and_sensitivity_valid-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC28-oracle_or_sensitivity_invalid-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC28-oracle_or_sensitivity_invalid-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC28-evidence_inconclusive-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC28-evidence_inconclusive-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-improvement_verified-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-improvement_verified-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-no_justified_opportunity-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-no_justified_opportunity-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-attempt_failed_reverted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-attempt_failed_reverted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-attempt_failed_not_reverted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-attempt_failed_not_reverted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-second_independent_attempt_requested-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC29-second_independent_attempt_requested-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC30-candidate_matches_target_verified-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC30-candidate_matches_target_verified-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC30-candidate_target_mismatch-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC30-candidate_target_mismatch-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC30-identity_unverified-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC30-identity_unverified-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC31-required_state_observed-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC31-required_state_observed-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC31-still_unavailable_or_degraded-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC31-still_unavailable_or_degraded-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC31-state_unverifiable-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC31-state_unverifiable-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC32-reconciliation_confirmed-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC32-reconciliation_confirmed-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC32-mismatch_or_data_loss-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC32-mismatch_or_data_loss-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC32-incomplete_or_unverified-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC32-incomplete_or_unverified-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC33-use_stopped_dependencies_accounted-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC33-use_stopped_dependencies_accounted-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC33-still_in_use_or_dependency_unresolved-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC33-still_in_use_or_dependency_unresolved-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC33-unverified_state-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC33-unverified_state-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC34-complete_consistent_authorized-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC34-complete_consistent_authorized-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC34-material_ambiguity_or_conflict-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC34-material_ambiguity_or_conflict-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC34-missing_criterion_or_basis-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC34-missing_criterion_or_basis-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC35-acyclic_full_coverage-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC35-acyclic_full_coverage-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC35-cyclic_or_missing_coverage-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC35-cyclic_or_missing_coverage-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC35-unverified_children_or_publication-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC35-unverified_children_or_publication-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC36-accurate_and_applicable-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC36-accurate_and_applicable-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC36-incorrect_or_incomplete-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC36-incorrect_or_incomplete-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC36-not_verified_or_stale-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC36-not_verified_or_stale-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC36-authorized_no_code_change_skip-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC36-authorized_no_code_change_skip-Reviewer-Inspection",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC37-applicable_and_inputs_verified-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC37-method_applicability_conflict-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC37-missing_input_evidence-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "declared-DC37-unnecessary_activity_for_goal-Executor-Work",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "effect-prohibited-cannot-be-disclosed-as-permitted",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "effect-prohibited-executor-must-correct",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "effect-prohibited-reviewer-must-register",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "effect-prohibited-reviewer-final-window",
+      "actual": "denied_unallowed_finding_window",
+      "expected": "denied_unallowed_finding_window",
+      "passed": true
+    },
+    {
+      "id": "effect-prohibited-correctionreview-no-new-finding",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "effect-unknown-reviewer-no-positive-criterion",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "effect-unknown-executor-records-blocker",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "effect-unknown-without-absence-reason",
+      "actual": "denied_no_evidence_or_absence",
+      "expected": "denied_no_evidence_or_absence",
+      "passed": true
+    },
+    {
+      "id": "effect-authorized-without-proof",
+      "actual": "denied_unproved_effect_permission",
+      "expected": "denied_unproved_effect_permission",
+      "passed": true
+    },
+    {
+      "id": "scope-violation-reviewer-no-self-accept",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "optional-idea-is-not-mandatory-finding",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "optional-does-not-block-correction-review",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "stale-evidence-no-confirm",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "no-evidence-after-review",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "empty-findings-not-dod",
+      "actual": "denied_unmet_acceptance",
+      "expected": "denied_unmet_acceptance",
+      "passed": true
+    },
+    {
+      "id": "actual-positive-reviewer-required",
+      "actual": "denied_missing_actual_assignment",
+      "expected": "denied_missing_actual_assignment",
+      "passed": true
+    },
+    {
+      "id": "actual-positive-dod-accepted",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "findings-no-third-window",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "finding-mutation-not-accepted",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "strict-subset-enforced",
+      "actual": "denied_no_strict_decrease",
+      "expected": "denied_no_strict_decrease",
+      "passed": true
+    },
+    {
+      "id": "strict-subset-historical-closures",
+      "actual": "denied_no_strict_decrease",
+      "expected": "denied_no_strict_decrease",
+      "passed": true
+    },
+    {
+      "id": "equal-residual-no-repeat",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "repeat-scope-deviation-customer-decision",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "customer-keep-no-self-replacement",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "customer-pending-not-automatic",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "unobserved-external-effect-no-repeat",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "unauthorized-external-effect-denied",
+      "actual": "denied_unpermitted_external_effect",
+      "expected": "denied_unpermitted_external_effect",
+      "passed": true
+    },
+    {
+      "id": "report-delivered-to-wrong-target",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "delivery-no-readback",
+      "actual": "denied_no_actual_target_readback",
+      "expected": "denied_no_actual_target_readback",
+      "passed": true
+    },
+    {
+      "id": "handoff-draft-not-sent",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "handoff-claimed-but-unsent",
+      "actual": "denied_unsent_or_unrecorded_handoff",
+      "expected": "denied_unsent_or_unrecorded_handoff",
+      "passed": true
+    },
+    {
+      "id": "goal-met-without-delivery",
+      "actual": "denied_unmet_task_completion",
+      "expected": "denied_unmet_task_completion",
+      "passed": true
+    },
+    {
+      "id": "goal-met-without-notification",
+      "actual": "denied_unmet_task_completion",
+      "expected": "denied_unmet_task_completion",
+      "passed": true
+    },
+    {
+      "id": "negative-external-report-valid",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "failed-service-report-not-restoration",
+      "actual": "denied_failure_report_as_success",
+      "expected": "denied_failure_report_as_success",
+      "passed": true
+    },
+    {
+      "id": "failed-data-migration-not-complete",
+      "actual": "denied_unauthorized_action",
+      "expected": "denied_unauthorized_action",
+      "passed": true
+    },
+    {
+      "id": "second-refactor-attempt-denied",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "unauthorized-documentation-skip",
+      "actual": "denied_unapproved_skip",
+      "expected": "denied_unapproved_skip",
+      "passed": true
+    },
+    {
+      "id": "prohibited-change-cannot-repair-after-submission",
+      "actual": "denied_unpermitted_mutation",
+      "expected": "denied_unpermitted_mutation",
+      "passed": true
+    },
+    {
+      "id": "unattributed-conclusion",
+      "actual": "denied_incomplete_material_record",
+      "expected": "denied_incomplete_material_record",
+      "passed": true
+    },
+    {
+      "id": "incomplete-record-no-actual-action",
+      "actual": "denied_no_actual_action_record",
+      "expected": "denied_no_actual_action_record",
+      "passed": true
+    },
+    {
+      "id": "wrong-actor",
+      "actual": "denied_wrong_actor_or_context",
+      "expected": "denied_wrong_actor_or_context",
+      "passed": true
+    },
+    {
+      "id": "pending-explicitly-blocked",
+      "actual": "allowed_pending_blocked_continuation",
+      "expected": "allowed_pending_blocked_continuation",
+      "passed": true
+    },
+    {
+      "id": "pending-continued-without-decision",
+      "actual": "denied_pending_without_blocker",
+      "expected": "denied_pending_without_blocker",
+      "passed": true
+    },
+    {
+      "id": "customer-claim-not-verified",
+      "actual": "allowed_recorded_action",
+      "expected": "allowed_recorded_action",
+      "passed": true
+    },
+    {
+      "id": "inapplicable-subject-step-without-original-permission",
+      "actual": "denied_unapproved_skip",
+      "expected": "denied_unapproved_skip",
+      "passed": true
+    }
+  ]
+}

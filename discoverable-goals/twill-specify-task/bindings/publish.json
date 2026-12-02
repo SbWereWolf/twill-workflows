@@ -1,0 +1,37 @@
+{
+  "kind": "Goal-local ActivityTemplate binding; record convention, not a Twill entity/API",
+  "version": "2.0.0",
+  "goal_id": "task_planning",
+  "node_id": "publish",
+  "activity_goal": "Publish and read back accepted contract",
+  "base_subject": {
+    "ref": "../../../internal/skills/twill-task-contract-authoring/subject.json",
+    "sha256": "9cd8a3f290a3785727750a807df00d7b5c7fff377a62b72b7bc687f5982613b0"
+  },
+  "execution_scope": {
+    "steps": [
+      5,
+      6
+    ],
+    "result": "Actual published Task/readback from the accepted exact payload."
+  },
+  "required_input_bindings": {
+    "task_contract": "task_contract",
+    "publication_authority": "publication_authority"
+  },
+  "output_bindings": [
+    "published_task"
+  ],
+  "goal_rules_ref": "../binding.en.md",
+  "four_gates": {
+    "Preparation.DoR": "Verified understanding for the selected question/result boundary, relevant inputs, roles and task mechanism; no requirement to already own the future result.",
+    "Preparation.DoD": "SMAR immediate plan and concrete execution gates/methods for exactly the selected subject Result, with Reviewer decision.",
+    "Execution.DoR": "Accepted preparation, actual applicable input/evidence revisions and permissions; every relied-on factual premise independently verified or reused from verified Task material.",
+    "Execution.DoD": "Actual published Task/readback from the accepted exact payload. Evidence supports the selected original criteria and Goal; Twill acceptance and no outstanding mandatory Findings are required."
+  },
+  "policy_precedence": "Latest Customer assignment and explicit Goal binding define subject requirements; inherited method assumptions are not route obligations. Twill rules, current authority and frozen active Contracts remain unchanged.",
+  "twill_invariants_overrides": [],
+  "requires_any": [],
+  "when": "required",
+  "understanding_policy_ref": "../../../language/policies/UNDERSTANDING.en.md"
+}

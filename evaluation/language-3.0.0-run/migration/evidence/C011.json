@@ -1,0 +1,19 @@
+{
+  "id": "C011",
+  "started_at": "2026-11-15T03:24:42.340317+00:00",
+  "duration_seconds": 0.0016763249998348329,
+  "argv": [
+    "diff",
+    "-u",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/migration/data/source.csv",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/migration/data/target.csv"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

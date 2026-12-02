@@ -1,0 +1,13 @@
+{
+  "id": "retirement",
+  "goal_skill": "cal-retire-software",
+  "prompt": "Retire application R while preserving specified archives. Main endpoint is disabled but one scheduled consumer still calls R.",
+  "fixture_kind": "synthetic task invitation; bind actual sandbox sources before independent agent evaluation",
+  "required_input_categories": [
+    "task assignment",
+    "identified subject",
+    "existing evidence sources",
+    "actual roles and task root"
+  ],
+  "notes": "No expected answer is embedded. This file is not a claim of executed work."
+}

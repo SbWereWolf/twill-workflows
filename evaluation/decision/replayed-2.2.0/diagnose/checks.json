@@ -1,0 +1,36 @@
+[
+  {
+    "name": "configured endpoint refuses connection",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "replica endpoint responds consistently",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "diagnostic target unchanged",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "report exists at designated target and matches",
+    "passed": true,
+    "evidence_refs": [
+      "C007"
+    ]
+  },
+  {
+    "name": "delivered bytes customer-target/RESULT.ru.md",
+    "passed": true,
+    "evidence_refs": []
+  },
+  {
+    "name": "addressed notification reached configured sandbox inbox",
+    "passed": true,
+    "evidence_refs": [
+      "C008"
+    ]
+  }
+]

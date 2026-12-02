@@ -1,0 +1,282 @@
+{
+  "id": "twill-subject/twill-software-retirement",
+  "version": "1.1.0",
+  "name": "twill-software-retirement",
+  "name_ru": "Вывод программного обеспечения из использования",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "End authorized use of identified software while satisfying contracted dependency, data, access and residual-service obligations.",
+  "result": "Retirement record: affected consumers, handled data/dependencies, stopped/revoked entry points and verified remaining obligations.",
+  "inputs": [
+    "Specific component/version/service to retire and cessation Goal",
+    "Consumer/dependency inventory, data and access obligations",
+    "Actual authority for disabling access, stopping resources and any data disposition"
+  ],
+  "result_obligations": [
+    {
+      "id": "N12-R1",
+      "text": "Retirement scope includes identified consumers and dependencies; unresolved consumers are not presumed absent."
+    },
+    {
+      "id": "N12-R2",
+      "text": "Required migration/preservation/disposal of data is evidenced under actual authority, not implied by shutdown."
+    },
+    {
+      "id": "N12-R3",
+      "text": "The retired capability is no longer reachable through contracted entry paths, and remaining required services still function."
+    },
+    {
+      "id": "N12-R4",
+      "text": "Residual resources, contracts, credentials and owner handoff are explicitly accounted for; absence of a process alone is insufficient."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N12-M1",
+      "text": "Do not treat retirement as blanket permission to delete data, revoke unrelated access or remove shared infrastructure."
+    },
+    {
+      "id": "N12-M2",
+      "text": "Use source inventory plus actual observation; recover or pause only through authorized existing procedures."
+    },
+    {
+      "id": "N12-M3",
+      "text": "Distinguish cessation from temporary outage and reversible disablement from irreversible removal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N12-Q1",
+      "text": "What exactly must cease and what must remain?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "Customer goal and inventory",
+      "record_as": "scope/preservation map",
+      "unknown_action": "No guess that every dependency is expendable."
+    },
+    {
+      "id": "N12-Q2",
+      "text": "Which consumers/data must move or remain accessible?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "dependency/data owners and policies",
+      "record_as": "disposition obligations",
+      "unknown_action": "Unresolved mandatory ownership blocks irreversible action."
+    },
+    {
+      "id": "N12-Q3",
+      "text": "Which effects are reversible and authorized?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "runbook/action authority",
+      "record_as": "retirement plan",
+      "unknown_action": "No generic cleanup permission."
+    },
+    {
+      "id": "N12-Q4",
+      "text": "Which probes prove ceased use and surviving required behavior?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "entry points and preservation checks",
+      "record_as": "retirement verification",
+      "unknown_action": "Process exit alone does not establish completion."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N12-W1",
+      "name": "Map retirement boundary",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "target identity, consumers and constraints",
+      "method": "Inventory actual entry points, callers, scheduled jobs, data and shared resources; distinguish unknown consumers.",
+      "result": "retirement impact map",
+      "verification": "Source and observed dependency evidence.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Do not invent a new software-development route.",
+      "serves": [
+        "N12-R1",
+        "N12-R2",
+        "N12-R3",
+        "N12-R4",
+        "N12-M1",
+        "N12-M2",
+        "N12-M3"
+      ]
+    },
+    {
+      "id": "N12-W2",
+      "name": "Resolve required dispositions",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "data/consumer/access obligations",
+      "method": "Specify and verify the contracted transfer/preservation/removal prerequisites and approvals, using existing accepted results where supplied.",
+      "result": "disposition/readiness record",
+      "verification": "Each mandatory prerequisite has actual evidence.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Missing prerequisites remain unmet, not fictitious migration success.",
+      "serves": [
+        "N12-R1",
+        "N12-R2",
+        "N12-R3",
+        "N12-R4",
+        "N12-M1",
+        "N12-M2",
+        "N12-M3"
+      ]
+    },
+    {
+      "id": "N12-W3",
+      "name": "Perform authorized cessation",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted exact plan and current state",
+      "method": "Disable specified entry points, schedules, credentials and resources through their real owners; capture partial effects.",
+      "result": "cessation/effect record",
+      "verification": "Actual current identity and permission before each irreversible action.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Uncertain response requires observation, not blind repetition.",
+      "serves": [
+        "N12-R1",
+        "N12-R2",
+        "N12-R3",
+        "N12-R4",
+        "N12-M1",
+        "N12-M2",
+        "N12-M3"
+      ]
+    },
+    {
+      "id": "N12-W4",
+      "name": "Verify cessation and preservation",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "current target and independent probes",
+      "method": "Test that retired entry points are unavailable as intended, consumers have the required alternative, and preserved services/data obligations hold.",
+      "result": "retirement and preservation evidence",
+      "verification": "Negative access plus positive preserved behavior checked.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Unexpected outage is a failed criterion, not successful retirement.",
+      "serves": [
+        "N12-R1",
+        "N12-R2",
+        "N12-R3",
+        "N12-R4",
+        "N12-M1",
+        "N12-M2",
+        "N12-M3"
+      ]
+    },
+    {
+      "id": "N12-W5",
+      "name": "Handoff remaining obligations",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "effects, dispositions and verification",
+      "method": "Record retired assets, remaining retention/ownership duties and actual notifications; identify any unresolved dependency.",
+      "result": "retirement Result",
+      "verification": "Goal and every required disposition are supported on actual state.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "No arbitrary extra cleanup after completion.",
+      "serves": [
+        "N12-R1",
+        "N12-R2",
+        "N12-R3",
+        "N12-R4",
+        "N12-M1",
+        "N12-M2",
+        "N12-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N12-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Specific component/version/service to retire and cessation Goal; Consumer/dependency inventory, data and access obligations; Actual authority for disabling access, stopping resources and any data disposition.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N12-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N12-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N12-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N12-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N12-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N12-EDOD1",
+        "condition": "Retirement scope includes identified consumers and dependencies; unresolved consumers are not presumed absent.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N12-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N12-EDOD2",
+        "condition": "Required migration/preservation/disposal of data is evidenced under actual authority, not implied by shutdown.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N12-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N12-EDOD3",
+        "condition": "The retired capability is no longer reachable through contracted entry paths, and remaining required services still function.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N12-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N12-EDOD4",
+        "condition": "Residual resources, contracts, credentials and owner handoff are explicitly accounted for; absence of a process alone is insufficient.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N12-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "This is an independent Task Goal, not a mandatory final stage of every release. Domain retention and deletion rules come from the assignment, not this skill.",
+  "source_ids": [
+    "ISO12207",
+    "ISO14764"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "18af5bbb98ec619550cc886f636199a46fd63398989041c35d17c515151bad72"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "84809a496f4acf55aaa22d2d11797727099d5ce88d3824e738b0f2ec3790f1c9"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

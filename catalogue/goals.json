@@ -1,0 +1,264 @@
+{
+  "version": "3.0.0",
+  "goals": [
+    {
+      "id": "development",
+      "name": "twill-code-development",
+      "name_ru": "Разработка кода с обязательной интеграцией",
+      "skill_ref": "../discoverable-goals/twill-code-development/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-code-development/workflow.json",
+      "source_ids": [
+        "POISE:development",
+        "CUSTOMER:integration-required",
+        "ORIGINAL:cal-code-development"
+      ],
+      "activity_instances": 10,
+      "mandatory_activity_slots": 8,
+      "optional_activity_slots": 2
+    },
+    {
+      "id": "test_development",
+      "name": "twill-develop-tests",
+      "name_ru": "Разработка тестов как продукта",
+      "skill_ref": "../discoverable-goals/twill-develop-tests/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-develop-tests/workflow.json",
+      "source_ids": [
+        "POISE:test_development"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "verification",
+      "name": "twill-verify-result",
+      "name_ru": "Проверка соответствия внешнего результата",
+      "skill_ref": "../discoverable-goals/twill-verify-result/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-verify-result/workflow.json",
+      "source_ids": [
+        "POISE:verification"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "review",
+      "name": "twill-review-result",
+      "name_ru": "Технический осмотр внешнего результата",
+      "skill_ref": "../discoverable-goals/twill-review-result/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-review-result/workflow.json",
+      "source_ids": [
+        "POISE:review"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "design",
+      "name": "twill-design-solution",
+      "name_ru": "Самостоятельное проектирование решения",
+      "skill_ref": "../discoverable-goals/twill-design-solution/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-design-solution/workflow.json",
+      "source_ids": [
+        "POISE:design"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "analysis",
+      "name": "twill-research",
+      "name_ru": "Доказательное исследование",
+      "skill_ref": "../discoverable-goals/twill-research/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-research/workflow.json",
+      "source_ids": [
+        "POISE:analysis"
+      ],
+      "activity_instances": 2
+    },
+    {
+      "id": "profiling",
+      "name": "twill-profile-software",
+      "name_ru": "Профилирование без оптимизации",
+      "skill_ref": "../discoverable-goals/twill-profile-software/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-profile-software/workflow.json",
+      "source_ids": [
+        "POISE:profiling",
+        "SWEBOK"
+      ],
+      "activity_instances": 3
+    },
+    {
+      "id": "environment_diagnostics",
+      "name": "twill-diagnose-environment",
+      "name_ru": "Диагностика сбоя среды",
+      "skill_ref": "../discoverable-goals/twill-diagnose-environment/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-diagnose-environment/workflow.json",
+      "source_ids": [
+        "POISE:environment_diagnostics"
+      ],
+      "activity_instances": 3
+    },
+    {
+      "id": "environment_remediation",
+      "name": "twill-change-environment",
+      "name_ru": "Изменение или исправление среды",
+      "skill_ref": "../discoverable-goals/twill-change-environment/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-change-environment/workflow.json",
+      "source_ids": [
+        "POISE:environment_remediation"
+      ],
+      "activity_instances": 2
+    },
+    {
+      "id": "documentation",
+      "name": "twill-write-documentation",
+      "name_ru": "Самостоятельная разработка документации",
+      "skill_ref": "../discoverable-goals/twill-write-documentation/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-write-documentation/workflow.json",
+      "source_ids": [
+        "POISE:documentation"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "task_planning",
+      "name": "twill-specify-task",
+      "name_ru": "Постановка и публикация одной задачи",
+      "skill_ref": "../discoverable-goals/twill-specify-task/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-specify-task/workflow.json",
+      "source_ids": [
+        "POISE:task_planning"
+      ],
+      "activity_instances": 2
+    },
+    {
+      "id": "sprint_planning",
+      "name": "twill-specify-sprint",
+      "name_ru": "Постановка и публикация спринта",
+      "skill_ref": "../discoverable-goals/twill-specify-sprint/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-specify-sprint/workflow.json",
+      "source_ids": [
+        "POISE:sprint_planning"
+      ],
+      "activity_instances": 2
+    },
+    {
+      "id": "integration",
+      "name": "twill-integrate-results",
+      "name_ru": "Интеграция готовых результатов",
+      "skill_ref": "../discoverable-goals/twill-integrate-results/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-integrate-results/workflow.json",
+      "source_ids": [
+        "POISE:integration"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "software_familiarization",
+      "name": "twill-understand-software",
+      "name_ru": "Знакомство с унаследованным или неизвестным ПО",
+      "skill_ref": "../discoverable-goals/twill-understand-software/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-understand-software/workflow.json",
+      "source_ids": [
+        "SWEBOK",
+        "ISO12207"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "technology_evaluation",
+      "name": "twill-evaluate-technology",
+      "name_ru": "Оценка стороннего ПО или технологии",
+      "skill_ref": "../discoverable-goals/twill-evaluate-technology/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-evaluate-technology/workflow.json",
+      "source_ids": [
+        "ISO25010",
+        "ISO25040",
+        "ISO12207"
+      ],
+      "activity_instances": 2
+    },
+    {
+      "id": "release_adoption",
+      "name": "twill-deploy-release",
+      "name_ru": "Развёртывание готового выпуска",
+      "skill_ref": "../discoverable-goals/twill-deploy-release/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-deploy-release/workflow.json",
+      "source_ids": [
+        "ISO12207",
+        "ISO20000",
+        "SWEBOK"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "software_maintenance",
+      "name": "twill-maintain-software",
+      "name_ru": "Сопровождение: ограниченное изменение ПО",
+      "skill_ref": "../discoverable-goals/twill-maintain-software/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-maintain-software/workflow.json",
+      "source_ids": [
+        "ISO14764",
+        "ISO12207"
+      ],
+      "activity_instances": 6
+    },
+    {
+      "id": "service_restoration",
+      "name": "twill-restore-service",
+      "name_ru": "Восстановление услуги после инцидента",
+      "skill_ref": "../discoverable-goals/twill-restore-service/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-restore-service/workflow.json",
+      "source_ids": [
+        "SRE",
+        "ITIL",
+        "ISO20000"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "data_migration",
+      "name": "twill-migrate-data",
+      "name_ru": "Миграция данных с проверкой целостности",
+      "skill_ref": "../discoverable-goals/twill-migrate-data/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-migrate-data/workflow.json",
+      "source_ids": [
+        "SWEBOK",
+        "ISO12207"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "software_retirement",
+      "name": "twill-retire-software",
+      "name_ru": "Вывод ПО из эксплуатации",
+      "skill_ref": "../discoverable-goals/twill-retire-software/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-retire-software/workflow.json",
+      "source_ids": [
+        "ISO12207",
+        "ISO14764"
+      ],
+      "activity_instances": 1
+    },
+    {
+      "id": "version_publication",
+      "name": "twill-publish-version",
+      "name_ru": "Публикация готовой версии",
+      "skill_ref": "../discoverable-goals/twill-publish-version/SKILL.md",
+      "workflow_ref": "../discoverable-goals/twill-publish-version/workflow.json",
+      "source_ids": [
+        "CUSTOMER:verified-commit",
+        "CUSTOMER:native-release-tool",
+        "CUSTOMER:installable-version",
+        "TWILL:A09"
+      ],
+      "activity_instances": 1,
+      "mandatory_activity_slots": 1,
+      "optional_activity_slots": 0
+    }
+  ],
+  "public_workflows": [
+    {
+      "name": "twill-any-work",
+      "name_ru": "Произвольная деятельность",
+      "skill_ref": "../discoverable-goals/twill-any-work/SKILL.md",
+      "processing_skill_ref": "../internal/skills/twill-activity/SKILL.md"
+    }
+  ]
+}

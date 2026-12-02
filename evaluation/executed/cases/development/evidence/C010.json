@@ -1,0 +1,17 @@
+{
+  "id": "C010",
+  "started_at": "2026-11-14T04:22:42.099690+00:00",
+  "duration_seconds": 0.001598740999952497,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/development/working/greet.py"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "import sys\nprint('Hello!')\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

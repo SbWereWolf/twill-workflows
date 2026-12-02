@@ -1,0 +1,19 @@
+{
+  "id": "C005",
+  "started_at": "2026-11-14T04:22:40.794564+00:00",
+  "duration_seconds": 0.02871677500002079,
+  "argv": [
+    "/mnt/data/cal-scenario-run-03/deploy/runtime/calc",
+    "sub",
+    "7",
+    "2"
+  ],
+  "cwd": "customer-target",
+  "exit_code": 0,
+  "stdout": "5\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

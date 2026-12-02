@@ -1,0 +1,11 @@
+{
+  "source_sha256": "ecdfa436561d04c07eb012aadc1414dbe74297d7126b1bffd4f41e114eaac133",
+  "command_ref": "evidence/C004.json",
+  "outcome": "confirmed",
+  "supersedes_for_current_use": {
+    "result_sha256": "20e2fe812815a4c63d0f91e0a1b7d7f19a74dfaffd06a750eacf1cffe593d330",
+    "command": "sub 7 2",
+    "stdout": "5\n"
+  },
+  "history_preserved": true
+}

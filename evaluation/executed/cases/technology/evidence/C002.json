@@ -1,0 +1,17 @@
+{
+  "id": "C002",
+  "started_at": "2026-11-14T04:22:39.569595+00:00",
+  "duration_seconds": 0.0018930670000827376,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/technology/subject/capabilities.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\"package\":\"P\",\"version\":2,\"formats\":[\"X\"]}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

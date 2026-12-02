@@ -1,0 +1,22 @@
+{
+  "skill": "twill-adoption",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "48f4181c31167c8c758135c838c6c2d1fa1f9c20b3606680048e5cbe223b8816"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "c0fe1acc7da1f5dcbaaa577b933b43544b24a05cf3dd834e2dfeccb9dec8020d"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "4ae872c17e1823da56c31c0f7e050b823cc0a8e8da01c22fb7f1aa50972da220"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

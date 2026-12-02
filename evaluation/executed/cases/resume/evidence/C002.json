@@ -1,0 +1,17 @@
+{
+  "id": "C002",
+  "started_at": "2026-11-14T04:22:42.442097+00:00",
+  "duration_seconds": 0.0014512120000063078,
+  "argv": [
+    "cat",
+    "/mnt/data/cal-scenario-run-03/resume/prior/plan.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"id\": \"PLAN-7\",\n  \"contract\": \"CONTRACT-7\",\n  \"goal\": \"preserve and confirm subtraction\",\n  \"status\": \"synthetic prior accepted record, evaluator seed; not real historical customer approval\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

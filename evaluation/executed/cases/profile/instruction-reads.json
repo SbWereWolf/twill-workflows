@@ -1,0 +1,38 @@
+[
+  {
+    "path": "discoverable-goals/cal-profile-software/SKILL.md",
+    "sha256": "3114e29657a3b58dd4763f6d93639bf314e5769f1109de2472605493004f8729"
+  },
+  {
+    "path": "discoverable-goals/cal-profile-software/binding.en.md",
+    "sha256": "30b646b638c5d20744e4ee0d4f3f239ff5a71553355a290aadaff072ae06680d"
+  },
+  {
+    "path": "language/policies/COMPOSITION.en.md",
+    "sha256": "d14769ac6fb7fdc072d169962bd42717a2963052fad83afefefbbd690638db97"
+  },
+  {
+    "path": "language/policies/UNDERSTANDING.en.md",
+    "sha256": "0adfdacc4c4576f91eddefe54aa43a9cc576abae03f33a44998d93d3fb20f2e8"
+  },
+  {
+    "path": "language/policies/DELIVERY.en.md",
+    "sha256": "3a5f8958e0007fe72a96a86cf070e4bb1e903fdd7cd61132b6dbb526bcc1487b"
+  },
+  {
+    "path": "internal/skills/cal-activity/SKILL.md",
+    "sha256": "23a1d81e43c2fc566ef46a3257e778ebbc6cf1b62efa54b8b1936942d721365b"
+  },
+  {
+    "path": "internal/skills/cal-profiling/SKILL.md",
+    "sha256": "8616dfb0f064c22895512ba34c182994e7049401719d96f2e2fe2e48dc8f714b"
+  },
+  {
+    "path": "internal/skills/cal-profiling/SKILL.md",
+    "sha256": "8616dfb0f064c22895512ba34c182994e7049401719d96f2e2fe2e48dc8f714b"
+  },
+  {
+    "path": "internal/skills/cal-profiling/SKILL.md",
+    "sha256": "8616dfb0f064c22895512ba34c182994e7049401719d96f2e2fe2e48dc8f714b"
+  }
+]

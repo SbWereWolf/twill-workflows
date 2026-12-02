@@ -1,0 +1,37 @@
+{
+  "kind": "Goal-local ActivityTemplate binding; record convention, not a Twill entity/API",
+  "version": "2.0.0",
+  "goal_id": "sprint_planning",
+  "node_id": "publish",
+  "activity_goal": "Publish accepted Sprint and children then read back",
+  "base_subject": {
+    "ref": "../../../internal/skills/twill-sprint-composition/subject.json",
+    "sha256": "77ce0620e10ce7547e3592ae261618319f6ef65f72803a685b01861a734740b3"
+  },
+  "execution_scope": {
+    "steps": [
+      5,
+      6
+    ],
+    "result": "Actual published Sprint and child identities, membership and graph readback."
+  },
+  "required_input_bindings": {
+    "sprint_spec": "sprint_spec",
+    "publication_authority": "publication_authority"
+  },
+  "output_bindings": [
+    "published_sprint"
+  ],
+  "goal_rules_ref": "../binding.en.md",
+  "four_gates": {
+    "Preparation.DoR": "Verified understanding for the selected question/result boundary, relevant inputs, roles and task mechanism; no requirement to already own the future result.",
+    "Preparation.DoD": "SMAR immediate plan and concrete execution gates/methods for exactly the selected subject Result, with Reviewer decision.",
+    "Execution.DoR": "Accepted preparation, actual applicable input/evidence revisions and permissions; every relied-on factual premise independently verified or reused from verified Task material.",
+    "Execution.DoD": "Actual published Sprint and child identities, membership and graph readback. Evidence supports the selected original criteria and Goal; Twill acceptance and no outstanding mandatory Findings are required."
+  },
+  "policy_precedence": "Latest Customer assignment and explicit Goal binding define subject requirements; inherited method assumptions are not route obligations. Twill rules, current authority and frozen active Contracts remain unchanged.",
+  "twill_invariants_overrides": [],
+  "requires_any": [],
+  "when": "required",
+  "understanding_policy_ref": "../../../language/policies/UNDERSTANDING.en.md"
+}

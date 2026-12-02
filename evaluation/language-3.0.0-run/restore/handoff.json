@@ -1,0 +1,31 @@
+{
+  "task_id": "SCENARIO-restore",
+  "result_refs": [
+    {
+      "kind": "service_report",
+      "result_ref": "work/RESULT.ru.md",
+      "target": "customer-target/RESULT.ru.md",
+      "sha256": "a8330e47d06c352efa0095e8af6cfce7af30cc2f614b50d177589f2cc4b01e09",
+      "actual_observation_ref": "evidence/C008.json",
+      "identity_matches": true,
+      "accessible": true
+    },
+    {
+      "kind": "service",
+      "target": "http://127.0.0.1:38583/health",
+      "identity_matches": true,
+      "accessible": true,
+      "observation_refs": [
+        "evidence/C004.json",
+        "evidence/C005.json",
+        "evidence/C006.json"
+      ],
+      "expected_observation": "ok\n",
+      "lifetime": "real local test server active during observations and transfer; intentionally stopped at fixture teardown"
+    }
+  ],
+  "delivery_ref": "delivery.json",
+  "disposition": "delivered; self-inspected",
+  "not_independent_acceptance": true,
+  "recipient": "Scenario Customer (test double)"
+}

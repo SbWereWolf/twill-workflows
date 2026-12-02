@@ -1,0 +1,43 @@
+{
+  "record_status": "template",
+  "activity_id": null,
+  "register_id": null,
+  "revision": null,
+  "window_state": null,
+  "window_history": [],
+  "findings": [
+    {
+      "id": null,
+      "immutable_revision": null,
+      "violated_obligation_ref": {
+        "id": null,
+        "revision": null,
+        "uri": null,
+        "sha256": null
+      },
+      "subject_ref": {
+        "id": null,
+        "revision": null,
+        "uri": null,
+        "sha256": null
+      },
+      "violation_evidence_refs": [],
+      "meaning": null,
+      "applicability": null,
+      "closure_condition": null,
+      "verification_method_ref": {
+        "id": null,
+        "revision": null,
+        "uri": null,
+        "sha256": null
+      },
+      "closure_state": null,
+      "closure_evidence_refs": []
+    }
+  ],
+  "outstanding_ids": [],
+  "freeze_receipt_ref": null,
+  "language_version": "2.0.0",
+  "language_manifest_ref": "language/LANGUAGE-MANIFEST.json",
+  "language_reference_base": "package_root, distinct from Task work_root"
+}

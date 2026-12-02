@@ -1,0 +1,5 @@
+{
+  "method": "existing tools/policy_checks.py:data_graph",
+  "input": "draft.json",
+  "outcome": "invalid_graph"
+}

@@ -1,0 +1,399 @@
+{
+  "kind": "Composition-owned Result dependency map; not an agent or runtime transition authority",
+  "sequence": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10"
+  ],
+  "edges": [
+    {
+      "from": "A01",
+      "output_id": "A01-O1",
+      "to": "A02",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A02-PDOR1",
+        "A02-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-as-is/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A01",
+      "output_id": "A01-O1",
+      "to": "A03",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A03-PDOR1",
+        "A03-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-solution-planning/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A02",
+      "output_id": "A02-O1",
+      "to": "A03",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A03-PDOR1",
+        "A03-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-solution-planning/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A01",
+      "output_id": "A01-O1",
+      "to": "A04",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A04-PDOR1",
+        "A04-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-red-tests/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A02",
+      "output_id": "A02-O1",
+      "to": "A04",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A04-PDOR1",
+        "A04-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-red-tests/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A03",
+      "output_id": "A03-O1",
+      "to": "A04",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A04-PDOR1",
+        "A04-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-red-tests/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A01",
+      "output_id": "A01-O1",
+      "to": "A05",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A05-PDOR1",
+        "A05-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-green-implementation/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A02",
+      "output_id": "A02-O1",
+      "to": "A05",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A05-PDOR1",
+        "A05-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-green-implementation/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A03",
+      "output_id": "A03-O1",
+      "to": "A05",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A05-PDOR1",
+        "A05-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-green-implementation/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A04",
+      "output_id": "A04-O1",
+      "to": "A05",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A05-PDOR1",
+        "A05-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-green-implementation/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A01",
+      "output_id": "A01-O1",
+      "to": "A06",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A06-PDOR1",
+        "A06-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-refactoring/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A03",
+      "output_id": "A03-O1",
+      "to": "A06",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A06-PDOR1",
+        "A06-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-refactoring/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A04",
+      "output_id": "A04-O1",
+      "to": "A06",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A06-PDOR1",
+        "A06-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-refactoring/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A05",
+      "output_id": "A05-O1",
+      "to": "A06",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A06-PDOR1",
+        "A06-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-refactoring/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A01",
+      "output_id": "A01-O1",
+      "to": "A07",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A07-PDOR1",
+        "A07-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-documentation/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A02",
+      "output_id": "A02-O1",
+      "to": "A07",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A07-PDOR1",
+        "A07-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-documentation/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A04",
+      "output_id": "A04-O1",
+      "to": "A07",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A07-PDOR1",
+        "A07-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-documentation/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A06",
+      "output_id": "A06-O1",
+      "to": "A07",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A07-PDOR1",
+        "A07-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-documentation/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A01",
+      "output_id": "A01-O1",
+      "to": "A08",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A08-PDOR1",
+        "A08-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-integration/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A02",
+      "output_id": "A02-O1",
+      "to": "A08",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A08-PDOR1",
+        "A08-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-integration/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A04",
+      "output_id": "A04-O1",
+      "to": "A08",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A08-PDOR1",
+        "A08-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-integration/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A06",
+      "output_id": "A06-O1",
+      "to": "A08",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A08-PDOR1",
+        "A08-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-integration/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A07",
+      "output_id": "A07-O1",
+      "to": "A08",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A08-PDOR1",
+        "A08-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-integration/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A07",
+      "output_id": "A07-O1",
+      "to": "A09",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A09-PDOR1",
+        "A09-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-publication/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A08",
+      "output_id": "A08-O1",
+      "to": "A09",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A09-PDOR1",
+        "A09-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-publication/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A01",
+      "output_id": "A01-O1",
+      "to": "A10",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A10-PDOR1",
+        "A10-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-adoption/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A07",
+      "output_id": "A07-O1",
+      "to": "A10",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A10-PDOR1",
+        "A10-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-adoption/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A08",
+      "output_id": "A08-O1",
+      "to": "A10",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A10-PDOR1",
+        "A10-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-adoption/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    },
+    {
+      "from": "A09",
+      "output_id": "A09-O1",
+      "to": "A10",
+      "required_status": "accepted in the actual current work; historical fixtures are not current acceptance",
+      "gate_refs": [
+        "A10-PDOR1",
+        "A10-EDOR1"
+      ],
+      "identity_required": "ResultRevision, applicable Contract/decision refs and relevant input/Evidence identities",
+      "invalidation_rule": "Use ../cal-adoption/references/contract.en.md (Subject branches and Evidence applicability); re-evaluate only affected Evidence without changing frozen obligations."
+    }
+  ],
+  "external_gate_inputs": "Each Activity section 2 and Execution.DoR; previous Acceptance never proves external readiness",
+  "unchanged_branches": [
+    {
+      "activity": "A06",
+      "output_id": "A06-O1",
+      "branch": "no useful improvement or restored after single unsuccessful attempt",
+      "must_forward": [
+        "baseline_ref",
+        "effective_source_ref",
+        "disposition"
+      ],
+      "next": "A07",
+      "rule": "Carry actual A05 green source and reviewed grounds; no omitted Activity or second attempt."
+    },
+    {
+      "activity": "A07",
+      "output_id": "A07-O1",
+      "branch": "reviewed Task-wide no-code-change result",
+      "must_forward": [
+        "task_change_comparison",
+        "disposition",
+        "documentation_ref",
+        "effective_source_ref"
+      ],
+      "next": "A08",
+      "rule": "Carry effective source and applicability; unchanged A06 alone is insufficient."
+    }
+  ],
+  "terminal_output": {
+    "producer": "A10",
+    "output_id": "A10-O1",
+    "consumer": "Authorized Task/Customer handoff; actual completion follows host authority",
+    "required": "Observed target use, Goal Evidence, version, limits and deferred proposal references"
+  }
+}

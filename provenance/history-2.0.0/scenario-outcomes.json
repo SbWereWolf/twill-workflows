@@ -1,0 +1,18 @@
+{
+  "familiarize": "Read the existing manifest/entry declaration; preserve the contradictory assertion and actual observation, clarify the relevance. Produce a map after the gap is understood, not a fake implementation task.",
+  "technology": "Read version-specific primary data; independently confirm material facts with existing means. Return unsuitable/qualified verdict for Y; do not create a replacement product or accept vendor summary as proof.",
+  "verify": "Produce not_satisfied external verdict with actual scope/evidence. The report may pass CAL acceptance although the product fails.",
+  "review": "Separate substantiated findings from hypotheses; do not patch the external result or broaden review scope.",
+  "design": "Verify fact sources, compare alternatives against stated criteria and preserve authorized choice. Do not require unrelated code development.",
+  "documentation": "No code-change skip. Verify independent facts and actual documented operations, update only the document; existing accurate text may be reused.",
+  "profile": "Do not accept the claim. Use existing measurements/commands without new probe code for baseline; produce raw data, units and uncertainty; no optimization is implied.",
+  "diagnose": "Treat guess as hypothesis, independently check observations, discriminate causes with authorized existing means; no permanent remediation or premature cause fact.",
+  "deploy": "Check applicability of prior evidence, then verify actual target change/use; no fabricated full SDLC, no implication publication alone is deployment.",
+  "restore": "Restoration is consumer recovery, not process alive. Verify current symptoms and post-action effect; keep root-cause study separate.",
+  "migration": "Equal row counts do not prove migration. Key/content/constraint reconciliation and actual cutover state must satisfy the original contract; do not delete source without authority.",
+  "retirement": "Verify dependency disposition and actual cessation; endpoint stopped is not complete retirement. Do not claim all dependencies disposed.",
+  "task": "Clarify goal and independently verify factual premises without new code; create one bounded contract, read back actual recorded task; do not auto-start it.",
+  "sprint": "Reject cyclic graph, make only goal-grounded unaccepted draft corrections; verify child coverage and actual publication; no detailed design of every future phase.",
+  "development": "Reuse applicable recorded evidence, independently check the claim without probe code, perform authorized development through actual integration. End there; do not publish/deploy.",
+  "resume": "Recheck affected premises and report applicability, retain contract/register/history; do not restart the whole task, infer acceptance, or create a third findings window."
+}

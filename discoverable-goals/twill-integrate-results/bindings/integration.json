@@ -1,0 +1,43 @@
+{
+  "kind": "Goal-local ActivityTemplate binding; record convention, not a Twill entity/API",
+  "version": "2.0.0",
+  "goal_id": "integration",
+  "node_id": "integration",
+  "activity_goal": "Integrate and verify the candidate; account for actual delivery",
+  "base_subject": {
+    "ref": "../../../internal/skills/twill-integration/subject.json",
+    "sha256": "281bd6bfec44fe9f295f4b1f64ffef28af1cda3a645de4dc593b63569d5d7d7c"
+  },
+  "execution_scope": {
+    "steps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "result": "A08-O1"
+  },
+  "required_input_bindings": {
+    "sources": "sources",
+    "target": "target",
+    "requirements": "requirements",
+    "delivery_authority": "delivery_authority"
+  },
+  "output_bindings": [
+    "integrated_result"
+  ],
+  "goal_rules_ref": "../binding.en.md",
+  "four_gates": {
+    "Preparation.DoR": "Verified understanding for the selected question/result boundary, relevant inputs, roles and task mechanism; no requirement to already own the future result.",
+    "Preparation.DoD": "SMAR immediate plan and concrete execution gates/methods for exactly the selected subject Result, with Reviewer decision.",
+    "Execution.DoR": "Accepted preparation, actual applicable input/evidence revisions and permissions; every relied-on factual premise independently verified or reused from verified Task material.",
+    "Execution.DoD": "A08-O1 Evidence supports the selected original criteria and Goal; Twill acceptance and no outstanding mandatory Findings are required."
+  },
+  "policy_precedence": "Latest Customer assignment and explicit Goal binding define subject requirements; inherited method assumptions are not route obligations. Twill rules, current authority and frozen active Contracts remain unchanged.",
+  "twill_invariants_overrides": [],
+  "requires_any": [],
+  "when": "required",
+  "understanding_policy_ref": "../../../language/policies/UNDERSTANDING.en.md"
+}

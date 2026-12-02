@@ -1,0 +1,31 @@
+{
+  "goal": "Specify schema, implement converter, document converter",
+  "tasks": [
+    {
+      "id": "A",
+      "output": "schema"
+    },
+    {
+      "id": "B",
+      "output": "converter"
+    },
+    {
+      "id": "C",
+      "output": "guide"
+    }
+  ],
+  "edges": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "A"
+    ],
+    [
+      "B",
+      "C"
+    ]
+  ]
+}

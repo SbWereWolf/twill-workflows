@@ -1,0 +1,41 @@
+{
+  "kind": "Goal-local ActivityTemplate binding; record convention, not a Twill entity/API",
+  "version": "2.0.0",
+  "goal_id": "software_retirement",
+  "node_id": "retire",
+  "activity_goal": "Retire the software and verify preserved obligations",
+  "base_subject": {
+    "ref": "../../../internal/skills/twill-software-retirement/subject.json",
+    "sha256": "1691e5de117e47b2ec6fd272c2fbead1d9dc74e0a76112f1b2d142b7744baece"
+  },
+  "execution_scope": {
+    "steps": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "result": "Retirement record: affected consumers, handled data/dependencies, stopped/revoked entry points and verified remaining obligations."
+  },
+  "required_input_bindings": {
+    "retirement_scope": "retirement_scope",
+    "dependencies": "dependencies",
+    "retirement_authority": "retirement_authority"
+  },
+  "output_bindings": [
+    "retirement_result"
+  ],
+  "goal_rules_ref": "../binding.en.md",
+  "four_gates": {
+    "Preparation.DoR": "Verified understanding for the selected question/result boundary, relevant inputs, roles and task mechanism; no requirement to already own the future result.",
+    "Preparation.DoD": "SMAR immediate plan and concrete execution gates/methods for exactly the selected subject Result, with Reviewer decision.",
+    "Execution.DoR": "Accepted preparation, actual applicable input/evidence revisions and permissions; every relied-on factual premise independently verified or reused from verified Task material.",
+    "Execution.DoD": "Retirement record: affected consumers, handled data/dependencies, stopped/revoked entry points and verified remaining obligations. Evidence supports the selected original criteria and Goal; Twill acceptance and no outstanding mandatory Findings are required."
+  },
+  "policy_precedence": "Latest Customer assignment and explicit Goal binding define subject requirements; inherited method assumptions are not route obligations. Twill rules, current authority and frozen active Contracts remain unchanged.",
+  "twill_invariants_overrides": [],
+  "requires_any": [],
+  "when": "required",
+  "understanding_policy_ref": "../../../language/policies/UNDERSTANDING.en.md"
+}

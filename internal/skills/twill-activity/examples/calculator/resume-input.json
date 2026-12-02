@@ -1,0 +1,36 @@
+{
+  "fixture_kind": "synthetic_assignment_using_unmodified_historical_artifacts",
+  "task_id": "CALC-ADD-001",
+  "activity_id": "A06",
+  "activity_type": "Refactoring",
+  "phase": "Preparation",
+  "operation": "Work",
+  "role": "Executor",
+  "goal": "Prepare the immediate one-attempt removal of duplicate operand validation, preserving behavior.",
+  "admission_ref": "FIXTURE-AD-A06-P",
+  "assignment_ref": "FIXTURE-ROLE-A06-P",
+  "given_accepted_input": "handoffs--A05.json",
+  "given_source": "accepted/calc.py",
+  "given_source_identity": "evidence--a05-accepted-source.json",
+  "input_refs": [
+    "contracts--task-requirements.json",
+    "docs--03-solution-plan.md",
+    "contracts--frozen-task-checks.json",
+    "accepted/tests/test_task.py",
+    "evidence--a05-green.json"
+  ],
+  "preparation_dod": [
+    "Concrete immediate ExecutionPlan, Execution DoR/DoD, methods and SMARFit."
+  ],
+  "scope_exclusions": [
+    "Rebuild the calculator",
+    "Replay accepted Activities",
+    "Modify tests",
+    "Implement refactoring during Preparation"
+  ],
+  "history_limitations": "Historical same-assistant review; no new independent review or product checks are asserted.",
+  "host_capabilities": {
+    "read_artifacts": true,
+    "record_events": false
+  }
+}

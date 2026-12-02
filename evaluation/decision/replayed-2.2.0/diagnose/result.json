@@ -1,0 +1,15 @@
+{
+  "id": "diagnose",
+  "goal_skill": "cal-diagnose-environment",
+  "started_at": "2026-11-14T05:52:58.032787+00:00",
+  "finished_at": "2026-11-14T05:52:58.582102+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "1f11092b2dad44f81cfff13de6c0dca1958bb8a651308420c8e3f8df757c1697",
+  "commands": 8,
+  "checks": 6,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

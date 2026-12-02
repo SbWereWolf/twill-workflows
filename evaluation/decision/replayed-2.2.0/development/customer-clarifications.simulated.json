@@ -1,0 +1,10 @@
+[
+  {
+    "at": "2026-11-14T05:52:59.861377+00:00",
+    "observation": "Synthetic Customer asserted the existing command already understands names; actual run does not.",
+    "request": "Clarify the material discrepancy before dependent work.",
+    "response": "Synthetic Customer: implement name greeting; no additional flags, publication or deployment. Destination customer-repository branch main.",
+    "authority": "pre-authored simulation response; not a real new Customer decision",
+    "after_observation_command": "C011"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "id": "documentation",
+  "goal_skill": "twill-write-documentation",
+  "started_at": "2026-11-15T03:24:40.677276+00:00",
+  "finished_at": "2026-11-15T03:24:40.782607+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "99a9a71e308cf01f0e39c3c2890b120582800aa29c9df9f11d52a7401b608501",
+  "commands": 8,
+  "checks": 8,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

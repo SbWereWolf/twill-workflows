@@ -1,0 +1,18 @@
+{
+  "id": "C013",
+  "started_at": "2026-11-15T03:24:42.346240+00:00",
+  "duration_seconds": 0.0038552720000097906,
+  "argv": [
+    "sha256sum",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/migration/work/RESULT.ru.md",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/migration/customer-target/RESULT.ru.md"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "c7d9f330018528c3a76c07ab570f878d06c839cc0e94072a86bd5056f2f14b53  /mnt/data/_twill_language_audit/scenarios-3.0.0/migration/work/RESULT.ru.md\nc7d9f330018528c3a76c07ab570f878d06c839cc0e94072a86bd5056f2f14b53  /mnt/data/_twill_language_audit/scenarios-3.0.0/migration/customer-target/RESULT.ru.md\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

@@ -1,0 +1,301 @@
+{
+  "id": "twill-subject/twill-task-contract-authoring",
+  "version": "1.1.0",
+  "name": "twill-task-contract-authoring",
+  "name_ru": "Создание контракта задачи",
+  "visibility": "disable-model-invocation: true; explicit goal dependency read",
+  "goal": "Produce one coherent verifiable Task Contract and, only when the selected Goal requires it, create/read back the corresponding Task through its established owner.",
+  "result": "One Task specification and optional actual published Task identity/readback; no invented ready/start state.",
+  "inputs": [
+    "Source assignment and Customer statements/clarifications",
+    "Available goal catalogue, project constraints and accepted input identities",
+    "Existing task mechanism and explicit creation authority when publication is required"
+  ],
+  "result_obligations": [
+    {
+      "id": "N05-R1",
+      "text": "One Task Goal has one bounded result, requirements, applicable DoR/DoD, Scope and verification mapping."
+    },
+    {
+      "id": "N05-R2",
+      "text": "Unknown Customer decisions are not fabricated; classification and dependencies are grounded in actual inputs."
+    },
+    {
+      "id": "N05-R3",
+      "text": "Only coarse future Activity composition is fixed; detailed plans for future Activities are not prewritten."
+    },
+    {
+      "id": "N05-R4",
+      "text": "Published mode binds the reviewed payload to the created object and readback; specification-only mode is not represented as published."
+    }
+  ],
+  "method_obligations": [
+    {
+      "id": "N05-M1",
+      "text": "Ask only material unresolved questions through the actual Customer channel and record answers as decisions, not inferred assent."
+    },
+    {
+      "id": "N05-M2",
+      "text": "Use the existing creation owner and its actual schema; do not invent Task IDs, overwrite raw backend state or start the Task."
+    },
+    {
+      "id": "N05-M3",
+      "text": "A missing creation response requires checking actual state by stable intent before any supported retry; no blind duplicates."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N05-Q1",
+      "text": "What single externally verifiable result is requested?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "assignment and Customer decisions",
+      "record_as": "Goal/Scope",
+      "unknown_action": "Return exact unresolved ambiguity."
+    },
+    {
+      "id": "N05-Q2",
+      "text": "Which requirements and acceptance checks establish it?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "source requirements and goal catalogue",
+      "record_as": "requirements/DoD matrix",
+      "unknown_action": "No unverifiable promise or arbitrary deadline."
+    },
+    {
+      "id": "N05-Q3",
+      "text": "What inputs are genuine prerequisites rather than outputs of this Task?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "source dependencies",
+      "record_as": "DoR/dependency list",
+      "unknown_action": "Detect circular prerequisites."
+    },
+    {
+      "id": "N05-Q4",
+      "text": "Is the request a specification or actual publication?",
+      "applicability": "When the selected Result/WorkStep needs this answer; justify genuine inapplicability.",
+      "sources": "selected composition and authority",
+      "record_as": "publication disposition",
+      "unknown_action": "No claim of creation without readback."
+    }
+  ],
+  "work_steps": [
+    {
+      "id": "N05-W1",
+      "name": "Frame and classify",
+      "entry": "Applicable Execution Admission and accepted subject plan; preceding selected WorkStep complete.",
+      "inputs": "assignment, catalogue, decisions",
+      "method": "Separate requested result, constraints and exclusions; choose a supported goal classification and preserve exact owner decisions.",
+      "result": "framing/classification record",
+      "verification": "Goal and classification do not add unrequested work.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Material ambiguity uses Customer clarification.",
+      "serves": [
+        "N05-R1",
+        "N05-R2",
+        "N05-R3",
+        "N05-R4",
+        "N05-M1",
+        "N05-M2",
+        "N05-M3"
+      ]
+    },
+    {
+      "id": "N05-W2",
+      "name": "Author obligations",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted framing and inputs",
+      "method": "Assign requirement IDs, define conditions and outcome checks; map every obligation to the source Goal.",
+      "result": "requirement and acceptance matrix",
+      "verification": "Necessary and sufficient within stated conditions; no false completeness.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Continue once draft contradictions resolved.",
+      "serves": [
+        "N05-R1",
+        "N05-R2",
+        "N05-R3",
+        "N05-R4",
+        "N05-M1",
+        "N05-M2",
+        "N05-M3"
+      ]
+    },
+    {
+      "id": "N05-W3",
+      "name": "Define executable contract",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "requirements and actual inputs",
+      "method": "Specify DoR, DoD, verification methods, preservation constraints, prerequisites and coarse Activities. Do not detail all future WorkSteps.",
+      "result": "Task Contract draft",
+      "verification": "Check executability, dependency acyclicity and verification independence.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Draft remains unaccepted.",
+      "serves": [
+        "N05-R1",
+        "N05-R2",
+        "N05-R3",
+        "N05-R4",
+        "N05-M1",
+        "N05-M2",
+        "N05-M3"
+      ]
+    },
+    {
+      "id": "N05-W4",
+      "name": "Validate the specification",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "draft, actual local schema if present",
+      "method": "Read back fields, resolve references, check Goal coverage and schema through available supported validation; separate content errors from unavailable host.",
+      "result": "validated specification Result",
+      "verification": "No missing mandatory field, unresolved essential decision or placeholder proof.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Author-only binding returns for Acceptance before publication.",
+      "serves": [
+        "N05-R1",
+        "N05-R2",
+        "N05-R3",
+        "N05-R4",
+        "N05-M1",
+        "N05-M2",
+        "N05-M3"
+      ]
+    },
+    {
+      "id": "N05-W5",
+      "name": "Publish exact accepted intent",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "accepted payload, creation authority, real owner",
+      "method": "Check prior receipt by stable request identity; create or update only the authorized object through the supported route, or save in the selected task-files mechanism.",
+      "result": "actual Task identity/creation receipt",
+      "verification": "No raw DB edits; exact payload and selected ID policy observed.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "On uncertain/partial effect observe before retry, no silent recreation.",
+      "serves": [
+        "N05-R1",
+        "N05-R2",
+        "N05-R3",
+        "N05-R4",
+        "N05-M1",
+        "N05-M2",
+        "N05-M3"
+      ]
+    },
+    {
+      "id": "N05-W6",
+      "name": "Read back and deliver",
+      "entry": "Applicable prior selected step complete under the same Contract.",
+      "inputs": "actual object and receipt",
+      "method": "Compare stable contract fields with the accepted payload; report actual state without asserting execution readiness or start.",
+      "result": "published Task record",
+      "verification": "Readback verifies identity, scope and payload; legitimate later progress is not overwritten.",
+      "completion": "Required observation/result is identified and its stated check is supported; otherwise record the exact unmet original condition.",
+      "continuation": "Return publication Result to Twill.",
+      "serves": [
+        "N05-R1",
+        "N05-R2",
+        "N05-R3",
+        "N05-R4",
+        "N05-M1",
+        "N05-M2",
+        "N05-M3"
+      ]
+    }
+  ],
+  "gates": {
+    "Preparation.DoR": [
+      {
+        "id": "N05-PDOR1",
+        "condition": "Assigned subject Goal, Scope and the following real input sources are identified: Source assignment and Customer statements/clarifications; Available goal catalogue, project constraints and accepted input identities; Existing task mechanism and explicit creation authority when publication is required.",
+        "method": "joint",
+        "evidence": "Readable input inventory with revision and authority references; future outputs are not prerequisites.",
+        "evaluator": "mechanical facts + assigned Reviewer for meaning"
+      },
+      {
+        "id": "N05-PDOR2",
+        "condition": "Current Task mechanism, recipient, allowed observations/actions and selected result boundary are known.",
+        "method": "joint",
+        "evidence": "Assignment and task-files/backend binding; no new service is required.",
+        "evaluator": "existing Task participants"
+      }
+    ],
+    "Preparation.DoD": [
+      {
+        "id": "N05-PDOD1",
+        "condition": "Immediate ExecutionPlan identifies WorkSteps, concrete result, subject inputs, methods and evidence for the selected Goal; SMARFit is grounded without mandatory T.",
+        "method": "semantic",
+        "evidence": "Proposed plan, concrete DoR/DoD and Reviewer decision through twill-activity.",
+        "evaluator": "Reviewer"
+      },
+      {
+        "id": "N05-PDOD2",
+        "condition": "The methods needed by the subject obligations are executable with actual capabilities; essential unknowns and permitted outcome qualifications are explicit.",
+        "method": "joint",
+        "evidence": "Method/source references and exact effects/limitations; no fictitious commands.",
+        "evaluator": "mechanical facts + Reviewer"
+      }
+    ],
+    "Execution.DoR": [
+      {
+        "id": "N05-EDOR1",
+        "condition": "Accepted Preparation and the frozen current execution Contract are available; the selected input revisions still satisfy the planned prerequisites.",
+        "method": "joint",
+        "evidence": "Actual decisions, identities and Admission in the established Task materials.",
+        "evaluator": "existing Task mechanism + Reviewer where semantic"
+      },
+      {
+        "id": "N05-EDOR2",
+        "condition": "Required input access, observation facilities and any explicitly authorized external effects are available now.",
+        "method": "joint",
+        "evidence": "Current readback and action prerequisites, not assumed access.",
+        "evaluator": "authorized mechanical checker + applicable authority"
+      }
+    ],
+    "Execution.DoD": [
+      {
+        "id": "N05-EDOD1",
+        "condition": "One Task Goal has one bounded result, requirements, applicable DoR/DoD, Scope and verification mapping.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N05-R1, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N05-EDOD2",
+        "condition": "Unknown Customer decisions are not fabricated; classification and dependencies are grounded in actual inputs.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N05-R2, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N05-EDOD3",
+        "condition": "Only coarse future Activity composition is fixed; detailed plans for future Activities are not prewritten.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N05-R3, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      },
+      {
+        "id": "N05-EDOD4",
+        "condition": "Published mode binds the reviewed payload to the created object and readback; specification-only mode is not represented as published.",
+        "method": "joint",
+        "evidence": "ResultRevision, obligation N05-R4, actual source/command/observation and attributable semantic conclusion.",
+        "evaluator": "Reviewer; mechanical facts can be checked by tools"
+      }
+    ]
+  },
+  "limitations": "The Customer may request a draft only, but the Poise task_planning goal requires real publication. The composition selects this before Work; it cannot be downgraded after failure.",
+  "source_ids": [
+    "POISE:task_planning"
+  ],
+  "definition_files": [
+    {
+      "uri": "SKILL.md",
+      "sha256": "cd7ca6ab94b6401086d807b197b14d510950301e552e1070e578f1c7a7730a7d"
+    },
+    {
+      "uri": "references/contract.en.md",
+      "sha256": "6e0adfa3b718b0b1af1a7c8b178f0d9d4fd91ed06737c582dffc21def9727456"
+    }
+  ],
+  "inherited_gate_ref": "../../references/common-gates.en.md",
+  "inherited_gate_sha256": "d97397844ecadb6422059496db30bbaa2619f54c7a3a8abd81d1db1e2762024d",
+  "requires_skill": "twill-activity@2.0.0",
+  "language_version": "2.0.0",
+  "language_ref": "../../../language/LANGUAGE-MANIFEST.json"
+}

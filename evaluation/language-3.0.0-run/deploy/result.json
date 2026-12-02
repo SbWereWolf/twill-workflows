@@ -1,0 +1,15 @@
+{
+  "id": "deploy",
+  "goal_skill": "twill-deploy-release",
+  "started_at": "2026-11-15T03:24:41.657338+00:00",
+  "finished_at": "2026-11-15T03:24:41.757753+00:00",
+  "mode": "single-assistant assisted sandbox execution with deterministic reproduction; not independent AI evaluation",
+  "original_invitation_sha256": "03a364b70660b78bfd842665333c8b49320bbf9a586735d74c94021370439553",
+  "commands": 8,
+  "checks": 6,
+  "all_checks_passed": true,
+  "delivery_ref": "delivery.json",
+  "report_target": "customer-target/RESULT.ru.md",
+  "scripted_customer_replies": 0,
+  "notes": []
+}

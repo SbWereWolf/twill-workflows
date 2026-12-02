@@ -1,0 +1,18 @@
+{
+  "id": "C009",
+  "started_at": "2026-11-14T05:52:59.213217+00:00",
+  "duration_seconds": 0.0024002779996408208,
+  "argv": [
+    "cp",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/migration/data/rehearsal.csv",
+    "/mnt/data/cal-workflows-2.2.0/evaluation/decision/replayed-2.2.0/migration/data/target.pending"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

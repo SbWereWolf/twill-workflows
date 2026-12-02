@@ -1,0 +1,25 @@
+--- H-real-calculator/before/calc.py
++++ H-real-calculator/after/calc.py
+@@ -21,12 +21,21 @@
+     """Evaluate two bounded literals inside an exact, operand-sized context."""
+     left = _parse_number(left_text)
+     right = _parse_number(right_text)
++    return _render_decimal(_evaluate_decimals(left, right, subtract=subtract))
++
++
++def _evaluate_decimals(left: Decimal, right: Decimal, *, subtract: bool) -> Decimal:
++    """Compute exactly without parsing text or choosing output representation."""
+     lowest_exponent = min(left.as_tuple().exponent, right.as_tuple().exponent, 0)
+     highest_position = max(left.adjusted(), right.adjusted(), 0)
+     with localcontext() as context:
+         context.prec = highest_position - lowest_exponent + 2
+         context.traps[Inexact] = True
+-        result = left - right if subtract else left + right
++        return left - right if subtract else left + right
++
++
++def _render_decimal(result: Decimal) -> str:
++    """Canonical fixed-point presentation, independent of arithmetic selection."""
+     if not result:
+         return '0'
+     rendered = format(result, 'f')

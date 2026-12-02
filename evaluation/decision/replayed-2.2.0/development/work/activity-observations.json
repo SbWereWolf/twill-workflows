@@ -1,0 +1,50 @@
+[
+  {
+    "activity": "A01",
+    "observed": "new named greeting criteria",
+    "review": "same-assistant",
+    "formal_independent_acceptance": false
+  },
+  {
+    "activity": "A02",
+    "observed": "observed existing no-name behavior",
+    "review": "same-assistant",
+    "formal_independent_acceptance": false
+  },
+  {
+    "activity": "A03",
+    "observed": "one conditional, no architecture change",
+    "review": "same-assistant",
+    "formal_independent_acceptance": false
+  },
+  {
+    "activity": "A04",
+    "observed": "one meaningful fail + legacy pass",
+    "review": "same-assistant",
+    "formal_independent_acceptance": false
+  },
+  {
+    "activity": "A05",
+    "observed": "same two checks pass",
+    "review": "same-assistant",
+    "formal_independent_acceptance": false
+  },
+  {
+    "activity": "A06",
+    "observed": "no useful improvement; unchanged",
+    "review": "same-assistant",
+    "formal_independent_acceptance": false
+  },
+  {
+    "activity": "A07",
+    "observed": "whole Task has code change; update docs",
+    "review": "same-assistant",
+    "formal_independent_acceptance": false
+  },
+  {
+    "activity": "A08",
+    "observed": "actual merge + target tests",
+    "review": "same-assistant",
+    "formal_independent_acceptance": false
+  }
+]

@@ -1,0 +1,207 @@
+{
+  "schema": "twill-refactoring-tool-profiles-v1",
+  "status": "UNCONFIGURED_OPERATOR_EXAMPLE_NO_REAL_EXECUTION",
+  "note": "Not automatic defaults. Harness owner must set real executable, versions, configs, baselines, coverage, required vs optional statuses and availability before admitting A06. Never let Executor change profile.",
+  "profiles": {
+    "python": {
+      "analyzers": [
+        {
+          "id": "sonarqube",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "codescene",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "import-linter",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "jscpd",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "ast-grep",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        }
+      ],
+      "specialist_architecture_tool": "import-linter"
+    },
+    "php": {
+      "analyzers": [
+        {
+          "id": "sonarqube",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "codescene",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "deptrac",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "jscpd",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "ast-grep",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        }
+      ],
+      "specialist_architecture_tool": "deptrac"
+    },
+    "javascript": {
+      "analyzers": [
+        {
+          "id": "sonarqube",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "codescene",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "dependency-cruiser",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "jscpd",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "ast-grep",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        }
+      ],
+      "specialist_architecture_tool": "dependency-cruiser"
+    },
+    "typescript": {
+      "analyzers": [
+        {
+          "id": "sonarqube",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "codescene",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "dependency-cruiser",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "jscpd",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        },
+        {
+          "id": "ast-grep",
+          "required": true,
+          "raw_report_required": true,
+          "baseline_candidate": true,
+          "enabled_by_operator": true,
+          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
+          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
+        }
+      ],
+      "specialist_architecture_tool": "dependency-cruiser"
+    }
+  }
+}

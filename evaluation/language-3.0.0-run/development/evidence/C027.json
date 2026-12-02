@@ -1,0 +1,17 @@
+{
+  "id": "C027",
+  "started_at": "2026-11-15T03:24:43.363917+00:00",
+  "duration_seconds": 0.0023245960001077037,
+  "argv": [
+    "cat",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/development/customer-inbox/H-001.json"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "{\n  \"to\": \"Scenario Customer (test double)\",\n  \"task\": \"SCENARIO-development\",\n  \"result\": [\n    {\n      \"kind\": \"file\",\n      \"result_ref\": \"work/RESULT.ru.md\",\n      \"target\": \"customer-target/RESULT.ru.md\",\n      \"sha256\": \"2e83101f606bf9d9f0b7b06c643747f16d3fe4d839bb76ee11a4df7ded8ae429\",\n      \"actual_observation_ref\": \"evidence/C026.json\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    },\n    {\n      \"kind\": \"versioned_file\",\n      \"target\": \"customer-repository/main:greet.py\",\n      \"delivered_file_ref\": \"customer-repository/greet.py\",\n      \"repository_bundle_ref\": \"target-history.bundle\",\n      \"revision\": \"f54c20151b793a463521f9b8649be15d516e58f6\",\n      \"sha256\": \"bde10e94bf0aaffbf9f6339c1b903d7bc78cafdd86f3c07b4a3137810ffdad27\",\n      \"identity_matches\": true,\n      \"accessible\": true\n    }\n  ],\n  \"goal_observed_met\": true,\n  \"notice\": \"Delivered for inspection. This is not a claim of human acknowledgement.\"\n}\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

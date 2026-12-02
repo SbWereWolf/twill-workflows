@@ -1,0 +1,55 @@
+{
+  "record_status": "template",
+  "address": {
+    "task_id": null,
+    "activity_id": null,
+    "phase": null,
+    "operation": null,
+    "role": null
+  },
+  "review_kind": null,
+  "contract_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "submission_ref": {
+    "id": null,
+    "revision": null,
+    "uri": null,
+    "sha256": null
+  },
+  "result_revision": null,
+  "criterion_decisions": [
+    {
+      "criterion_id": null,
+      "required_methods": [],
+      "outcome": null,
+      "evidence_refs": [],
+      "grounds": null,
+      "reviewer_assignment_ref": {
+        "id": null,
+        "revision": null,
+        "uri": null,
+        "sha256": null
+      }
+    }
+  ],
+  "finding_refs": [],
+  "deferred_proposal_refs": [],
+  "correction_review": {
+    "pass_id": null,
+    "previous_outstanding": [],
+    "next_outstanding": [],
+    "closure_decisions": [],
+    "previously_closed_evidence_refs": [],
+    "previously_closed_supported": null
+  },
+  "proposed_command": null,
+  "limitations": [],
+  "registration_receipt_ref": null,
+  "language_version": "2.0.0",
+  "language_manifest_ref": "language/LANGUAGE-MANIFEST.json",
+  "language_reference_base": "package_root, distinct from Task work_root"
+}

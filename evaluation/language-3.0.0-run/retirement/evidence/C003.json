@@ -1,0 +1,18 @@
+{
+  "id": "C003",
+  "started_at": "2026-11-15T03:24:42.369547+00:00",
+  "duration_seconds": 0.002731524999944668,
+  "argv": [
+    "grep",
+    "^enabled R ",
+    "/mnt/data/_twill_language_audit/scenarios-3.0.0/retirement/schedule.conf"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "enabled R /R\n",
+  "stderr": "",
+  "allowed_exit_codes": [
+    0
+  ],
+  "source": "real subprocess in local sandbox"
+}

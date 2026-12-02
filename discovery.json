@@ -1,0 +1,39 @@
+{
+  "schema": "twill-goal-discovery-2",
+  "frontmatter_control": "disable-model-invocation",
+  "auto_load_value": false,
+  "all_skill_roots": [
+    "discoverable-goals",
+    "internal/skills"
+  ],
+  "scan_roots": [
+    "discoverable-goals",
+    "internal/skills"
+  ],
+  "public_goal_names": [
+    "twill-code-development",
+    "twill-develop-tests",
+    "twill-verify-result",
+    "twill-review-result",
+    "twill-design-solution",
+    "twill-research",
+    "twill-profile-software",
+    "twill-diagnose-environment",
+    "twill-change-environment",
+    "twill-write-documentation",
+    "twill-specify-task",
+    "twill-specify-sprint",
+    "twill-integrate-results",
+    "twill-understand-software",
+    "twill-evaluate-technology",
+    "twill-deploy-release",
+    "twill-maintain-software",
+    "twill-restore-service",
+    "twill-migrate-data",
+    "twill-retire-software",
+    "twill-any-work",
+    "twill-publish-version"
+  ],
+  "internal_count": 23,
+  "notes": "Metadata filtering is required, not a layer tag or directory alone. The documented Claude Code parameter is host-specific. Other hosts must explicitly map its semantics; unsupported settings cannot be claimed effective. Explicit dependencies are read as authorized files."
+}

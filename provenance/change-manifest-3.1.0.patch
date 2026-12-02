@@ -1,0 +1,2063 @@
+--- 3.0.0/INSTALL.ru.md
++++ 3.1.0/INSTALL.ru.md
+@@ -1,6 +1,6 @@
+-# Установка Twill Workflows 3.0.0
++# Установка Twill Workflows 3.1.0
+ 
+-Распаковать весь каталог. Нельзя устанавливать только SKILL.md: относительные ссылки включают канонический язык и внутренние методы.
++Распаковать весь каталог. Нельзя устанавливать только SKILL.md: относительные ссылки включают канонический язык, внутренние методы и пакет `tooling/` с каталогом анализаторов. `internal/skills/twill-refactoring/` версии 1.3.0 является частью этой же библиотеки.
+ 
+ Обновление несовместимое: сначала отключить прежний комплект из активного обнаружения, затем подключить новый целиком. Не копировать поверх старой директории. Установщик не превращает прежние входы в совместимые псевдонимы и не перезаписывает неизвестные чужие файлы.
+ 
+@@ -8,6 +8,7 @@
+ 
+ ```bash
+ python3 tools/language_audit.py
++python3 tools/validate_tooling.py
+ python3 tools/package_check.py
+ python3 tools/discover.py
+ python3 tools/install_entries.py --help
+@@ -16,3 +17,7 @@
+ Использовать документированный интерфейс установщика, сначала просмотр. Целевые назначения, Task root, роли и средства уведомления определяются фактической задачей. Никакого отдельного Twill-сервера эта установка не требует.
+ 
+ Манифест языка: [language/LANGUAGE-MANIFEST.json](language/LANGUAGE-MANIFEST.json). Старые пути не принимаются. Несовпадение редакции/хеша — ошибка, а не основание искать прежний источник.
++
++## Инструменты рефакторинга
++
++Техническая документация: [реестр инструментов](tooling/README.en.md), [русская таблица](tooling/TOOLCHAIN.ru.md), [интерпретация метрик и решения](tooling/INTERPRETATION.en.md). Сам пакет Twill не устанавливает бинарные анализаторы, не передаёт лицензии и не подменяет настройки Harness. Пример профилей `tooling/profiles.example.json` содержит заведомо незаполненные operator-pins.
+--- 3.0.0/MIGRATION-3.1.0.ru.md
++++ 3.1.0/MIGRATION-3.1.0.ru.md
+@@ -0,0 +1,26 @@
++# Изменения Twill Workflows 3.0.0 → 3.1.0
++
++## Исправленная поставка
++
++В 3.0.0 `internal/skills/twill-refactoring/SKILL.md` **присутствовал** (версия 1.2.0), но разрешал обходиться без конкретного инструмента. Экспериментальная редакция 1.3.0-trial из испытания калькулятора была отдельным overlay и не входила в нормативный архив. Теперь она включена как `twill-refactoring` **1.3.0** внутри полной библиотеки **3.1.0**.
++
++В комплекте по-прежнему 20 публичных и 23 внутренних навыка. `twill-refactoring` остаётся внутренним `disable-model-invocation: true`, вызываемым через `twill-code-development`/`twill-activity`; не создаётся отдельная публичная цель, роль или новое окно ревью.
++
++## Что изменилось
++
++- A06 требует получить операторский перечень инструментов и использовать полный применимый пакет первичных отчётов; нет бесшумного сокращения набора по решению Executor.
++- Для каждого обязательного инструмента сохраняются версия, конфигурация, ревизии, scope, покрытие, сырые отчёты и ошибки. Недоступная метрика `undetermined`, не ноль и не разрешение на ручную замену.
++- Ручной анализ остаётся предметным: причины изменения бизнес-правила, ответственности, интерфейсы, стоимость абстракций и фактическое поведение. Он не обязан повторять машинный подсчёт.
++- `tooling/analyzers.json` содержит 11 инструментов / 30 семейств измерений и находок; `tooling/profiles.example.json` показывает применимость по языкам без фиктивных конфигураций.
++- Механические проверки исходов DC29 не разрешают `actionable_opportunity`, `improvement_verified` или `no_justified_opportunity` без явного полного приписанного набора обязательных инструментальных Evidence. Проверка подлинности первичных файлов — отдельная операция Harness (`tools/validate_tooling.py --receipt ...`).
++- Обновлены непосредственные SHA-256 зависимости A06 в `subject.json`, workflow и привязки к языку. Канонический смысл G/R/C/E не изменён; язык остаётся 2.0.0, а manifest отражает контейнер Workflows 3.1.0.
++
++## Подключение
++
++Предыдущий архив 3.0.0 не править. Распаковать новый 3.1.0 целиком в новую папку и подключить публичные входы из `discoverable-goals/`. Внутренние ссылки указывают на новые файлы. Старая `skill-overlay` из калькулятора не требуется. Не копировать только SKILL.md — его машинные зависимости и реестр инструментов находятся рядом.
++
++Машинные манифесты языка/навыка привязаны к этой редакции; незамороженные задачи должны иметь явную операторскую конфигурацию инструментария. **Существующие замороженные Task/Contract не мигрируют автоматически.** Недоступность обязательного внешнего анализатора остаётся реальным блокирующим пробелом Evidence, а не дефектом упаковки.
++
++## Границы подтверждения
++
++Проверены структура и совместимость 43 навыков, исходные таблицы решений, формальная запись инструментов и набор лабораторных отрицательных случаев. **Реальные SonarQube/CodeScene и остальные внешние анализаторы не запускаются из этой ZIP-поставки.** Без подключённых сервисов, операторских конфигураций и фактических отчётов нельзя утверждать, что инструментальный A06 был выполнен на ERP или калькуляторе и улучшил показатели. Снижение токенов без первичной телеметрии также не доказано.
+--- 3.0.0/README.ru.md
++++ 3.1.0/README.ru.md
+@@ -1,4 +1,4 @@
+-# Twill Workflows 3.0.0 / Twill Language 2.0.0
++# Twill Workflows 3.1.0 / Twill Language 2.0.0
+ 
+ Полная поставка 43 навыков с единым нормативным языком. Это несовместимая замена предыдущей редакции: старых адресов, переадресаций, копий таблиц решений и автоматического чтения старых форматов нет.
+ 
+@@ -12,6 +12,12 @@
+ 
+ 55 понятий G01–G55 с русскими соответствиями, концептуальная модель, 29 инвариантов, 26 команд и 27 событий, полномочия, состояния/переходы, семантика записей, политики независимой проверки фактов, композиции, закрытых решений и обязательной доставки. Каталог деятельностей в языке не фиксирован. 37 классов решений переиспользованы без изменения их исходов и действий.
+ 
++## Анализаторы и рефакторинг
++
++`internal/skills/twill-refactoring/SKILL.md` теперь **входит в саму библиотеку** в версии 1.3.0. Это внутренний предметный навык A06, не отдельная надстройка. [Каталог инструментов](tooling/README.en.md), [метрики](tooling/analyzers.json), [профили применения](tooling/profiles.example.json) и [таблица интерпретации](tooling/INTERPRETATION.en.md) и [контракт отчётов](tooling/OPERATOR-RECEIPT.en.md) поставляются вместе с 43 навыками. Применимый пакет анализаторов выбирает и запускает Harness по утверждённой конфигурации; AI не может подменять отсутствующие измерения ручным подсчётом. Отчёт с отсутствующей обязательной метрикой не становится подтверждением улучшения.
++
++**Это нормативная поставка навыков и инструкций, не установка SonarQube/CodeScene или работающие пять hooks ERP/Poise.** Внешние бинарные файлы не включены.
++
+ ## Проверки
+ 
+ Из корня распакованной поставки:
+@@ -23,10 +29,11 @@
+ python3 tools/check_decision_cases.py
+ python3 tools/evaluate_cases.py
+ python3 -m unittest discover -s verification -p 'test_*.py' -v
++python3 tools/validate_tooling.py --root .
+ python3 tools/verify_hashes.py .
+ ```
+ 
+-Все команды используют текущие пути. Старые определения/скрипты не перенаправляются на новые. [Порядок замены](MIGRATION.ru.md), [установка](INSTALL.ru.md), [аудит языка и 43 навыков](LANGUAGE-INTEGRATION.ru.md), [отчёт](verification/REPORT.ru.md).
++Все команды используют текущие пути. В `tools/validate_tooling.py` проверяется включение `twill-refactoring`, полный реестр инструментов и соответствие профилей языкам. Старые определения/скрипты не перенаправляются на новые. [Порядок замены](MIGRATION.ru.md), [установка](INSTALL.ru.md), [аудит языка и 43 навыков](LANGUAGE-INTEGRATION.ru.md), [отчёт](verification/REPORT.ru.md).
+ 
+ ## Граница результата
+ 
+--- 3.0.0/discoverable-goals/twill-change-environment/language-binding.json
++++ 3.1.0/discoverable-goals/twill-change-environment/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-change-environment",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-code-development/bindings/A06.json
++++ 3.1.0/discoverable-goals/twill-code-development/bindings/A06.json
+@@ -6,7 +6,7 @@
+   "activity_goal": "Establish source-grounded structural improvement or evidenced unchanged/restored GREEN",
+   "base_subject": {
+     "ref": "../../../internal/skills/twill-refactoring/subject.json",
+-    "sha256": "66c1b3ebc796929bb503ab96ee7e8584e6be146713f0cdc9f36bfcb4376b46cb"
++    "sha256": "9d6b092b5eba2a907a43fc771f979c948000a9a660f1602ca4d991bff976cdbb"
+   },
+   "execution_scope": {
+     "steps": [
+--- 3.0.0/discoverable-goals/twill-code-development/language-binding.json
++++ 3.1.0/discoverable-goals/twill-code-development/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-code-development",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+@@ -14,7 +14,7 @@
+     },
+     {
+       "ref": "workflow.json",
+-      "sha256": "38aa7cc0e611e6dfa00b41bebf6bd01272cec92af108de33b40bb341176984f4"
++      "sha256": "698701138a76cdde4b630021cae56a7cc864b41f01dc1f05c14168130cbca334"
+     }
+   ],
+   "source_role": "Consumer of canonical meanings, not a redefinition authority",
+--- 3.0.0/discoverable-goals/twill-code-development/workflow.json
++++ 3.1.0/discoverable-goals/twill-code-development/workflow.json
+@@ -113,7 +113,7 @@
+       "segment": "complete",
+       "accepted_input_reuse_permitted": true,
+       "subject_ref": "../../internal/skills/twill-refactoring/SKILL.md",
+-      "subject_sha256": "6f29206825515652b5c3f4aae289d54f7736914a3df643ff273399c383fef5b2",
++      "subject_sha256": "70f5e116915258e21f17353f20a330d999b6289985c657b7aa98d27c90a3c834",
+       "activity_template_ref": "bindings/A06.json"
+     },
+     {
+--- 3.0.0/discoverable-goals/twill-deploy-release/language-binding.json
++++ 3.1.0/discoverable-goals/twill-deploy-release/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-deploy-release",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-design-solution/language-binding.json
++++ 3.1.0/discoverable-goals/twill-design-solution/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-design-solution",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-develop-tests/language-binding.json
++++ 3.1.0/discoverable-goals/twill-develop-tests/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-develop-tests",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-diagnose-environment/language-binding.json
++++ 3.1.0/discoverable-goals/twill-diagnose-environment/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-diagnose-environment",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-evaluate-technology/language-binding.json
++++ 3.1.0/discoverable-goals/twill-evaluate-technology/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-evaluate-technology",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-integrate-results/language-binding.json
++++ 3.1.0/discoverable-goals/twill-integrate-results/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-integrate-results",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-maintain-software/language-binding.json
++++ 3.1.0/discoverable-goals/twill-maintain-software/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-maintain-software",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-migrate-data/language-binding.json
++++ 3.1.0/discoverable-goals/twill-migrate-data/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-migrate-data",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-profile-software/language-binding.json
++++ 3.1.0/discoverable-goals/twill-profile-software/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-profile-software",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-research/language-binding.json
++++ 3.1.0/discoverable-goals/twill-research/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-research",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-restore-service/language-binding.json
++++ 3.1.0/discoverable-goals/twill-restore-service/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-restore-service",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-retire-software/language-binding.json
++++ 3.1.0/discoverable-goals/twill-retire-software/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-retire-software",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-review-result/language-binding.json
++++ 3.1.0/discoverable-goals/twill-review-result/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-review-result",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-specify-sprint/language-binding.json
++++ 3.1.0/discoverable-goals/twill-specify-sprint/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-specify-sprint",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-specify-task/language-binding.json
++++ 3.1.0/discoverable-goals/twill-specify-task/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-specify-task",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-understand-software/language-binding.json
++++ 3.1.0/discoverable-goals/twill-understand-software/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-understand-software",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-verify-result/language-binding.json
++++ 3.1.0/discoverable-goals/twill-verify-result/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-verify-result",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/discoverable-goals/twill-write-documentation/language-binding.json
++++ 3.1.0/discoverable-goals/twill-write-documentation/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-write-documentation",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-activity/language-binding.json
++++ 3.1.0/internal/skills/twill-activity/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-activity",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-adoption/language-binding.json
++++ 3.1.0/internal/skills/twill-adoption/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-adoption",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-as-is/language-binding.json
++++ 3.1.0/internal/skills/twill-as-is/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-as-is",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-codebase-familiarization/language-binding.json
++++ 3.1.0/internal/skills/twill-codebase-familiarization/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-codebase-familiarization",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-data-migration/language-binding.json
++++ 3.1.0/internal/skills/twill-data-migration/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-data-migration",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-documentation/language-binding.json
++++ 3.1.0/internal/skills/twill-documentation/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-documentation",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-environment-change/language-binding.json
++++ 3.1.0/internal/skills/twill-environment-change/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-environment-change",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-evidence-analysis/language-binding.json
++++ 3.1.0/internal/skills/twill-evidence-analysis/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-evidence-analysis",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-external-assessment/language-binding.json
++++ 3.1.0/internal/skills/twill-external-assessment/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-external-assessment",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-failure-diagnostics/language-binding.json
++++ 3.1.0/internal/skills/twill-failure-diagnostics/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-failure-diagnostics",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-green-implementation/language-binding.json
++++ 3.1.0/internal/skills/twill-green-implementation/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-green-implementation",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-integration/language-binding.json
++++ 3.1.0/internal/skills/twill-integration/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-integration",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-profiling/language-binding.json
++++ 3.1.0/internal/skills/twill-profiling/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-profiling",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-publication/language-binding.json
++++ 3.1.0/internal/skills/twill-publication/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-publication",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-red-tests/language-binding.json
++++ 3.1.0/internal/skills/twill-red-tests/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-red-tests",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-refactoring/SKILL.md
++++ 3.1.0/internal/skills/twill-refactoring/SKILL.md
+@@ -1,12 +1,12 @@
+ ---
+ name: twill-refactoring
+ description: "Inspect the changed GREEN code and relevant dependencies for justified structural improvement; perform one coherent behavior-preserving transformation or substantiate an unchanged result. Use only for an assigned refactoring Activity under twill-activity."
+-compatibility: "Requires the bundled twill-activity 2.0.0, assigned Role, identified GREEN source and preservation inputs. No particular analyzer or external Twill service is required."
++compatibility: "Requires the bundled twill-activity 2.0.0, assigned Role, identified GREEN source and preservation inputs. Operator-configured automated evidence is mandatory when an applicable configured analyzer is available. Missing required evidence blocks structural acceptance; source inspection remains necessary for semantic consequences."
+ metadata:
+   twill-language: "2.0.0"
+   twill-language-binding: "language-binding.json"
+   twill-language-manifest: "../../../language/LANGUAGE-MANIFEST.json"
+-  version: "1.2.0"
++  version: "1.3.0"
+   layer: "subject"
+   source-template: "A06"
+ disable-model-invocation: true
+@@ -18,7 +18,7 @@
+ 
+ Obtain a better supported structure, not merely an unchanged pass. **Assessment is mandatory; editing is conditional on a supported opportunity.** Green tests establish a behavior baseline, not good structure. Shared parsing alone does not establish that coupling, responsibilities and change locality are sound.
+ 
+-This subject method supplies Result and Method. [twill-activity](../twill-activity/SKILL.md) applies the canonical two-Phase WorkProtocol, Admission, Inspection, Findings, Remediation, Acceptance and Handoff. Read [subject binding](../../references/subject-binding.en.md), [contract](references/contract.en.md) and [structural method](references/assessment.en.md). [DC29](../../../language/decisions/INDEX.en.md#dc29) closes the material decisions. Neither an Executor assessment nor a successful validator substitutes for Reviewer Acceptance.
++This subject method supplies Result and Method. [twill-activity](../twill-activity/SKILL.md) applies the canonical two-Phase WorkProtocol, Admission, Inspection, Findings, Remediation, Acceptance and Handoff. Read [subject binding](../../references/subject-binding.en.md), [contract](references/contract.en.md), [structural method](references/assessment.en.md) and [tool-driven evidence method](references/tool-driven-evidence.en.md). Read the [operator-owned analyzer catalogue](../../../tooling/README.en.md) and [metric-to-decision rules](../../../tooling/INTERPRETATION.en.md). [DC29](../../../language/decisions/INDEX.en.md#dc29) closes the material decisions. Neither an Executor assessment nor a successful validator substitutes for Reviewer Acceptance.
+ 
+ ## Scope, plan and attempt
+ 
+@@ -45,17 +45,17 @@
+ 
+ **Entry:** Assigned Preparation Work, or Execution Admission with reusable assessment.
+ 
+-**Inputs:** GREEN revision, Task delta, requirements, design, original checks, immediate callers/dependencies.
++**Inputs:** GREEN revision, Task delta, requirements, design, original checks, immediate callers/dependencies, and the Harness-selected batch analyzer Evidence and pinned operator profile.
+ 
+-**Action:** Resolve those sources. Map responsibilities, data flow and dependency direction. Evaluate all nine dimensions in the structural method. Cite exact locations and an observable consequence for each concern; document reasoned inapplicability. Reuse a current recorded assessment; only update affected observations. Do not change the product during this assessment.
++**Action:** Require the Harness-controlled analyzer Evidence package selected by the operator profile; check revision, scope and coverage before reading code. If required provider evidence is unavailable, record its exact gap as `undetermined` rather than substituting a manual numeric estimate. Then resolve cited sources only for material semantic questions. Map responsibilities, data flow and dependency direction. Evaluate all nine dimensions in the structural method. Cite exact locations and an observable consequence for each concern; document reasoned inapplicability. Reuse a current recorded assessment; only update affected observations. Do not change the product during this assessment.
+ 
+-**Output:** Bounded structural assessment, candidate list and explicit Evidence gaps.
++**Output:** Bounded structural assessment, operator-pinned tool-run receipt (including failed/absent tools), candidate list and explicit Evidence gaps. The nine dimensions remain obligatory even when numerical results are complete.
+ 
+ **Verification:** A06-V1 checks applicability, source support and consequences, not only populated fields.
+ 
+ **Step completion:** Each dimension is supported or explicitly undetermined. A materially undetermined assessment is incomplete for choosing no opportunity.
+ 
+-**Continuation:** Resolve permitted missing observations; if essential observations remain unavailable, return grounded unmet conditions through Twill. Otherwise W2. No direct W1-to-skip shortcut.
++**Continuation:** Resolve permitted missing observations; if an applicable required analyzer or coverage proof remains unavailable, keep the corresponding evidence `undetermined` and the dependent decision unconfirmed through existing Twill authority. Run independent available tools; no automatic manual substitute. Otherwise W2. No direct W1-to-skip shortcut.
+ 
+ **Serves:** A06-R1, A06-M3.
+ 
+@@ -64,13 +64,13 @@
+ 
+ **Entry:** W1 supported; preservation capability identified.
+ 
+-**Inputs:** Assessment, concrete candidates, Scope, tests, baseline and allowed tools.
++**Inputs:** Assessment, concrete candidates, Scope, tests, baseline and the operator-pinned analyzer/metric report (with availability and coverage).
+ 
+ **Action:** Evaluate maintenance benefit, coupling/change locality, preservation feasibility and risks. Reject cosmetic fragmentation/speculative frameworks. Select one coherent, actionable objective if present; record dispositions of other candidates without trying them. State before/after structural acceptance and failure criteria and the baseline to restore. If none is justified, substantiate why each relevant candidate is unnecessary, outside the admitted boundary, or counterproductive. Missing knowledge/safety evidence is not evidence that no opportunity exists. Submit the immediate plan for the existing Preparation review; do not self-admit execution.
+ 
+ **Output:** One proposed hypothesis with fixed criterion and preservation plan, or evidence-backed unchanged grounds; SMARFit.
+ 
+-**Verification:** A06-V1/A06-V2; Reviewer examines actual source, challenges unsupported skip, and checks benefit is not merely more files/interfaces. For numeric claims use the declared 3% protocol.
++**Verification:** A06-V1/A06-V2; Reviewer independently checks provider-native Evidence, applicability, analyzer failure and any machine recommendations before examining semantic sources. Reviewer challenges unsupported skip and checks benefit is not merely more files/interfaces. For numeric claims use the declared 3% protocol.
+ 
+ **Step completion:** The applicable Preparation decision exists and execution gates are satisfied before any transformation.
+ 
+@@ -102,11 +102,11 @@
+ 
+ **Entry:** One candidate produced.
+ 
+-**Inputs:** Candidate/baseline, unchanged expectation revisions, predeclared criterion, comparable source boundaries.
++**Inputs:** Candidate/baseline, unchanged expectation revisions, predeclared criterion, comparable source boundaries, Harness-collected before/after analyzer reports for the same required operator profile.
+ 
+-**Action:** Run the agreed preservation checks and inspect affected interfaces/effects. Compare concrete responsibilities, dependency edges, change sites, control flow or duplicated rules against the SAME baseline criterion. Inspect whole affected boundary so extracted helpers cannot hide complexity/coupling elsewhere. Document trade-offs. Benefit and preservation are separate decisions. Do not claim quantitative gain from a qualitative change.
++**Action:** Require the actual post-change Harness batch; check mandatory analyzer coverage, versions, rules/configuration, source identity and raw evidence before interpreting numeric changes. Keep failed/unavailable requirements explicit as `undetermined`, while retaining results from successful independent tools. Run the agreed preservation checks and inspect affected interfaces/effects. Compare concrete responsibilities, dependency edges, change sites, control flow or duplicated rules against the SAME baseline criterion. Inspect whole affected boundary so extracted helpers cannot hide complexity/coupling elsewhere. Document trade-offs. Benefit and preservation are separate decisions. Do not claim quantitative gain from a qualitative change.
+ 
+-**Output:** Before/after structural comparison and actual preservation observations with limits.
++**Output:** Before/after comparable provider metrics, detected violations, missing measurement inventory, semantic structural comparison and actual preservation observations with limits.
+ 
+ **Verification:** A06-V2/A06-V3. A green test set alone is not benefit; an improved structural metric alone is not preserved behavior. Additional indirection without concrete gain is failure of the benefit claim.
+ 
+@@ -140,9 +140,9 @@
+ 
+ **Entry:** W5 source established.
+ 
+-**Inputs:** Assessment, candidate dispositions, hypothesis/history if attempted, comparison and preservation/restore Evidence.
++**Inputs:** Assessment, candidate dispositions, hypothesis/history if attempted, operator-run tool receipt and primary reports, comparison and preservation/restore Evidence.
+ 
+-**Action:** Assemble A06-O1 with the applicable DC29 outcome, actual action and recorded grounds. Include exact question text with answers. The Reviewer independently inspects source and negative grounds as well as success claims. Do not sign on its behalf. Reuse prior assessment/evidence where applicable; no additional full review or new FindingsWindow.
++**Action:** Assemble A06-O1 with the applicable DC29 outcome, exact operator profile, raw analyzer statuses and comparable measurements (or named gaps), actual action and recorded grounds. Include exact question text with answers. The Reviewer independently inspects source and negative grounds as well as success claims. Do not sign on its behalf. Reuse prior assessment/evidence where applicable; no additional full review or new FindingsWindow.
+ 
+ **Output:** Versioned effective source and complete reviewable subject Result.
+ 
+@@ -152,7 +152,7 @@
+ 
+ **Continuation:** Return to twill-activity for the assigned operation and Handoff. The Task Goal chooses subsequent work and mandatory delivery.
+ 
+-**Serves:** A06-R1, A06-R2, A06-R3, A06-R4.
++**Serves:** A06-R1, A06-R2, A06-R3, A06-R4, A06-M4.
+ 
+ ## Use the evidence, not a shortcut
+ 
+--- 3.0.0/internal/skills/twill-refactoring/language-binding.json
++++ 3.1.0/internal/skills/twill-refactoring/language-binding.json
+@@ -2,19 +2,19 @@
+   "skill": "twill-refactoring",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+-      "sha256": "6f29206825515652b5c3f4aae289d54f7736914a3df643ff273399c383fef5b2"
++      "sha256": "70f5e116915258e21f17353f20a330d999b6289985c657b7aa98d27c90a3c834"
+     },
+     {
+       "ref": "subject.json",
+-      "sha256": "66c1b3ebc796929bb503ab96ee7e8584e6be146713f0cdc9f36bfcb4376b46cb"
++      "sha256": "9d6b092b5eba2a907a43fc771f979c948000a9a660f1602ca4d991bff976cdbb"
+     },
+     {
+       "ref": "references/contract.en.md",
+-      "sha256": "64282644bac56c88f7472cbbfadc377638b50f869358f8c92f13c5026f85fab7"
++      "sha256": "af7d1f884b859c9535a3b9fbd834d9e5a25e1d40ba36d0cea0694c2af4db714b"
+     }
+   ],
+   "source_role": "Consumer of canonical meanings, not a redefinition authority",
+--- 3.0.0/internal/skills/twill-refactoring/references/assessment.en.md
++++ 3.1.0/internal/skills/twill-refactoring/references/assessment.en.md
+@@ -46,12 +46,19 @@
+ 
+ The no-code rule for verification of initial factual premises is unchanged. Initial structure inspection uses existing commands/read access; a new analysis tool is not required to admit a Task. Analysis programs shipped in this evaluation are offline demonstrations, not a mandatory dependency of the skill.
+ 
+-## 6. Comparison, metrics and review
++## 6. Mandatory automated evidence and focused semantic review
+ 
+-Use available language-appropriate tools or a source-grounded manual analysis. Do not require Radon, dependency-cruiser or Deptrac. When tools are used, report command/version, scope and metric definition; avoid universal maintainability thresholds. Qualitative evidence can be an actual dependency removal, independently testable computation, a localized rule or fewer semantic change sites.
++The operator/harness profile **selects the applicable analyzers and mandatory measurements** for the current source/language/checkpoint. Executor and Reviewer must not choose a subset, weaken thresholds, switch a tool off, or silently substitute their own source review. The harness runs configured analyzers together and delivers normalized before/after measurements **plus resolvable primary reports**, exact scope, provider versions, rule/config digests and coverage. Reuse evidence only if current revisions and rules are comparable.
+ 
+-Compare the entire changed boundary, including newly extracted code and necessary callers. Lower per-function complexity produced by moving the same tangle elsewhere is not adequate evidence. More classes, files or interfaces is neither success nor failure by itself. Report added concepts and trade-offs.
++- **Available configured analyzers:** run them and consume their results. AI does not spend tokens searching/counting problems already covered by a machine observation. Deterministic checks identify confirmed forbidden imports, missing coverage, wrong revision and directly failed preserved obligations.
++- **Unavailable or failed analyzer:** record source, failure and exact mandatory metric gap as `undetermined`. Run other analyzers independently. Manual source examination can supplement the missing result but cannot fabricate Code Health, LCOM, clone density, complexity, provider execution or complete coverage.
++- **Applicable semantic ambiguity:** after the machine output, inspect the **cited source locations** to judge ownership of domain rules, necessary abstraction, coupling consequences, testability and behavior preservation. A favorable score alone is not structural improvement.
++- **Reviewer independence:** reopen raw provider reports, code and operator profiles. Verify that the proposed action uses the original Twill decision classes; a tool warning is not automatically a mandatory Finding.
+ 
+-Quantitative time/resource claims alone require the existing protocol and relative uncertainty no greater than 3%, with a predefined difference rule. Qualitative structural gain does NOT require timing measurements, confidence intervals or performance improvement.
++Refer to [tool-driven evidence rules](tool-driven-evidence.en.md), whose compact decision report must contain measured facts, mechanical conclusions, semantic questions and action references. A passing quality gate never substitutes for the nine-dimension source-grounded assessment. No tool selection belongs to AI.
+ 
+-Reviewer reopens the cited baseline/candidate and checks the evidence and consequences, including the reasoned absence of a worthwhile candidate. An empty checklist or unchallenged Executor conclusion is not independent assessment. This is the existing Inspection, not another review round. A different preferred architecture without a supported problem stays DeferredProposal.
++Compare the entire changed boundary, including extracted functions/classes, introduced files and callers needed to assess the structure. A smaller wrapper's complexity with increased total complexity is not an improvement claim. Never average Code Health, LCOM, percentages or incompatible provider metrics. Existing debt is distinct from new violations. Lower duplication can increase coupling and mix unrelated domain rules.
++
++A qualitative structural gain is possible without performance speedup, but **a configured mandatory analyzer's missing measurement remains an unresolved required Evidence gap**. Record it through the existing DC10/DC29/DoD authority instead of declaring `improvement_verified` or `no_justified_opportunity` on a silently smaller evidence set. Only the authorized Task mechanism may change a requirement or grant an explicit exception.
++
++Quantitative time/resource claims alone require the established measurement protocol and relative uncertainty no greater than 3%, with a predeclared difference rule. Token-efficiency claims require actual model usage events for Executor, Reviewer and coordinator, not estimates from answer length. Qualitative evidence cannot be relabeled a verified token reduction.
+--- 3.0.0/internal/skills/twill-refactoring/references/contract.en.md
++++ 3.1.0/internal/skills/twill-refactoring/references/contract.en.md
+@@ -8,7 +8,7 @@
+ |---|---|---|---|
+ | Accepted GREEN implementation | the identified GREEN implementation | Preparation | Source, behavior and original checks. |
+ | Requirements, design and task checks | the accepted RequirementsBaseline, the accepted SolutionDesign, the accepted RED verification bundle | Preparation | What behavior and boundaries must not change. |
+-| Comparison facilities for the chosen claim | Task environment | Execution | Only facilities appropriate to the admitted qualitative/quantitative claim. |
++| Operator-selected batch analyzer Evidence | Harness and pinned Task operator configuration | Preparation and Execution | Mandatory applicable tools, raw reports, revision/coverage/config provenance, before/after measurements, and explicit missing measurements. |
+ 
+ An incoming reference denotes a specific accepted revision where required. Stated assumptions are not observations. The calling composition identifies producers; external readiness is checked independently of earlier Acceptance.
+ 
+@@ -20,7 +20,7 @@
+ 
+ A current bounded assessment of all nine applicable structural dimensions supports the selected improvement or the absence of a justified opportunity. Actionable in-scope defects must be addressed by one selected transformation; unknowns must not be disguised as no opportunity.
+ 
+-**Observable output:** Structural assessment with code references, candidate dispositions, and one hypothesis or Reviewer-assessed negative grounds.
++**Observable output:** Structural assessment with operator-controlled analyzer Evidence and resolvable raw reports, code references, candidate dispositions, and one hypothesis or Reviewer-assessed negative grounds. Missing mandatory measurements cannot become a no-opportunity conclusion.
+ 
+ <a id="A06-R2"></a>
+ 
+@@ -66,6 +66,14 @@
+ 
+ Qualitative claims require source-grounded improvement in an admitted structural dimension: cohesion, responsibility boundaries, coupling, complexity, duplication, change locality, encapsulation, effect separation, testability or abstraction cost. Use the nine-dimension method; compare the whole affected boundary and trade-offs. No runtime metric is required for a qualitative claim. Preserve behavior; do not change hypothesis or criterion after observing the candidate.
+ 
++<a id="A06-M4"></a>
++
++### A06-M4
++
++Consume the Harness-selected batch analyzer Evidence first. Require actual execution or an explicitly recorded unresolved failure for every applicable required provider. Confirm scope, source revisions, analyzer versions/configuration and raw report availability. A deterministic interpreter may recommend an existing Twill action when its preconditions are proven; it may not issue semantic Acceptance, assume missing scores are zero or fabricate a Reviewer. For source-grounded semantic decisions inspect only relevant locations and consequences. Actual token/cost reduction claims require first-party usage records.
++
++The [analyzer catalogue](../../../../tooling/README.en.md) and [metric interpretation](../../../../tooling/INTERPRETATION.en.md) are supplementary operational references, not new lifecycle states. A declared manual inspection does not replace a required provider measurement.
++
+ Method requirements constrain acquisition of a trustworthy Result. They do not authorize a preferred technology, a broader product goal, or extra mandatory work.
+ 
+ ## Subject requirements for Preparation
+@@ -122,11 +130,11 @@
+ 
+ **Obligation:** A06-R1,A06-R2.
+ 
+-**Condition:** The current nine-dimension assessment has concrete evidence and candidate dispositions. One actionable hypothesis or evidence-backed no-opportunity conclusion is independently assessed; no material unknown is passed off as no opportunity. Benefit, failure and scope criteria are defined before product changes.
++**Condition:** The operator-approved analyzer profile is pinned, its required tools/metrics and language applicability are identified, and each required report is either available with source identity, coverage, rules/configuration and evidence refs, or explicitly missing with a blocking dependency. The current nine-dimension assessment has concrete evidence and candidate dispositions. One actionable hypothesis or evidence-backed no-opportunity conclusion is independently assessed; no material unknown is passed off as no opportunity. Benefit, failure and scope criteria are defined before product changes.
+ 
+ **VerificationMethod — semantic:** Review hypothesis and alternative baseline branch.
+ 
+-**Expected Evidence:** Structural assessment, source/Evidence references, candidate dispositions, proposed plan, claim type and attributed Reviewer decision.
++**Expected Evidence:** Current analyzer manifest, per-tool execution status and raw evidence refs; structural assessment, source/Evidence references, candidate dispositions, proposed plan, claim type and attributed Reviewer decision. A missing mandatory report is a blocking dependency, not a confirmed evidence result.
+ 
+ **Evaluator:** Reviewer.
+ 
+@@ -186,11 +194,11 @@
+ 
+ **Obligation:** A06-R1.
+ 
+-**Condition:** The selected opportunity or no-opportunity conclusion is supported by the materially complete, current nine-dimension assessment; all actionable candidates are accounted for. Reviewer checks actual source and consequences rather than only filled fields.
++**Condition:** Each applicable required analyzer/metric has a recoverable baseline/candidate observation with the pinned source/configuration and complete coverage. An absent or incomparable mandatory report is `undetermined` unless original Task authority actually changes the obligation; a manual source reading cannot replace it. The selected opportunity or no-opportunity conclusion is supported by the materially complete, current nine-dimension assessment; all actionable candidates are accounted for. Reviewer checks actual source and consequences rather than only filled fields.
+ 
+ **VerificationMethod — semantic:** Inspect the mapped responsibilities, dependencies, source locations, candidate dispositions and benefit/negative grounds against the original Scope.
+ 
+-**Expected Evidence:** V1 opportunity assessment.
++**Expected Evidence:** V1 opportunity assessment with analyzer inventory, comparison classification and raw provider Evidence refs.
+ 
+ **Evaluator:** Reviewer.
+ 
+--- 3.0.0/internal/skills/twill-refactoring/references/tool-driven-evidence.en.md
++++ 3.1.0/internal/skills/twill-refactoring/references/tool-driven-evidence.en.md
+@@ -0,0 +1,36 @@
++# Mandatory tool-driven A06 evidence — supplementary subject method
++
++This is an A06 Method/Verification supplement, **not** a new Twill Phase or Role. The Task Goal and operator configuration own applicability; the existing twill-activity protocol owns Admission, Findings, Inspection, CorrectionReview, Acceptance and Handoff.
++
++## Checkpoint consumption, in order
++
++1. The Harness pins checkpoint, baseline/candidate revisions, modified files, declared contextual callers, applicable languages and per-language analyzer set. Read its manifest before making a claim.
++2. The Harness launches applicable configured analyzers **in a single batch**. Gather actual native output, exit status, analyzer version, configuration digest, file/method coverage, exclusions and errors. Distinguish missing installation, license, unavailable server, failed invocation, empty-but-complete report and no applicable files.
++3. The deterministic evidence interpreter classifies only mechanically provable facts, retaining primary references. For every required unavailable metric use `undetermined`, not zero, not 'no problem', not an automatic tool downgrade.
++4. Present to Executor a **compact** report: recognized constraints, new/old/resolved architecture violations, comparable metrics with ranges and full boundaries, contrary trends, provider gaps, targeted semantic questions, and existing Twill action references.
++5. Executor uses code reading only to judge consequential semantics or to supplement genuinely unavailable tool capabilities. Do not manually repeat batch counts or replace an absent provider with invented scores. State that available *source facts* and unavailable *provider measurements* are different evidence.
++6. Reviewer independently checks actual primary reports and source consequences, conflicts, preservation and original Scope. No green Quality Gate alone licenses `DC29.improvement_verified`.
++
++## Mechanical action boundaries
++
++| Fact | Permitted interpretation | Actor decision remaining |
++|---|---|---|
++| New forbidden dependency, confirmed against original architecture policy | Structural violation `refuted`; cannot be canceled by Code Health improvement | Executor proposes minimal correction within scope; Reviewer applies original violation/Findings window |
++| Required tool unavailable or wrong revision/config/coverage | `undetermined` under DC10 evidence applicability | Authorized owner obtains missing Evidence or records unmet prerequisite; no invented bypass |
++| Existing unchanged forbidden edge | Historical debt, not automatically new | Determine if current Contract requires removal |
++| Favorable complexity/clone/Code Health trend | Measured favorable trend under exact unit/scope | Assess domain ownership and abstraction cost before claiming structural gain |
++| Wrapper metric down, new helper metric up | Whole-boundary comparison required | Determine whether responsibilities actually improved |
++| Behavior test refuted | Original preservation refuted | Correct within authorized window, otherwise follow existing restoration/NonAcceptance |
++| Comprehensive source assessment finds no actionable in-scope issue | Candidate for `DC29.no_justified_opportunity` | Reviewer independently checks negative grounds and required evidence |
++
++The AI never selects an analyzer from tool results, opens another FindingsWindow, self-accepts or starts an independent second refactoring attempt. Tool-specific commands stay in operator-owned profiles and adapters, not in the core SKILL.md.
++
++## Measuring effort
++
++Collect first-party request usage: input/output tokens, cache-token accounting, actual model/tool calls, latency, provider cost, analyst wall time and errors. For controlled A/B trials pin the same baseline, task requirements, models, independent tests and stopping rules. Keep both the per-role and total cost. If any mandatory usage field is unavailable, report token efficiency as **not measured**. Historical trials on different features are not controlled A/B evidence.
++
++## Canonical tool inventory and usage
++
++The repository-wide [analyzer registry](../../../../tooling/analyzers.json) is the single machine-readable catalogue of capabilities, languages, report requirements and failure modes. The human [tool guide](../../../../tooling/README.en.md), [metric interpretation](../../../../tooling/INTERPRETATION.en.md), and [language-specific profiles](../../../../tooling/profiles.example.json) explain what the Harness must collect and which questions AI still decides. These are supplements to Twill Skill instructions, not a replacement Task/Activity process.
++
++A `tool_command` appearing in a reference is an illustrative provider interface; operators pin real executable, config, version and output schema before an execution. AI must not install or silently choose a different tool on the Task route.
+--- 3.0.0/internal/skills/twill-refactoring/subject.json
++++ 3.1.0/internal/skills/twill-refactoring/subject.json
+@@ -55,7 +55,8 @@
+   "method_obligations": [
+     "A06-M1",
+     "A06-M2",
+-    "A06-M3"
++    "A06-M3",
++    "A06-M4"
+   ],
+   "questions": [
+     "A06-Q1",
+@@ -81,22 +82,22 @@
+   "output_id": "A06-O1",
+   "unchanged_branch_permitted": true,
+   "skill": "twill-refactoring",
+-  "version": "1.2.0",
++  "version": "1.3.0",
+   "kind": "ActivityTemplate supplied by a subject Agent Skill; no lifecycle implementation",
+   "requires_skill": "twill-activity@2.0.0",
+   "template_id": "twill-subject/A06",
+   "definition_files": [
+     {
+       "uri": "SKILL.md",
+-      "sha256": "6f29206825515652b5c3f4aae289d54f7736914a3df643ff273399c383fef5b2"
++      "sha256": "70f5e116915258e21f17353f20a330d999b6289985c657b7aa98d27c90a3c834"
+     },
+     {
+       "uri": "references/contract.en.md",
+-      "sha256": "64282644bac56c88f7472cbbfadc377638b50f869358f8c92f13c5026f85fab7"
++      "sha256": "af7d1f884b859c9535a3b9fbd834d9e5a25e1d40ba36d0cea0694c2af4db714b"
+     },
+     {
+       "uri": "references/assessment.en.md",
+-      "sha256": "0887df007c72fecdfcebb2b0b475bb2f3cf67162598abd46984322b4b88ee540"
++      "sha256": "c544e946c9308c956a83031535fed497d599917e974507b03c2685b22340cf01"
+     },
+     {
+       "uri": "references/examples.en.md",
+@@ -105,6 +106,10 @@
+     {
+       "uri": "assets/structural-assessment.template.json",
+       "sha256": "b82d974b523f9bb3f27098744f7d753d228869c6d464657f858d4bc2fe8e3c61"
++    },
++    {
++      "uri": "references/tool-driven-evidence.en.md",
++      "sha256": "371c9710bcf33debfd82bfa136913395a8209a0ed9399b3d9c71bb37ea8710a4"
+     }
+   ],
+   "inherited_gate_ref": "../../references/common-gates.en.md",
+--- 3.0.0/internal/skills/twill-service-restoration/language-binding.json
++++ 3.1.0/internal/skills/twill-service-restoration/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-service-restoration",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-software-retirement/language-binding.json
++++ 3.1.0/internal/skills/twill-software-retirement/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-software-retirement",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-solution-planning/language-binding.json
++++ 3.1.0/internal/skills/twill-solution-planning/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-solution-planning",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-sprint-composition/language-binding.json
++++ 3.1.0/internal/skills/twill-sprint-composition/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-sprint-composition",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-task-contract-authoring/language-binding.json
++++ 3.1.0/internal/skills/twill-task-contract-authoring/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-task-contract-authoring",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-test-package-development/language-binding.json
++++ 3.1.0/internal/skills/twill-test-package-development/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-test-package-development",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/internal/skills/twill-to-be/language-binding.json
++++ 3.1.0/internal/skills/twill-to-be/language-binding.json
+@@ -2,7 +2,7 @@
+   "skill": "twill-to-be",
+   "language_version": "2.0.0",
+   "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+-  "manifest_sha256": "2a8c6e04c392e2586e746b20936c13373180c4490e20eff04d2f77d193d04957",
++  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+   "consumer_files": [
+     {
+       "ref": "SKILL.md",
+--- 3.0.0/language/LANGUAGE-MANIFEST.json
++++ 3.1.0/language/LANGUAGE-MANIFEST.json
+@@ -2,7 +2,7 @@
+   "name": "Twill",
+   "kind": "DDD Ubiquitous Language, English normative / Russian explanatory",
+   "language_version": "2.0.0",
+-  "workflows_version": "3.0.0",
++  "workflows_version": "3.1.0",
+   "backward_compatibility": false,
+   "entrypoint": "README.en.md",
+   "source_definitions": {
+--- 3.0.0/tooling/INTERPRETATION.en.md
++++ 3.1.0/tooling/INTERPRETATION.en.md
+@@ -0,0 +1,33 @@
++# Normalized metrics → bounded structural recommendations → Twill decisions
++
++The selected Harness checkpoint emits primary data first and a compact derived report second. Neither a provider's summary nor a model-generated recommendation is the original Contract or an acceptance decision.
++
++## Required compact record for each material finding
++
++`obligation_ref; checkpoint; baseline_revision; candidate_revision; scope_ref; provider; version; configuration_digest; metric_key; unit; baseline_value; candidate_value; coverage; raw_report_ref+sha256; mechanical_classification; semantic_question; proposed_existing_decision_class; actor_authority; actual_action_ref_or_missing_dependency`
++
++A missing value must be represented explicitly as unavailable, never zero. The record may preserve its native fields. This template is not a fabricated runnable native Sonar/CodeScene schema.
++
++## Decision table — evidence interpretation, NOT automatic Acceptance
++
++| Evidence / contradiction | Machine conclusion (only when supported) | Permitted next step under existing Twill |
++|---|---|---|
++| Current new forbidden import under pinned architecture rule | `refuted` for that original architecture obligation | Executor fixes within authorized Scope; Reviewer records an original-criterion violation/Finding only in permitted window. No Code Health score compensates. |
++| Unchanged historical forbidden import | `existing_debt` observation, not automatic new Task failure | Determine if the original Task requires its repair. Do not silently add new work or silently waive the actual obligation. |
++| Forbidden dependency disappears under complete comparable scans | observed elimination of that relation | Record one applicable property with DC10; still assess other criteria and behavior. |
++| Required provider not run, invalid report or incomplete coverage | `undetermined` | Obtain permitted evidence or return an unresolved prerequisite to authorized role. No no-opportunity, no `improvement_verified`. |
++| New unit simplifies wrapper but increases whole-boundary complexity | `nominal_local_change_not_proved_whole_improvement` | Evaluate source ownership, control flow, coupling and abstraction cost before fixing one hypothesis. |
++| Clones vanish, number of domain-coupled modules grows | incomplete semantic benefit proof | Decide whether former clones implement one genuinely shared domain rule. Lower tokens alone are not an improvement. |
++| Code Health improves, behavior is broken | preserved behavior `refuted` | Candidate cannot be accepted; follow DC29 failure/restoration under original Task authority. |
++| Both architecture/metrics and required behavior pass | mechanical evidence is applicable, but no automatic structural benefit | Executor/Reviewer assess nine dimensions and one admitted hypothesis through DC29; Reviewer owns original DoD/Acceptance. |
++| Reported changes are from different revisions/configurations | `undetermined` | Recompute or obtain actually comparable primary evidence. |
++| High or unchanged score with meaningful unmeasured architectural concern | numerical trend is not a no-opportunity decision | Inspect located concern and explain disposition, not cosmetic skip. |
++| Attempt fails and original GREEN not verified restored | restoration not confirmed | Use existing DC29 failure/restoration authority, no second independent hypothesis. |
++
++## Executor and Reviewer responsibilities
++
++**Executor** reads the machine report (instead of discovering/counting each issue manually), examines only source evidence needed for ambiguity, documents candidate dispositions and one hypothesis, performs authorized transformation and checks real preservation. **Reviewer** independently validates version/scope/config, primary reports, machine conclusions, adverse observations and consequences; no automatic Finding registration or extra review window is created. The existing Twill WorkProtocol, DC29/DoD and permissions remain unchanged.
++
++## Scope of quantification
++
++Provider metrics do not combine across algorithms, languages or history windows. Sums require disjoint units; percent/density requires its denominator and provider methodology; CodeScene file scores are a distribution and any aggregate must be provider-reported with its weights. Historical debt remains separately named. To measure reduced AI effort, actual model usage event records and a comparable control run are required. Token counts inferred from final prose are not evidence.
+--- 3.0.0/tooling/OPERATOR-RECEIPT.en.md
++++ 3.1.0/tooling/OPERATOR-RECEIPT.en.md
+@@ -0,0 +1,33 @@
++# Operator profile identity and A06 Evidence receipt
++
++The machine guard and original Twill decision evaluator are separate. `tools/refactoring_checks.py` requires a complete declared receipt for conclusive DC29 outcomes; it cannot authenticate the person who wrote that declaration. `tools/validate_tooling.py --receipt ...` additionally reads provider evidence files and checks cryptographic digests and the actual operator profile's required list. The Harness must still establish that a real provider process ran for each claimed report and that its native content belongs to the reported revision and configuration.
++
++## Source-owned operator profile (illustrative structure)
++
++```json
++{
++  "schema": "twill-refactoring-operator-profile-v1",
++  "baseline_state_id": "<real baseline identity>",
++  "candidate_state_id": "<real candidate identity>",
++  "boundary_ref": "operator/boundary.json",
++  "required_tools": [
++    {"id": "import-linter", "required": true, "version": "<actual version>", "configuration_sha256": "<actual 64-hex sha256>"}
++  ]
++}
++```
++
++A per-Task receipt uses schema `twill-refactoring-tool-evidence-v1`, stores `operator_profile_ref` and its SHA-256, `required_tool_ids`, `baseline_state_id`, `candidate_state_id`, `boundary_ref`, plus one record for each required analyzer (`actual_version`, `configuration_sha256`, `baseline` and `candidate` data). Each observed side requires `status=observed`, `coverage=complete`, exact matching `source_state_id` and `raw_report_ref={path,sha256}`. `architecture_new_violation=false` is an explicit claimed mechanical observation, not an AI assertion of global design correctness.
++
++For `actionable_opportunity` the baseline is required before code modification. For `improvement_verified`, a comparable candidate side is also required. For `no_justified_opportunity`, source identity must be unchanged, with a complete baseline scan. Failed or unavailable selected tools remain explicit gaps, and do not permit a conclusive branch.
++
++Example of an offline check against genuinely collected Evidence:
++
++```bash
++python3 tools/validate_tooling.py --root /the/pinned/twill-workflows-3.1.0 \
++  --evidence-root /the/pinned/evidence --receipt /the/pinned/evidence/receipt.json \
++  --outcome improvement_verified
++```
++
++The optional receipt's `path` fields are relative to `--evidence-root` (defaults to the receipt's parent), while `--root` identifies the pinned skills package and bundled tooling registry. A real task orchestration integration must supply both accurately; do not pretend this skills-only archive installed that integration or validate a production-specific raw schema automatically. The executable guard's returned `denied_refactoring_tools_undetermined` is a mechanical objection to an unsupported conclusion, not an invented Twill state or action type.
++
++All bundled test examples are synthetic declarations, not independently issued provider reports. The release does **not** include a real SonarQube/CodeScene installation, server tokens or Poise hooks.
+--- 3.0.0/tooling/README.en.md
++++ 3.1.0/tooling/README.en.md
+@@ -0,0 +1,58 @@
++# Tooling for Twill refactoring and architecture boundaries
++
++**Supplement to the internal `twill-refactoring` Skill.** This is a reference inventory, not another normative Twill language, ActivityType, Phase, workflow, or a list AI may choose from. The operator/harness pins applicable analyzers in the Task-controlled profile and runs them as one batch.
++
++The [operator profile and receipt contract](OPERATOR-RECEIPT.en.md) pins required providers and primary report identities. `analyzers.json` is the single versioned machine-readable catalogue. The application-specific `profiles.example.json` has placeholders and **is not a runnable production configuration**.
++
++## Applicable analyzers
++
++| Analyzer | Languages | Metric/evidence families | Primary purpose |
++|---|---|---|---|
++| **SonarQube Server / SonarScanner** (`sonarqube`) | python, php, javascript, typescript | cognitive_complexity, complexity, duplicated_lines, duplicated_lines_density, software_quality_maintainability_issues, code_smells, coverage | cross-language static analysis |
++| **CodeScene** (`codescene`) | python, php, javascript, typescript | file_code_health, hotspot_code_health, brain_class, brain_method, low_cohesion, temporal_coupling | Code Health and history-driven code change risk |
++| **Import Linter** (`import-linter`) | python | broken_contracts, forbidden_import_edges | Python architecture contracts |
++| **Deptrac** (`deptrac`) | php | forbidden_dependencies, uncovered_dependencies, unassigned_tokens | PHP architecture contracts |
++| **dependency-cruiser** (`dependency-cruiser`) | javascript, typescript | forbidden_violations, circular_dependencies, unresolved_dependencies | JS/TS dependency graph and architecture |
++| **jscpd** (`jscpd`) | python, php, javascript, typescript | clone_groups, duplicated_lines, duplication_percent | Token/clone duplication detector |
++| **ast-grep** (`ast-grep`) | python, php, javascript, typescript | operator_rules | Configured AST structural rule matches |
++| **Radon** (`radon`) | python | cyclomatic_complexity, maintainability_index | Optional Python complexity and maintainability supplement |
++| **Ruff** (`ruff`) | python | lint_violations | Optional Python lint/structural rules |
++| **PHPStan** (`phpstan`) | php | static_issues | Optional PHP static type/issue analysis |
++| **ESLint** (`eslint`) | javascript, typescript | lint_violations | Optional JS/TS lint analysis |
++
++**Primary providers:** SonarQube for maintainability/complexity/ordinary duplication and CodeScene for Code Health, structural findings and applicable change history. **Mandatory specialist architecture check when the language is present and operator profile requires it:** Python → Import Linter, PHP → Deptrac, JS/TS → dependency-cruiser. **Complementary:** jscpd for parameterized/token clones and ast-grep for pre-approved AST patterns. Radon, Ruff, PHPStan and ESLint are optional supplements only where operator-configured; they do not silently substitute unavailable mandatory evidence.
++
++For the ERP optimizer, **reuse its project-owned `deptrac.yaml` and pinned Deptrac version**; do not manufacture new layers or replace a real project policy with the example. `debug:unassigned`, forbidden edges, skips and `--fail-on-uncovered` may be separate requirements under the actual Operator configuration.
++
++## Batch execution and evidence contract
++
++1. Harness resolves checkpoint, applicable applications, language sets, exact baseline/candidate, changed/renamed/added/deleted files, dependent callers, allowed source-context and the original obligations. AI cannot select analyzers, files or rule severities.
++2. Harness launches **all applicable configured providers in one checkpoint batch**, not sequentially on an AI whim. Independent failures do not stop the remaining providers. Preserve stdout/stderr, exit codes, source identity, schema, primary reports and coverage. Never claim a tool was run just because it is installed.
++3. An adapter maps native reports to normalized comparable observations using explicit pinned field definitions. Preserve the original data for independent audit. Unavailable or uninterpretable reports yield `undetermined`, not fabricated zero metrics.
++4. Compare the same provider, version, rules/configuration, measurement mode and full affected boundary (including introduced helpers). Keep historical debt separate from new violations. Do not average Code Health or density percentages; only a provider-defined aggregate with its actual denominator and scope is valid.
++5. Mechanical layer identifies forbidden relations, unavailable required evidence and failed preservation obligations. It issues a classified Evidence report and **recommended** existing action; it never chooses a domain-preserving transformation or issues Acceptance.
++6. Executor receives a compact table and addresses only semantic uncertainties: responsibilities, domain-rule identities, coupling consequences, abstraction cost and preservation. Reviewer reads the raw reports and relevant source independently. Both use the original closed Twill decision tables.
++7. To claim token/time savings, collect first-party usage records for Executor, Reviewer and coordinator. Do not estimate token counts from transcript length. Code quality and preservation must remain at least as good in the compared controls.
++
++## Primary source documents
++
++- [SonarQube Server / SonarScanner](https://docs.sonarsource.com/sonarqube-server/2026.1/user-guide/code-metrics/metrics-definition) — Requires a real server and scanner; an offline CLI presence is not project analysis. Quality Gate PASS is not structural improvement.
++- [CodeScene](https://docs.enterprise.codescene.io/latest/guides/technical/code-health.html) — Provider-version mappings and subscription features differ. If only a CLI is present, do not invent history-based KPIs.
++- [Import Linter](https://import-linter.readthedocs.io/en/stable/contract_types/) — Static import analysis may not see dynamic imports or runtime DI; configure actual domain/infrastructure layers.
++- [Deptrac](https://github.com/deptrac/deptrac) — Reuse existing project deptrac.yaml and pinned Composer dependency. ERP optimizer has project-specific rules; do not replace them with a generic layering template.
++- [dependency-cruiser](https://github.com/sverweij/dependency-cruiser/blob/main/doc/rules-reference.md) — A dependency graph alone cannot establish semantic responsibilities. Missing rules are not a clean result.
++- [jscpd](https://github.com/kucherenko/jscpd) — No clones in an excluded or too-small file is not evidence of no duplication. Token similarity does not prove shared domain meaning.
++- [ast-grep](https://ast-grep.github.io/guide/project/scan.html) — Rule match count is not cognitive complexity or proof of semantic equivalence. Count missing rules as missing capability.
++- [Radon](https://radon.readthedocs.io/en/latest/) — Optional operator-approved only; cannot silently replace missing Sonar/CodeScene.
++- [Ruff](https://docs.astral.sh/ruff/) — Optional operator-approved; lint success is not a Code Health or architecture measurement.
++- [PHPStan](https://phpstan.org/user-guide/getting-started) — Optional operator-approved; reuses project config and preserves historic baselines.
++- [ESLint](https://eslint.org/docs/latest/use/getting-started) — Optional operator-approved; not a substitute for dependency-cruiser.
++
++## Source boundaries and known limits
++
++- Native CodeScene Code Health scores and hotspots are not interchangeable with maintainability indexes. A warning like Low Cohesion does **not** supply an unreported numeric LCOM4.
++- SonarQube quality gate PASS does not prove behavioral equivalence or good domain boundaries. Sonar `complexity` and `cognitive_complexity` have different semantics.
++- Static module dependency tools cannot prove absence of dynamic or runtime dependency edges.
++- jscpd zero clones under aggressive `minTokens/minLines` or excluded corpus is an unmeasured domain issue, not a universal absence of duplication.
++- ast-grep counts explicit matched rules, not generic complexity or all possible anti-patterns.
++- No provider executables, credentials, licenses, servers or production ERP/Poise hooks are installed by this skills archive. This release checks configuration contracts/fixtures only.
+--- 3.0.0/tooling/TOOLCHAIN.ru.md
++++ 3.1.0/tooling/TOOLCHAIN.ru.md
+@@ -0,0 +1,20 @@
++# Анализаторы в Twill Workflows 3.1.0
++
++Каталог `analyzers.json` входит в тот же архив, что и все 43 навыка, включая `internal/skills/twill-refactoring/` версии 1.3.0. Сам навык зависит от этого справочника. Канонический язык Twill 2.0.0 сохранён.
++
++**Нормативное условие:** Harness выполняет назначенный набор доступных анализаторов единым пакетным запуском. Отсутствующую обязательную метрику нельзя заменить чтением исходников и объявить подтверждённой. Ручная предметная оценка нужна **после** инструментального анализа — для выбора архитектурного преобразования, доказательства предметной полезности и сохранения поведения. При отказе отдельного анализатора остальные продолжают работу, а необходимый отсутствующий результат получает `undetermined`.
++
++| Цель | Инструменты |
++|---|---|
++| Сложность и поддерживаемость | SonarQube, CodeScene |
++| Метрики рисков истории изменений | CodeScene Hotspots / temporal coupling, при наличии истории и лицензированных функций |
++| Архитектурные зависимости Python | Import Linter |
++| Архитектурные зависимости PHP | Deptrac, с действующим конфигом проекта; в оптимизаторе уже есть `deptrac.yaml` |
++| Архитектурные зависимости JS/TS | dependency-cruiser |
++| Дубликаты, схожие блоки | SonarQube duplication, jscpd |
++| Структурные паттерны | ast-grep, правила утверждены оператором |
++| Дополнительные языковые проверки | Radon, Ruff, PHPStan, ESLint — только при включении оператором |
++
++**Запрет ложной приёмки:** если установленная политика требует SonarQube или CodeScene, но сервер недоступен, AI не вправе приписать их значения, объявить отсутствие проблем или подтвердить `improvement_verified`. Он может осматривать конкретный исходник, записывать наблюдения и продолжать независимую разрешённую работу.
++
++`profiles.example.json` — перечень применимых инструментов по языкам, **не готовый конфиг**. В нём нет адресов серверов, лицензий, точных версий и архитектурных правил; они принадлежат оператору. Формат и последовательность машинной интерпретации: [INTERPRETATION.en.md](INTERPRETATION.en.md).
+--- 3.0.0/tooling/analyzers.json
++++ 3.1.0/tooling/analyzers.json
+@@ -0,0 +1,601 @@
++{
++  "schema": "twill-analyzer-catalog-v1",
++  "catalogue_version": "1.0.0",
++  "owned_by": "Twill Workflows 3.1.0 supplementary tooling, not an executable inventory",
++  "selection_authority": "operator_harness_only",
++  "provider_executed_in_this_release": false,
++  "roles": {
++    "Harness": "select applicable configured tools, run batch, pin revisions/configurations, produce primary reports and mechanical classifications",
++    "Executor": "consume compact metrics and targeted references, choose one justified objective, record Twill action",
++    "Reviewer": "independently inspect primary reports, source and actual consequences; decide on original obligations"
++  },
++  "tools": [
++    {
++      "id": "sonarqube",
++      "display_name": "SonarQube Server / SonarScanner",
++      "role": "cross-language static analysis",
++      "applicable_languages": [
++        "python",
++        "php",
++        "javascript",
++        "typescript"
++      ],
++      "provider_version": "operator_pin_per_run",
++      "configuration_required": [
++        "sonar-project.properties or approved equivalent",
++        "quality profile and analyzer plugins",
++        "server endpoint/project key/branch",
++        "token supplied securely at runtime"
++      ],
++      "requires_external_service": true,
++      "metrics": [
++        {
++          "id": "cognitive_complexity",
++          "unit": "provider score",
++          "kind": "numeric",
++          "aggregation": "sum over disjoint comparable function/file scope",
++          "nominal_direction": "lower",
++          "meaning": "Provider cognitive complexity, not proof of code cohesion"
++        },
++        {
++          "id": "complexity",
++          "unit": "paths",
++          "kind": "numeric",
++          "aggregation": "sum over nonoverlapping file/function scopes",
++          "nominal_direction": "lower",
++          "meaning": "Cyclomatic complexity, language-specific increment rules"
++        },
++        {
++          "id": "duplicated_lines",
++          "unit": "lines",
++          "kind": "numeric",
++          "aggregation": "sum over comparable nonoverlapping file scopes",
++          "nominal_direction": "lower",
++          "meaning": "Duplicated lines; retains clone source locations"
++        },
++        {
++          "id": "duplicated_lines_density",
++          "unit": "percent",
++          "kind": "ratio",
++          "aggregation": "provider numerator/denominator only",
++          "nominal_direction": "lower",
++          "meaning": "Do not average percentages across files"
++        },
++        {
++          "id": "software_quality_maintainability_issues",
++          "unit": "issues",
++          "kind": "numeric",
++          "aggregation": "sum disjoint issues only",
++          "nominal_direction": "lower",
++          "meaning": "MQR mode only; do not merge Standard Experience"
++        },
++        {
++          "id": "code_smells",
++          "unit": "issues",
++          "kind": "numeric",
++          "aggregation": "sum disjoint issues only",
++          "nominal_direction": "lower",
++          "meaning": "Standard Experience mode; mode is pinned"
++        },
++        {
++          "id": "coverage",
++          "unit": "percent",
++          "kind": "ratio",
++          "aggregation": "provider coverage universe only",
++          "nominal_direction": "neutral",
++          "meaning": "Preservation requires original behavior evidence beyond coverage"
++        }
++      ],
++      "official_reference": "https://docs.sonarsource.com/sonarqube-server/2026.1/user-guide/code-metrics/metrics-definition",
++      "limitations": "Requires a real server and scanner; an offline CLI presence is not project analysis. Quality Gate PASS is not structural improvement.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "codescene",
++      "display_name": "CodeScene",
++      "role": "Code Health and history-driven code change risk",
++      "applicable_languages": [
++        "python",
++        "php",
++        "javascript",
++        "typescript"
++      ],
++      "provider_version": "operator_pin_per_run",
++      "configuration_required": [
++        "licensed provider endpoint/edition or approved CLI",
++        "actual Code Health ruleset",
++        "repository Git history and analysis interval",
++        "per-version data mapping"
++      ],
++      "requires_external_service": true,
++      "metrics": [
++        {
++          "id": "file_code_health",
++          "unit": "1..10 score",
++          "kind": "numeric",
++          "aggregation": "distribution per file; provider aggregate only",
++          "nominal_direction": "higher",
++          "meaning": "Actual file score, not any invented LCOM4"
++        },
++        {
++          "id": "hotspot_code_health",
++          "unit": "provider weighted score",
++          "kind": "numeric",
++          "aggregation": "provider-reported hotspot aggregate only",
++          "nominal_direction": "higher",
++          "meaning": "History window, hotspot membership and weighting fixed"
++        },
++        {
++          "id": "brain_class",
++          "unit": "located findings",
++          "kind": "finding",
++          "aggregation": "stable provider IDs and source locations",
++          "nominal_direction": "lower",
++          "meaning": "Provider Brain Class finding"
++        },
++        {
++          "id": "brain_method",
++          "unit": "located findings",
++          "kind": "finding",
++          "aggregation": "stable provider IDs and source locations",
++          "nominal_direction": "lower",
++          "meaning": "Provider Brain Method finding"
++        },
++        {
++          "id": "low_cohesion",
++          "unit": "located findings",
++          "kind": "finding",
++          "aggregation": "stable provider IDs and source locations",
++          "nominal_direction": "lower",
++          "meaning": "Low Cohesion warning does not yield a numeric LCOM score"
++        },
++        {
++          "id": "temporal_coupling",
++          "unit": "change-history relations",
++          "kind": "relation",
++          "aggregation": "history window and file identities",
++          "nominal_direction": "neutral",
++          "meaning": "Historical co-change supports priority not automatic architecture violation"
++        }
++      ],
++      "official_reference": "https://docs.enterprise.codescene.io/latest/guides/technical/code-health.html",
++      "limitations": "Provider-version mappings and subscription features differ. If only a CLI is present, do not invent history-based KPIs.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "import-linter",
++      "display_name": "Import Linter",
++      "role": "Python architecture contracts",
++      "applicable_languages": [
++        "python"
++      ],
++      "provider_version": "operator_pin_per_run",
++      "configuration_required": [
++        ".importlinter or pyproject tool configuration",
++        "Python package import resolution root",
++        "pinned excludes and contract definitions"
++      ],
++      "requires_external_service": false,
++      "metrics": [
++        {
++          "id": "broken_contracts",
++          "unit": "contracts",
++          "kind": "numeric",
++          "aggregation": "per configured contract identity",
++          "nominal_direction": "lower",
++          "meaning": "Forbidden/layers/independence/acyclic_siblings with matching config"
++        },
++        {
++          "id": "forbidden_import_edges",
++          "unit": "edges",
++          "kind": "relation",
++          "aggregation": "new/existing/eliminated source/importer/target/rule identity",
++          "nominal_direction": "lower",
++          "meaning": "Actual forbidden relation under committed contract"
++        }
++      ],
++      "official_reference": "https://import-linter.readthedocs.io/en/stable/contract_types/",
++      "limitations": "Static import analysis may not see dynamic imports or runtime DI; configure actual domain/infrastructure layers.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "deptrac",
++      "display_name": "Deptrac",
++      "role": "PHP architecture contracts",
++      "applicable_languages": [
++        "php"
++      ],
++      "provider_version": "operator_pin_per_run",
++      "configuration_required": [
++        "deptrac.yaml or approved project config",
++        "application class collection paths",
++        "layer rules, skips, excludes",
++        "project pinned Deptrac version"
++      ],
++      "requires_external_service": false,
++      "metrics": [
++        {
++          "id": "forbidden_dependencies",
++          "unit": "edges",
++          "kind": "relation",
++          "aggregation": "new/existing/eliminated forbidden edges",
++          "nominal_direction": "lower",
++          "meaning": "Module/class dependency rule violations"
++        },
++        {
++          "id": "uncovered_dependencies",
++          "unit": "edges",
++          "kind": "relation",
++          "aggregation": "uncovered edges and known baseline debt",
++          "nominal_direction": "lower",
++          "meaning": "In a strict profile use fail-on-uncovered; do not skip uncovered silently"
++        },
++        {
++          "id": "unassigned_tokens",
++          "unit": "classes",
++          "kind": "numeric",
++          "aggregation": "actual debug:unassigned output coverage",
++          "nominal_direction": "lower",
++          "meaning": "Unassigned classes do not prove bad behavior but affect rule coverage"
++        }
++      ],
++      "official_reference": "https://github.com/deptrac/deptrac",
++      "limitations": "Reuse existing project deptrac.yaml and pinned Composer dependency. ERP optimizer has project-specific rules; do not replace them with a generic layering template.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "dependency-cruiser",
++      "display_name": "dependency-cruiser",
++      "role": "JS/TS dependency graph and architecture",
++      "applicable_languages": [
++        "javascript",
++        "typescript"
++      ],
++      "provider_version": "operator_pin_per_run",
++      "configuration_required": [
++        ".dependency-cruiser.js or approved config",
++        "Node/TS resolution and tsconfig path mappings",
++        "explicit severity and rules"
++      ],
++      "requires_external_service": false,
++      "metrics": [
++        {
++          "id": "forbidden_violations",
++          "unit": "rule matches",
++          "kind": "finding",
++          "aggregation": "matched rule/from/to/source identities",
++          "nominal_direction": "lower",
++          "meaning": "Forbidden edges, missing allowed/required, circular rules if configured"
++        },
++        {
++          "id": "circular_dependencies",
++          "unit": "cycles",
++          "kind": "relation",
++          "aggregation": "stable module-level cycle identities",
++          "nominal_direction": "lower",
++          "meaning": "Scope configured to module/folder; do not combine them"
++        },
++        {
++          "id": "unresolved_dependencies",
++          "unit": "edges",
++          "kind": "relation",
++          "aggregation": "report unresolved modules separately",
++          "nominal_direction": "lower",
++          "meaning": "Missing resolution can invalidate coverage"
++        }
++      ],
++      "official_reference": "https://github.com/sverweij/dependency-cruiser/blob/main/doc/rules-reference.md",
++      "limitations": "A dependency graph alone cannot establish semantic responsibilities. Missing rules are not a clean result.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "jscpd",
++      "display_name": "jscpd",
++      "role": "Token/clone duplication detector",
++      "applicable_languages": [
++        "python",
++        "php",
++        "javascript",
++        "typescript"
++      ],
++      "provider_version": "operator_pin_per_run",
++      "configuration_required": [
++        "detection mode, minTokens and minLines",
++        "exclude patterns and file corpus",
++        "output format JSON/SARIF and schema version"
++      ],
++      "requires_external_service": false,
++      "metrics": [
++        {
++          "id": "clone_groups",
++          "unit": "groups",
++          "kind": "numeric",
++          "aggregation": "within pinned corpus/mode/thresholds",
++          "nominal_direction": "lower",
++          "meaning": "Provider clone groups under fixed detection mode"
++        },
++        {
++          "id": "duplicated_lines",
++          "unit": "lines",
++          "kind": "numeric",
++          "aggregation": "source-reported whole boundary with denominator",
++          "nominal_direction": "lower",
++          "meaning": "Clone group identities required to interpret moves/renames"
++        },
++        {
++          "id": "duplication_percent",
++          "unit": "percent",
++          "kind": "ratio",
++          "aggregation": "provider corpus and denominator",
++          "nominal_direction": "lower",
++          "meaning": "Different corpus can make ratio incomparable"
++        }
++      ],
++      "official_reference": "https://github.com/kucherenko/jscpd",
++      "limitations": "No clones in an excluded or too-small file is not evidence of no duplication. Token similarity does not prove shared domain meaning.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "ast-grep",
++      "display_name": "ast-grep",
++      "role": "Configured AST structural rule matches",
++      "applicable_languages": [
++        "python",
++        "php",
++        "javascript",
++        "typescript"
++      ],
++      "provider_version": "operator_pin_per_run",
++      "configuration_required": [
++        "committed YAML/JSON AST rule catalogue",
++        "language parsers and paths",
++        "fixed output JSON schema"
++      ],
++      "requires_external_service": false,
++      "metrics": [
++        {
++          "id": "operator_rules",
++          "unit": "rule matches",
++          "kind": "finding",
++          "aggregation": "rule ID and source identity set",
++          "nominal_direction": "lower",
++          "meaning": "Operator-reviewed patterns for nesting, conditional structure, use of forbidden idioms"
++        }
++      ],
++      "official_reference": "https://ast-grep.github.io/guide/project/scan.html",
++      "limitations": "Rule match count is not cognitive complexity or proof of semantic equivalence. Count missing rules as missing capability.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "radon",
++      "display_name": "Radon",
++      "role": "Optional Python complexity and maintainability supplement",
++      "applicable_languages": [
++        "python"
++      ],
++      "provider_version": "operator_approved_optional",
++      "configuration_required": [
++        "Python version and Radon version",
++        "metric mode and excluded files"
++      ],
++      "requires_external_service": false,
++      "metrics": [
++        {
++          "id": "cyclomatic_complexity",
++          "unit": "paths",
++          "kind": "numeric",
++          "aggregation": "per function distribution, no arbitrary averaging",
++          "nominal_direction": "lower",
++          "meaning": "Independent Python CC definition"
++        },
++        {
++          "id": "maintainability_index",
++          "unit": "provider index",
++          "kind": "numeric",
++          "aggregation": "provider-defined granularity only",
++          "nominal_direction": "higher",
++          "meaning": "Not comparable to CodeScene Code Health"
++        }
++      ],
++      "official_reference": "https://radon.readthedocs.io/en/latest/",
++      "limitations": "Optional operator-approved only; cannot silently replace missing Sonar/CodeScene.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "ruff",
++      "display_name": "Ruff",
++      "role": "Optional Python lint/structural rules",
++      "applicable_languages": [
++        "python"
++      ],
++      "provider_version": "operator_approved_optional",
++      "configuration_required": [
++        "selected rules and version",
++        "exclude/ignore settings"
++      ],
++      "requires_external_service": false,
++      "metrics": [
++        {
++          "id": "lint_violations",
++          "unit": "located findings",
++          "kind": "finding",
++          "aggregation": "rule ID and file/line identity",
++          "nominal_direction": "lower",
++          "meaning": "Source errors and rule violations under pinned selection"
++        }
++      ],
++      "official_reference": "https://docs.astral.sh/ruff/",
++      "limitations": "Optional operator-approved; lint success is not a Code Health or architecture measurement.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "phpstan",
++      "display_name": "PHPStan",
++      "role": "Optional PHP static type/issue analysis",
++      "applicable_languages": [
++        "php"
++      ],
++      "provider_version": "operator_approved_optional",
++      "configuration_required": [
++        "phpstan.neon or project config",
++        "analysis level and baseline"
++      ],
++      "requires_external_service": false,
++      "metrics": [
++        {
++          "id": "static_issues",
++          "unit": "located findings",
++          "kind": "finding",
++          "aggregation": "rule ID and source location",
++          "nominal_direction": "lower",
++          "meaning": "Type/analysis issues, not architecture layer violation by themselves"
++        }
++      ],
++      "official_reference": "https://phpstan.org/user-guide/getting-started",
++      "limitations": "Optional operator-approved; reuses project config and preserves historic baselines.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    },
++    {
++      "id": "eslint",
++      "display_name": "ESLint",
++      "role": "Optional JS/TS lint analysis",
++      "applicable_languages": [
++        "javascript",
++        "typescript"
++      ],
++      "provider_version": "operator_approved_optional",
++      "configuration_required": [
++        "eslint config and package dependencies",
++        "parser and parserOptions"
++      ],
++      "requires_external_service": false,
++      "metrics": [
++        {
++          "id": "lint_violations",
++          "unit": "located findings",
++          "kind": "finding",
++          "aggregation": "rule and source location",
++          "nominal_direction": "lower",
++          "meaning": "Configured source-rule matches"
++        }
++      ],
++      "official_reference": "https://eslint.org/docs/latest/use/getting-started",
++      "limitations": "Optional operator-approved; not a substitute for dependency-cruiser.",
++      "evidence_requirements": [
++        "analyzer_executable_or_service_identity",
++        "actual_version",
++        "configuration_or_ruleset_sha256",
++        "source_revision_and_complete_boundary",
++        "raw_report_and_sha256",
++        "coverage_and_exclusions",
++        "per_side_status_and_exit_code"
++      ],
++      "can_issue_acceptance": false
++    }
++  ],
++  "non_provider_inputs": [
++    "VCS diff/rename/addition/deletion",
++    "original behavior/preservation tests",
++    "source snapshots",
++    "actual model-usage telemetry if token-efficiency is claimed"
++  ],
++  "decision_constraints": [
++    "No analyzer output means no numeric provider metric; never infer zero",
++    "Same provider/config/schema/source identity required before comparing",
++    "Whole affected boundary, including helper files, required",
++    "Missing required metric => undetermined, unless separately authorized change to original obligation",
++    "Mechanical architecture violation not compensated by favorable score",
++    "Individual warnings are not automatically Twill Findings",
++    "Mechanical tool does not issue semantic improvement or independent Reviewer Acceptance"
++  ]
++}
+--- 3.0.0/tooling/profiles.example.json
++++ 3.1.0/tooling/profiles.example.json
+@@ -0,0 +1,207 @@
++{
++  "schema": "twill-refactoring-tool-profiles-v1",
++  "status": "UNCONFIGURED_OPERATOR_EXAMPLE_NO_REAL_EXECUTION",
++  "note": "Not automatic defaults. Harness owner must set real executable, versions, configs, baselines, coverage, required vs optional statuses and availability before admitting A06. Never let Executor change profile.",
++  "profiles": {
++    "python": {
++      "analyzers": [
++        {
++          "id": "sonarqube",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "codescene",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "import-linter",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "jscpd",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "ast-grep",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        }
++      ],
++      "specialist_architecture_tool": "import-linter"
++    },
++    "php": {
++      "analyzers": [
++        {
++          "id": "sonarqube",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "codescene",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "deptrac",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "jscpd",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "ast-grep",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        }
++      ],
++      "specialist_architecture_tool": "deptrac"
++    },
++    "javascript": {
++      "analyzers": [
++        {
++          "id": "sonarqube",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "codescene",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "dependency-cruiser",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "jscpd",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "ast-grep",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        }
++      ],
++      "specialist_architecture_tool": "dependency-cruiser"
++    },
++    "typescript": {
++      "analyzers": [
++        {
++          "id": "sonarqube",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "codescene",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "dependency-cruiser",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "jscpd",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        },
++        {
++          "id": "ast-grep",
++          "required": true,
++          "raw_report_required": true,
++          "baseline_candidate": true,
++          "enabled_by_operator": true,
++          "config_sha256": "OPERATOR_MUST_SET_64_HEX",
++          "version": "OPERATOR_MUST_PIN_REAL_VERSION"
++        }
++      ],
++      "specialist_architecture_tool": "dependency-cruiser"
++    }
++  }
++}
+--- 3.0.0/tools/language_audit.py
++++ 3.1.0/tools/language_audit.py
+@@ -10,7 +10,7 @@
+ from urllib.parse import unquote
+ 
+ EDITION = '2.0.0'
+-PACKAGE = '3.0.0'
++PACKAGE = '3.1.0'
+ FORMER = (
+  'UNDERSTANDING.en.md','COMPOSITION.en.md','DELIVERY.en.md','DECISION-POLICY.en.md',
+  'decision/decision-classes.json','decision/action-types.json','decision/coverage.json','decision/INDEX.en.md',
+--- 3.0.0/tools/refactoring_checks.py
++++ 3.1.0/tools/refactoring_checks.py
+@@ -4,6 +4,7 @@
+ source observations, maintenance value, permissions, or independent Reviewer judgment.
+ """
+ from __future__ import annotations
++from tool_evidence import guard_tool_receipt
+ DIMENSIONS = (
+  'responsibility_cohesion','coupling_direction','control_complexity',
+  'behavioral_duplication','change_locality','interface_encapsulation',
+@@ -79,4 +80,7 @@
+             return 'denied_refactoring_restoration_unproved'
+     if outcome=='attempt_failed_not_reverted' and f.get('baseline_restored') and f.get('preservation')=='confirmed':return 'denied_refactoring_outcome_mismatch'
+     if outcome=='second_independent_attempt_requested' and not f.get('second_hypothesis_requested'):return 'denied_refactoring_outcome_mismatch'
++    if outcome in ('actionable_opportunity','no_justified_opportunity','improvement_verified'):
++        bad=guard_tool_receipt(f.get('tool_evidence'),outcome)
++        if bad:return bad
+     return None
+--- 3.0.0/tools/tool_evidence.py
++++ 3.1.0/tools/tool_evidence.py
+@@ -0,0 +1,51 @@
++"""Strict structural guard for A06 operator-selected analyzer receipts.
++
++This verifies declaration completeness, NOT provider authenticity. Harness/Reviewer must
++verify original report bytes, exact source/config and actual process execution.
++"""
++from __future__ import annotations
++import re
++
++STATES={'observed','unavailable','failed','stale','undetermined'}
++HASH=re.compile(r'^[0-9a-f]{64}$')
++
++def errors(receipt:dict|None,outcome:str)->list[str]:
++    bad=[]
++    if not isinstance(receipt,dict) or receipt.get('schema')!='twill-refactoring-tool-evidence-v1':
++        return ['Missing/invalid operator-selected tool Evidence receipt']
++    for key in ('operator_profile_ref','boundary_ref','baseline_state_id','candidate_state_id'):
++        if not isinstance(receipt.get(key),str) or not receipt[key]:bad.append('Missing '+key)
++    if not HASH.fullmatch(str(receipt.get('operator_profile_sha256',''))):bad.append('Wrong operator profile digest')
++    selected=receipt.get('required_tool_ids')
++    if not isinstance(selected,list) or not selected or len(selected)!=len(set(selected)) or any(not isinstance(x,str) or not x for x in selected):
++        return bad+['Required tool list is missing/empty/duplicated']
++    tools=receipt.get('tools')
++    if not isinstance(tools,list) or len(tools)!=len(selected) or any(not isinstance(x,dict) for x in tools):
++        return bad+['Required tool evidence set incomplete']
++    tool_index={x.get('id'):x for x in tools}
++    if set(tool_index)!=set(selected) or len(tool_index)!=len(tools):bad.append('Tool evidence does not match pinned required list')
++    need_candidate=outcome=='improvement_verified'
++    for tool_id in selected:
++        item=tool_index.get(tool_id)
++        if not item:continue
++        if not item.get('actual_version') or not HASH.fullmatch(str(item.get('configuration_sha256',''))):
++            bad.append(tool_id+': missing version/ruleset pin')
++        for side in (('baseline','candidate') if need_candidate else ('baseline',)):
++            obs=item.get(side)
++            if not isinstance(obs,dict) or obs.get('status')!='observed' or obs.get('coverage')!='complete':
++                bad.append(tool_id+': missing/incomplete '+side+' observation')
++                continue
++            ref=obs.get('raw_report_ref')
++            if not isinstance(ref,dict) or not ref.get('path') or not HASH.fullmatch(str(ref.get('sha256',''))):
++                bad.append(tool_id+': no verifiable raw '+side+' report reference')
++            if obs.get('source_state_id')!=receipt.get(side+'_state_id'):
++                bad.append(tool_id+': '+side+' from wrong source revision')
++        if not need_candidate and outcome=='no_justified_opportunity' and receipt.get('baseline_state_id')!=receipt.get('candidate_state_id'):
++            bad.append('Unchanged outcome must compare identical source state or supply a current candidate comparison')
++    if outcome in ('improvement_verified','no_justified_opportunity') and receipt.get('architecture_new_violation') is not False:
++        bad.append('Architecture new-violation absence was not established')
++    return bad
++
++
++def guard_tool_receipt(receipt:dict|None,outcome:str)->str|None:
++    return 'denied_refactoring_tools_undetermined' if errors(receipt,outcome) else None
+--- 3.0.0/tools/validate_tooling.py
++++ 3.1.0/tools/validate_tooling.py
+@@ -0,0 +1,108 @@
++"""Verify the bundled tool registry and optional real A06 evidence receipts.
++
++Structural/provenance guard only. It cannot authenticate analyzer process execution,
++provider server responses, operator signature, or independent Reviewer decisions.
++"""
++from __future__ import annotations
++import argparse,hashlib,json,re
++from pathlib import Path
++from tool_evidence import errors as receipt_errors
++
++REQUIRED={'sonarqube','codescene','import-linter','deptrac','dependency-cruiser','jscpd','ast-grep'}
++ARCH={'python':'import-linter','php':'deptrac','javascript':'dependency-cruiser','typescript':'dependency-cruiser'}
++CANON_LANG={'python','php','javascript','typescript'}
++def sha(path:Path)->str:
++ h=hashlib.sha256()
++ with path.open('rb') as f:
++  for x in iter(lambda:f.read(1048576),b''):h.update(x)
++ return h.hexdigest()
++
++def catalogue_errors(root:Path)->list[str]:
++ e=[];p=root/'tooling/analyzers.json';c=json.loads(p.read_text())
++ if c.get('schema')!='twill-analyzer-catalog-v1':e.append('wrong registry schema')
++ if c.get('selection_authority')!='operator_harness_only':e.append('AI could choose tools')
++ ts=c.get('tools',[])
++ ids=[x.get('id') for x in ts if isinstance(x,dict)]
++ if len(ids)!=len(ts) or len(ids)!=len(set(ids)) or not REQUIRED<=set(ids):e.append('missing or duplicate mandatory tool definitions')
++ toolmap={x['id']:x for x in ts if isinstance(x,dict) and 'id' in x}
++ for lang,tid in ARCH.items():
++  if tid not in toolmap or lang not in toolmap[tid]['applicable_languages']:e.append('missing language specialist: '+lang)
++ for tool in ts:
++  if not tool.get('metrics') or not tool.get('configuration_required') or not tool.get('official_reference') or tool.get('can_issue_acceptance') is not False:
++   e.append('incomplete/overauthoritative tool '+str(tool.get('id')))
++  if not set(tool.get('applicable_languages',[]))<=CANON_LANG:e.append('wrong language '+str(tool.get('id')))
++  m=[x.get('id') for x in tool['metrics']]
++  if len(m)!=len(set(m)):e.append('duplicate metric '+tool['id'])
++  for x in tool['metrics']:
++   for k in ('unit','kind','aggregation','nominal_direction','meaning'):
++    if not x.get(k):e.append('undefined '+tool['id']+'/'+x['id']+'/'+k)
++  if tool.get('role') in ('','unknown',None):e.append('undefined tool role')
++ profiles=json.loads((root/'tooling/profiles.example.json').read_text())
++ if profiles.get('status')!='UNCONFIGURED_OPERATOR_EXAMPLE_NO_REAL_EXECUTION':e.append('example misleadingly configured')
++ if set(profiles.get('profiles',{}))!=CANON_LANG:e.append('missing language profiles')
++ for lang,data in profiles['profiles'].items():
++  found=[x['id'] for x in data['analyzers']]
++  if not {id for id in REQUIRED if lang in toolmap[id]['applicable_languages']}<=set(found):e.append('example omits applicable core tool '+lang)
++  if data.get('specialist_architecture_tool')!=ARCH[lang]:e.append('example specialist changed '+lang)
++  if len(found)!=len(set(found)) or any(x.get('required') is not True or x.get('config_sha256')!='OPERATOR_MUST_SET_64_HEX' for x in data['analyzers']):e.append('example improperly executable '+lang)
++ ref=root/'internal/skills/twill-refactoring';skill=(ref/'SKILL.md').read_text()
++ if 'version: "1.3.0"' not in skill or 'disable-model-invocation: true' not in skill:e.append('refactoring skill not pinned internal at 1.3.0')
++ if not all(x in skill for x in ['tool-driven-evidence.en.md','../../../tooling/README.en.md','../../../tooling/INTERPRETATION.en.md']):e.append('skill missing operational references')
++ subject=json.loads((ref/'subject.json').read_text())
++ if subject.get('version')!='1.3.0' or 'A06-M4' not in subject['method_obligations']:e.append('A06 method not integrated')
++ for f in subject['definition_files']:
++  q=(ref/f['uri']).resolve()
++  if not q.is_file() or sha(q)!=f['sha256']:e.append('subject pinned file wrong '+f['uri'])
++ skills=list((root/'internal/skills').glob('*/SKILL.md'))+list((root/'discoverable-goals').glob('*/SKILL.md'))
++ if len(skills)!=43 or len(list((root/'internal/skills').glob('*/SKILL.md')))!=23:e.append('full Twill skill catalogue missing')
++ for p in skills:
++  if p.name=='SKILL.md' and p.parent.name!='twill-refactoring':
++   if 'twill-language' not in p.read_text():e.append('skill lost language binding '+p.parent.name)
++ return e
++
++def artifact_errors(root:Path,receipt:dict,outcome:str)->list[str]:
++ e=receipt_errors(receipt,outcome)
++ prof=receipt.get('operator_profile_ref')
++ known={x['id'] for x in json.loads((Path(__file__).resolve().parents[1]/'tooling/analyzers.json').read_text())['tools']}
++ if not set(receipt.get('required_tool_ids',[]))<=known:e.append('Unknown provider ID in receipt')
++ if prof:
++  p=(root/prof).resolve()
++  if not p.is_relative_to(root.resolve()) or not p.is_file() or sha(p)!=receipt.get('operator_profile_sha256'):
++   e.append('operator profile raw bytes not recoverable/matching')
++  else:
++   try:
++    policy=json.loads(p.read_text())
++    if policy.get('schema')!='twill-refactoring-operator-profile-v1':e.append('wrong operator profile schema')
++    expected=policy.get('required_tools',[])
++    ids=[x.get('id') for x in expected if isinstance(x,dict)]
++    if len(ids)!=len(expected) or len(set(ids))!=len(ids) or set(ids)!=set(receipt.get('required_tool_ids',[])):
++     e.append('Receipt selects a different tool set than operator profile')
++    else:
++     reported={x['id']:x for x in receipt.get('tools',[]) if isinstance(x,dict)}
++     for selected in expected:
++      item=reported.get(selected['id'],{})
++      if selected.get('required') is not True or item.get('actual_version')!=selected.get('version') or item.get('configuration_sha256')!=selected.get('configuration_sha256'):
++       e.append('Provider pin differs from operator profile: '+selected['id'])
++    for key in ('baseline_state_id','candidate_state_id','boundary_ref'):
++     if policy.get(key)!=receipt.get(key):e.append('Operator profile source boundary mismatch: '+key)
++   except (OSError,ValueError,KeyError,TypeError) as exc:e.append('Unparseable operator profile: '+str(exc))
++ for t in receipt.get('tools',[]):
++  if not isinstance(t,dict):continue
++  for side in ('baseline','candidate'):
++   obs=t.get(side)
++   if isinstance(obs,dict) and isinstance(obs.get('raw_report_ref'),dict):
++    ref=obs['raw_report_ref'];name=ref.get('path')
++    if name:
++     p=(root/name).resolve()
++     if not p.is_relative_to(root.resolve()) or not p.is_file() or sha(p)!=ref.get('sha256'):
++      e.append(t.get('id','?')+': missing/damaged real '+side+' raw report')
++ return e
++
++def main():
++ ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);ap.add_argument('--receipt',type=Path);ap.add_argument('--evidence-root',type=Path,help='Directory used to resolve operator profile and raw report paths');ap.add_argument('--outcome',default='improvement_verified');a=ap.parse_args()
++ e=catalogue_errors(a.root)
++ if a.receipt:
++  r=json.loads(a.receipt.read_text());e+=artifact_errors((a.evidence_root or a.receipt.parent).resolve(),r,a.outcome)
++ print(json.dumps({'passed':not e,'checks':['catalogue','profiles','43 skills','A06 refs','source pins']+(['raw receipt'] if a.receipt else []),'errors':e,'limitation':'Not proof of provider execution or semantic AI acceptance'},ensure_ascii=False,indent=2))
++ raise SystemExit(bool(e))
++if __name__=='__main__':main()

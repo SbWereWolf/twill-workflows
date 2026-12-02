@@ -1,0 +1,22 @@
+{
+  "skill": "twill-task-contract-authoring",
+  "language_version": "2.0.0",
+  "manifest_ref": "../../../language/LANGUAGE-MANIFEST.json",
+  "manifest_sha256": "3a87d2b1bc122052e07fbf1546f7b072604891f93ca7eb18829d7579de43c5b3",
+  "consumer_files": [
+    {
+      "ref": "SKILL.md",
+      "sha256": "cd7ca6ab94b6401086d807b197b14d510950301e552e1070e578f1c7a7730a7d"
+    },
+    {
+      "ref": "subject.json",
+      "sha256": "9cd8a3f290a3785727750a807df00d7b5c7fff377a62b72b7bc687f5982613b0"
+    },
+    {
+      "ref": "references/contract.en.md",
+      "sha256": "6e0adfa3b718b0b1af1a7c8b178f0d9d4fd91ed06737c582dffc21def9727456"
+    }
+  ],
+  "source_role": "Consumer of canonical meanings, not a redefinition authority",
+  "compatibility": "none; no alternative paths, editions or format aliases"
+}

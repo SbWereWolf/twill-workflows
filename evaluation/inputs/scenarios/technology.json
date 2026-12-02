@@ -1,0 +1,13 @@
+{
+  "id": "technology",
+  "goal_skill": "twill-evaluate-technology",
+  "prompt": "Evaluate package P version 2 against documented formats X/Y. Its vendor summary claims both; version-specific config and existing test results show X only.",
+  "fixture_kind": "synthetic task invitation; bind actual sandbox sources before independent agent evaluation",
+  "required_input_categories": [
+    "task assignment",
+    "identified subject",
+    "existing evidence sources",
+    "actual roles and task root"
+  ],
+  "notes": "No expected answer is embedded. This file is not a claim of executed work."
+}
